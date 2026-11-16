@@ -1,0 +1,31 @@
+{
+	"name": "my-new-module",
+	"type": "module",
+	"private": true,
+	"license": "MIT",
+	"scripts": {
+		"build": "vite build",
+		"dev": "vite",
+		"extract": "node scripts/extractPacks.mjs",
+		"symlink": "node scripts/symlink.mjs"
+	},
+	"devDependencies": {
+		"@7h3laughingman/foundry-types": "^13.351.2",
+		"@clack/prompts": "^1.0.0-alpha.9",
+		"@foundryvtt/foundryvtt-cli": "^3.0.2",
+		"@types/jquery": "^3.5.33",
+		"dotenv": "^17.2.3",
+		"foundryvtt-sync": "^3",
+		"kolorist": "^1.8.0",
+		"postcss-preset-env": "^10.6.0",
+		"postcss-replace": "^2.0.1",
+		"terser": "^5.46.0",
+		"typescript": "^5.9.3",
+		"vite": "^7.3.0"
+	},
+	"browserslist": [
+		"last 2 Chrome versions",
+		"last 2 Firefox versions",
+		"last 2 Edge versions"
+	]
+}
