@@ -1,0 +1,662 @@
+{
+	"name": "Tamer",
+	"type": "class",
+	"_id": "E6AoEUijejcxNYlu",
+	"img": "icons/creatures/abilities/dragon-breath-purple.webp",
+	"system": {
+		"advancement": {
+			"JNM1uSJOHTIBL5WY": {
+				"type": "HitPoints",
+				"_id": "JNM1uSJOHTIBL5WY",
+				"configuration": {},
+				"flags": {},
+				"value": {},
+				"hint": ""
+			},
+			"Xbu6CFiXLQlOrQcC": {
+				"type": "Subclass",
+				"level": 3,
+				"_id": "Xbu6CFiXLQlOrQcC",
+				"flags": {},
+				"value": {
+					"document": null,
+					"uuid": null
+				},
+				"hint": "",
+				"configuration": {}
+			},
+			"TysqUu7gw7TcvAtD": {
+				"type": "AbilityScoreImprovement",
+				"level": 4,
+				"_id": "TysqUu7gw7TcvAtD",
+				"configuration": {
+					"cap": 2,
+					"fixed": {},
+					"locked": [],
+					"points": 2,
+					"recommendation": null
+				},
+				"flags": {},
+				"hint": "",
+				"value": {}
+			},
+			"rxjNaZZ8C6AVgGM4": {
+				"type": "AbilityScoreImprovement",
+				"level": 8,
+				"_id": "rxjNaZZ8C6AVgGM4",
+				"configuration": {
+					"cap": 2,
+					"fixed": {},
+					"locked": [],
+					"points": 2,
+					"recommendation": null
+				},
+				"flags": {},
+				"hint": "",
+				"value": {}
+			},
+			"4IYzGAlH5K8tWgYd": {
+				"type": "AbilityScoreImprovement",
+				"level": 12,
+				"_id": "4IYzGAlH5K8tWgYd",
+				"configuration": {
+					"cap": 2,
+					"fixed": {},
+					"locked": [],
+					"points": 2,
+					"recommendation": null
+				},
+				"flags": {},
+				"hint": "",
+				"value": {}
+			},
+			"jneflnFMzMGrrmeY": {
+				"type": "AbilityScoreImprovement",
+				"level": 16,
+				"_id": "jneflnFMzMGrrmeY",
+				"configuration": {
+					"cap": 2,
+					"fixed": {},
+					"locked": [],
+					"points": 2,
+					"recommendation": null
+				},
+				"flags": {},
+				"hint": "",
+				"value": {}
+			},
+			"xogHsZPcSHxEnXnV": {
+				"type": "AbilityScoreImprovement",
+				"level": 19,
+				"_id": "xogHsZPcSHxEnXnV",
+				"configuration": {
+					"cap": 2,
+					"fixed": {
+						"str": 0,
+						"dex": 0,
+						"con": 0,
+						"int": 0,
+						"wis": 0,
+						"cha": 0
+					},
+					"locked": [],
+					"points": 2,
+					"recommendation": "Compendium.dnd5e.feats24.Item.phbBoonofFate000",
+					"max": null
+				},
+				"flags": {},
+				"hint": "",
+				"value": {},
+				"name": "",
+				"classRestriction": ""
+			},
+			"VlJYOS40M1yCOS1g": {
+				"name": "Tamer Features",
+				"type": "ItemGrant",
+				"_id": "VlJYOS40M1yCOS1g",
+				"configuration": {
+					"items": [
+						{
+							"optional": false,
+							"sort": 0,
+							"uuid": "Compendium.loot-tavern-tamer.dnd5e-items.Item.TTqSIowCoVGIpCI5"
+						},
+						{
+							"optional": false,
+							"sort": 0,
+							"uuid": "Compendium.loot-tavern-tamer.dnd5e-items.Item.A2Wr3BurQnSfYaXM"
+						},
+						{
+							"optional": false,
+							"sort": 0,
+							"uuid": "Compendium.loot-tavern-tamer.dnd5e-items.Item.qbLCtVpo23LVDJwW"
+						},
+						{
+							"uuid": "Compendium.loot-tavern-tamer.dnd5e-items.Item.THWJhRsBrR8NX9hl",
+							"optional": false,
+							"sort": 0
+						}
+					],
+					"optional": false,
+					"sorting": "m",
+					"spell": null
+				},
+				"flags": {},
+				"value": {},
+				"level": 1,
+				"hint": "",
+				"classRestriction": ""
+			},
+			"P6fsZHQuKgv8R9cQ": {
+				"name": "Tamer Features",
+				"type": "ItemGrant",
+				"configuration": {
+					"items": [
+						{
+							"optional": false,
+							"sort": 0,
+							"uuid": "Compendium.loot-tavern-tamer.dnd5e-items.Item.PKJI1fbMDF0MJswV"
+						},
+						{
+							"optional": false,
+							"sort": 0,
+							"uuid": "Compendium.loot-tavern-tamer.dnd5e-items.Item.2HNZVuTxDlKOWOcu"
+						},
+						{
+							"uuid": "Compendium.loot-tavern-tamer.dnd5e-items.Item.xBaVNLxFApPqGXgp",
+							"optional": false,
+							"sort": 0
+						}
+					],
+					"optional": false,
+					"sorting": "m",
+					"spell": null
+				},
+				"flags": {},
+				"value": {},
+				"level": 2,
+				"hint": "",
+				"_id": "P6fsZHQuKgv8R9cQ",
+				"classRestriction": ""
+			},
+			"j1GuCRNIfBU9WcvJ": {
+				"name": "Tamer Features",
+				"type": "ItemGrant",
+				"configuration": {
+					"items": [
+						{
+							"optional": false,
+							"sort": 0,
+							"uuid": "Compendium.loot-tavern-tamer.dnd5e-items.Item.qSWR0ILNwOOmx4dk"
+						},
+						{
+							"uuid": "Compendium.loot-tavern-tamer.dnd5e-items.Item.jJt95hCIje7F7q3c",
+							"optional": false,
+							"sort": 0
+						}
+					],
+					"optional": false,
+					"sorting": "m",
+					"spell": null
+				},
+				"flags": {},
+				"value": {},
+				"level": 5,
+				"hint": "",
+				"classRestriction": "",
+				"_id": "j1GuCRNIfBU9WcvJ"
+			},
+			"S6nzKSycepLb8VaQ": {
+				"name": "Tamer Features",
+				"type": "ItemGrant",
+				"configuration": {
+					"items": [
+						{
+							"optional": false,
+							"sort": 0,
+							"uuid": "Compendium.loot-tavern-tamer.dnd5e-items.Item.FaARolaj1BmQWsRi"
+						},
+						{
+							"uuid": "Compendium.loot-tavern-tamer.dnd5e-items.Item.UOuA1EdcOQf8rfEb",
+							"optional": false,
+							"sort": 0
+						}
+					],
+					"optional": false,
+					"sorting": "m",
+					"spell": null
+				},
+				"flags": {},
+				"value": {},
+				"level": 6,
+				"hint": "",
+				"classRestriction": "",
+				"_id": "S6nzKSycepLb8VaQ"
+			},
+			"4gfOber74dYcyzwq": {
+				"name": "Tamer Features",
+				"type": "ItemGrant",
+				"configuration": {
+					"items": [
+						{
+							"uuid": "Compendium.loot-tavern-tamer.dnd5e-items.Item.YdscKt56dmrCJq55",
+							"optional": false,
+							"sort": 0
+						}
+					],
+					"optional": false,
+					"sorting": "m",
+					"spell": null
+				},
+				"flags": {},
+				"value": {},
+				"level": 13,
+				"hint": "",
+				"classRestriction": "",
+				"_id": "4gfOber74dYcyzwq"
+			},
+			"kVWdMx5BJwNDqQHW": {
+				"name": "Tamer Features",
+				"type": "ItemGrant",
+				"configuration": {
+					"items": [
+						{
+							"uuid": "Compendium.loot-tavern-tamer.dnd5e-items.Item.e6G20AKr3b4SnjVB",
+							"optional": false,
+							"sort": 0
+						}
+					],
+					"optional": false,
+					"sorting": "m",
+					"spell": null
+				},
+				"flags": {},
+				"value": {},
+				"level": 17,
+				"hint": "",
+				"classRestriction": "",
+				"_id": "kVWdMx5BJwNDqQHW"
+			},
+			"dcWykcOTVRh7gyj5": {
+				"name": "Tamer Features",
+				"type": "ItemGrant",
+				"configuration": {
+					"items": [
+						{
+							"uuid": "Compendium.loot-tavern-tamer.dnd5e-items.Item.bpu43BTwrJNujJ5b",
+							"optional": false,
+							"sort": 0
+						}
+					],
+					"optional": false,
+					"sorting": "m",
+					"spell": null
+				},
+				"flags": {},
+				"value": {},
+				"level": 20,
+				"hint": "",
+				"classRestriction": "",
+				"_id": "dcWykcOTVRh7gyj5"
+			},
+			"1P5PkLuPUzYcwfpV": {
+				"name": "",
+				"type": "Trait",
+				"_id": "1P5PkLuPUzYcwfpV",
+				"configuration": {
+					"allowReplacements": false,
+					"choices": [
+						{
+							"count": 2,
+							"pool": [
+								"skills:ani",
+								"skills:ins",
+								"skills:med",
+								"skills:nat",
+								"skills:prc",
+								"skills:per"
+							]
+						}
+					],
+					"grants": [],
+					"mode": "default"
+				},
+				"flags": {},
+				"level": 1,
+				"hint": "",
+				"classRestriction": ""
+			},
+			"himAMIFT9KTkw58F": {
+				"name": "",
+				"type": "Trait",
+				"_id": "himAMIFT9KTkw58F",
+				"configuration": {
+					"allowReplacements": false,
+					"choices": [],
+					"grants": [
+						"armor:lgt",
+						"armor:med",
+						"armor:shl"
+					],
+					"mode": "default"
+				},
+				"flags": {},
+				"level": 1,
+				"hint": "",
+				"classRestriction": ""
+			},
+			"XGcxUc2wWpawU9ve": {
+				"name": "",
+				"type": "Trait",
+				"_id": "XGcxUc2wWpawU9ve",
+				"configuration": {
+					"allowReplacements": false,
+					"choices": [],
+					"grants": [
+						"weapon:sim"
+					],
+					"mode": "default"
+				},
+				"flags": {},
+				"level": 1,
+				"hint": "",
+				"classRestriction": ""
+			},
+			"ThrWtBMyxg7fvSYu": {
+				"name": "",
+				"type": "Trait",
+				"_id": "ThrWtBMyxg7fvSYu",
+				"configuration": {
+					"allowReplacements": false,
+					"choices": [
+						{
+							"count": 1,
+							"pool": [
+								"tool:art:*",
+								"tool:music:*"
+							]
+						}
+					],
+					"grants": [],
+					"mode": "default"
+				},
+				"flags": {},
+				"level": 1,
+				"hint": "",
+				"classRestriction": ""
+			},
+			"RB0m2RSfojaL57b7": {
+				"name": "",
+				"type": "Trait",
+				"_id": "RB0m2RSfojaL57b7",
+				"configuration": {
+					"allowReplacements": false,
+					"choices": [],
+					"grants": [
+						"saves:con",
+						"saves:cha"
+					],
+					"mode": "default"
+				},
+				"flags": {},
+				"level": 1,
+				"hint": "",
+				"classRestriction": ""
+			},
+			"mRSbwZzHEsCu9tgB": {
+				"name": "Cantrips",
+				"type": "ScaleValue",
+				"_id": "mRSbwZzHEsCu9tgB",
+				"configuration": {
+					"identifier": "",
+					"type": "number",
+					"distance": {
+						"units": ""
+					},
+					"scale": {
+						"1": {
+							"value": 2
+						},
+						"10": {
+							"value": 3
+						},
+						"14": {
+							"value": 4
+						}
+					}
+				},
+				"flags": {},
+				"value": {},
+				"hint": "",
+				"classRestriction": ""
+			},
+			"Jq1OwizTXbAmmcfS": {
+				"name": "Prepared Spells",
+				"type": "ScaleValue",
+				"_id": "Jq1OwizTXbAmmcfS",
+				"configuration": {
+					"identifier": "",
+					"type": "number",
+					"distance": {
+						"units": ""
+					},
+					"scale": {
+						"1": {
+							"value": 2
+						},
+						"2": {
+							"value": 3
+						},
+						"3": {
+							"value": 4
+						},
+						"4": {
+							"value": 5
+						},
+						"5": {
+							"value": 6
+						},
+						"7": {
+							"value": 7
+						},
+						"9": {
+							"value": 9
+						},
+						"11": {
+							"value": 10
+						},
+						"13": {
+							"value": 11
+						},
+						"15": {
+							"value": 12
+						},
+						"17": {
+							"value": 14
+						},
+						"19": {
+							"value": 15
+						}
+					}
+				},
+				"flags": {},
+				"value": {},
+				"hint": "",
+				"classRestriction": ""
+			},
+			"RQnsanqgRhaAjRAT": {
+				"name": "Tamer Features",
+				"type": "ItemGrant",
+				"configuration": {
+					"items": [
+						{
+							"uuid": "Compendium.loot-tavern-tamer.dnd5e-items.Item.M5mPotPiHcOThdye",
+							"optional": false,
+							"sort": 0
+						}
+					],
+					"optional": false,
+					"sorting": "m",
+					"spell": null
+				},
+				"flags": {},
+				"value": {},
+				"level": 3,
+				"hint": "",
+				"classRestriction": "",
+				"_id": "RQnsanqgRhaAjRAT"
+			}
+		},
+		"description": {
+			"value": "<p>Flourishing a gilded skull snatched from within the folds of a cloak, a dwarf summons a fierce-eyed angel in a flare of blinding radiance, emphatically encouraging it to fantastical feats of fury.</p><p>Beaming from ear to ear, a chemical-stained gnome admires her handiwork amongst the clutter of her laboratory: a “snektopus”—eight venom-fanged maws perfectly spliced with the intelligence of a cephalopod.</p><p>Coughing in the smoking ruins of the cultists’ former hideout, a tiefling gives their fire-infused owlbear a playful rub behind the ears, contemplating a job well done and the rewards to be claimed.</p><p>Whether imbuing their companions with the primordial elements, enhancing them through the ‘very tiny stitches’ of biomancy, or inciting them with words of encouragement, Tamers work through their captured friends. Alone, a Tamer possesses little in the way of destructive ability. With carefully selected companions, a Tamer can become an unstoppable menagerie of mayhem.</p><h3>Becoming a Tamer…</h3><h4>As a Level 1 Character</h4><ul><li><p>Gain all the traits in the Core Tamer Traits table.</p></li></ul><ul><li><p>Gain the Tamer’s level 1 features, which are listed in the Tamer Features table.</p></li></ul><h4>As a Multiclass Character</h4><ul><li><p>Gain the following traits from the Core Tamer Traits table: Hit Point Die, proficiency with Simple weapons, and training with Light armour.</p></li><li><p>Gain the Tamer’s level 1 features, which are listed in the Tamer Features table. See the multiclassing rules in the 5e rules to determine your available spell slots.</p></li></ul>",
+			"chat": ""
+		},
+		"identifier": "tamer",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"startingEquipment": [
+			{
+				"type": "linked",
+				"count": null,
+				"key": "Compendium.dnd5e.equipment24.Item.phbarmStuddedLea",
+				"requiresProficiency": false,
+				"_id": "wHFi8hEcTpFh8lVA",
+				"group": "",
+				"sort": 100000
+			},
+			{
+				"type": "linked",
+				"count": null,
+				"key": "Compendium.dnd5e.equipment24.Item.phbarmShield0000",
+				"requiresProficiency": false,
+				"_id": "951eBlS9N5vTwvRg",
+				"group": "",
+				"sort": 200000
+			},
+			{
+				"type": "linked",
+				"count": null,
+				"key": "Compendium.dnd5e.equipment24.Item.phbwepSpear00000",
+				"requiresProficiency": false,
+				"_id": "LL8uAIVRR7qWRFLo",
+				"group": "",
+				"sort": 300000
+			},
+			{
+				"type": "linked",
+				"count": null,
+				"key": "Compendium.dnd5e.equipment24.Item.phbwepLightCross",
+				"requiresProficiency": false,
+				"_id": "J7tTlc8pdjhQdtpk",
+				"group": "",
+				"sort": 400000
+			},
+			{
+				"type": "linked",
+				"count": 20,
+				"key": "Compendium.dnd5e.equipment24.Item.phbamoBolts00000",
+				"requiresProficiency": false,
+				"_id": "TR4Yi3VLf7RpuIPw",
+				"group": "",
+				"sort": 500000
+			},
+			{
+				"type": "linked",
+				"count": null,
+				"key": "Compendium.dnd5e.equipment24.Item.phbagNet00000000",
+				"requiresProficiency": false,
+				"_id": "bPBJxePDrxGtfyXD",
+				"group": "",
+				"sort": 600000
+			},
+			{
+				"type": "OR",
+				"requiresProficiency": false,
+				"_id": "BMlImnSTSOJbn5Jl",
+				"group": "",
+				"sort": 700000
+			},
+			{
+				"type": "tool",
+				"count": null,
+				"key": "art",
+				"requiresProficiency": false,
+				"_id": "f5A9C1rGCrqKHT0C",
+				"group": "BMlImnSTSOJbn5Jl",
+				"sort": 1000000
+			},
+			{
+				"type": "tool",
+				"count": null,
+				"key": "music",
+				"requiresProficiency": false,
+				"_id": "YiTnAGbZeU8Yi7si",
+				"group": "BMlImnSTSOJbn5Jl",
+				"sort": 1100000
+			},
+			{
+				"type": "currency",
+				"count": 9,
+				"key": "gp",
+				"requiresProficiency": false,
+				"_id": "SoE5Sgm9ctl5Ifnm",
+				"group": "",
+				"sort": 800000
+			},
+			{
+				"type": "linked",
+				"count": null,
+				"key": "Compendium.dnd5e.equipment24.Item.phbagExplorersPa",
+				"requiresProficiency": false,
+				"_id": "ZQdU5hAoJ58JeEZ5",
+				"group": "",
+				"sort": 750000
+			}
+		],
+		"hd": {
+			"additional": "",
+			"denomination": "d8",
+			"spent": 0
+		},
+		"levels": 1,
+		"primaryAbility": {
+			"value": [
+				"int",
+				"wis",
+				"cha"
+			],
+			"all": false
+		},
+		"properties": [],
+		"spellcasting": {
+			"progression": "half",
+			"preparation": {
+				"formula": "@scale.tamer.prepared-spells"
+			},
+			"ability": "wis"
+		},
+		"wealth": "125"
+	},
+	"effects": [],
+	"folder": null,
+	"sort": 0,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1794792261133,
+		"modifiedTime": 1795409689836,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!E6AoEUijejcxNYlu"
+}

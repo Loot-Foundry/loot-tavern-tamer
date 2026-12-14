@@ -1,0 +1,228 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Detect Emotion",
+	"type": "spell",
+	"_id": "UQm8Ey4Oo7xBRd5p",
+	"img": "icons/magic/control/buff-flight-wings-runes-purple.webp",
+	"system": {
+		"activities": {
+			"G2imWM7KvET8820u": {
+				"type": "utility",
+				"name": "",
+				"_id": "G2imWM7KvET8820u",
+				"img": null,
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": []
+				},
+				"visibility": {
+					"level": {},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false
+				}
+			},
+			"lxoFvXeGwIFGVKT5": {
+				"type": "save",
+				"name": "",
+				"_id": "lxoFvXeGwIFGVKT5",
+				"img": "",
+				"sort": 100000,
+				"activation": {
+					"type": "bonus",
+					"override": false,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": true
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "ft",
+					"override": true,
+					"special": "",
+					"value": "15"
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"type": ""
+					},
+					"affects": {
+						"choice": false,
+						"type": "creature",
+						"count": "1",
+						"special": ""
+					},
+					"override": true,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"damage": {
+					"onSave": "none",
+					"parts": []
+				},
+				"save": {
+					"ability": [
+						"wis"
+					],
+					"dc": {
+						"calculation": "spellcasting",
+						"formula": ""
+					},
+					"visible": true,
+					"bonus": ""
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Bard, Druid, Sorcerer, Tamer</p><p>You gain a preternatural ability to detect the most prominent emotion of creatures near you. As part of the action you use to cast this spell and as a Bonus Action on subsequent turns, you can focus on one creature you can see within <strong>15 feet</strong> of you. The creature must succeed on a <strong>Wisdom saving throw</strong>, or you learn which emotion it feels most strongly at that moment.</p><p><em><strong>Cantrip Upgrade.</strong></em> The range at which you can detect a creature’s emotion doubles when you reach levels 5 (<strong>30 feet</strong>), 11 (<strong>60 feet</strong>), and 17 (<strong>120 feet</strong>).</p>",
+			"chat": ""
+		},
+		"identifier": "detect-emotion",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "bonus",
+			"condition": ""
+		},
+		"duration": {
+			"units": "minute",
+			"expiry": "turnEnd",
+			"value": "1"
+		},
+		"level": 0,
+		"materials": {
+			"value": "",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"somatic",
+			"concentration"
+		],
+		"range": {
+			"units": "self",
+			"special": "",
+			"value": ""
+		},
+		"school": "div",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "self",
+				"special": ""
+			}
+		}
+	},
+	"effects": [],
+	"sort": 3100000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796653783914,
+		"modifiedTime": 1797223838471,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!UQm8Ey4Oo7xBRd5p"
+}

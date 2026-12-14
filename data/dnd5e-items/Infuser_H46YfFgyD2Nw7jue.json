@@ -1,0 +1,356 @@
+{
+	"name": "Infuser",
+	"type": "subclass",
+	"_id": "H46YfFgyD2Nw7jue",
+	"img": "icons/magic/fire/flame-burning-hand-white.webp",
+	"system": {
+		"advancement": {
+			"aGkAqorhhu8zi5Lr": {
+				"name": "Infuser Features",
+				"type": "ItemGrant",
+				"_id": "aGkAqorhhu8zi5Lr",
+				"configuration": {
+					"items": [
+						{
+							"uuid": "Compendium.loot-tavern-tamer.dnd5e-items.Item.OUixLUTvmLzF04eH",
+							"optional": false,
+							"sort": 0
+						}
+					],
+					"optional": false,
+					"sorting": "m",
+					"spell": null
+				},
+				"flags": {},
+				"value": {},
+				"level": 3,
+				"hint": ""
+			},
+			"X031jql6lKY7Ru4v": {
+				"name": "Infuser Features",
+				"type": "ItemGrant",
+				"configuration": {
+					"items": [
+						{
+							"uuid": "Compendium.loot-tavern-tamer.dnd5e-items.Item.7vv7f3eDpRajkRDZ",
+							"optional": false,
+							"sort": 0
+						}
+					],
+					"optional": false,
+					"sorting": "m",
+					"spell": null
+				},
+				"flags": {},
+				"value": {},
+				"level": 7,
+				"hint": "",
+				"_id": "X031jql6lKY7Ru4v"
+			},
+			"ZK5BDpEGGkmp6JsV": {
+				"name": "Infuser Features",
+				"type": "ItemGrant",
+				"configuration": {
+					"items": [
+						{
+							"uuid": "Compendium.loot-tavern-tamer.dnd5e-items.Item.tSwMu0XlbumXBtB4",
+							"optional": false,
+							"sort": 0
+						}
+					],
+					"optional": false,
+					"sorting": "m",
+					"spell": null
+				},
+				"flags": {},
+				"value": {},
+				"level": 10,
+				"hint": "",
+				"_id": "ZK5BDpEGGkmp6JsV"
+			},
+			"OhVNu5L5oPk8Vzk6": {
+				"name": "Infuser Features",
+				"type": "ItemGrant",
+				"configuration": {
+					"items": [
+						{
+							"uuid": "Compendium.loot-tavern-tamer.dnd5e-items.Item.kQJimmZR9uX85RaP",
+							"optional": false,
+							"sort": 0
+						}
+					],
+					"optional": false,
+					"sorting": "m",
+					"spell": null
+				},
+				"flags": {},
+				"value": {},
+				"level": 14,
+				"hint": "",
+				"_id": "OhVNu5L5oPk8Vzk6"
+			},
+			"VugUqwc5mU3Qucwb": {
+				"name": "Infuser Spells",
+				"type": "ItemGrant",
+				"_id": "VugUqwc5mU3Qucwb",
+				"configuration": {
+					"items": [
+						{
+							"optional": false,
+							"sort": 0,
+							"uuid": "Compendium.dnd5e.spells24.Item.phbsplHellishReb"
+						},
+						{
+							"uuid": "Compendium.loot-tavern-tamer.dnd5e-items.Item.oNOCBWZFn4Dm3QD6",
+							"optional": false,
+							"sort": 0
+						}
+					],
+					"optional": false,
+					"sorting": "m",
+					"spell": {
+						"ability": [
+							"int",
+							"wis",
+							"cha"
+						],
+						"method": "spell",
+						"uses": {
+							"max": "",
+							"per": "",
+							"requireSlot": false
+						},
+						"prepared": 2
+					}
+				},
+				"flags": {},
+				"value": {},
+				"level": 3,
+				"hint": "<p>Your elemental affinity ensures you always have certain spells ready. When you reach certain Tamer levels, you thereafter always have the granted spells prepared.</p>"
+			},
+			"Hcvfnr7rAfY5aWiJ": {
+				"name": "Infuser Spells",
+				"type": "ItemGrant",
+				"configuration": {
+					"items": [
+						{
+							"optional": false,
+							"sort": 0,
+							"uuid": "Compendium.loot-tavern-tamer.dnd5e-items.Item.RFxCrxgxwrTa63ja"
+						},
+						{
+							"uuid": "Compendium.loot-tavern-tamer.dnd5e-items.Item.Gxyf8yrG0d1UVAAv",
+							"optional": false,
+							"sort": 0
+						}
+					],
+					"optional": false,
+					"sorting": "m",
+					"spell": {
+						"ability": [
+							"int",
+							"wis",
+							"cha"
+						],
+						"method": "spell",
+						"uses": {
+							"max": "",
+							"per": "",
+							"requireSlot": false
+						},
+						"prepared": 2
+					}
+				},
+				"flags": {},
+				"value": {},
+				"level": 5,
+				"hint": "<p>Your elemental affinity ensures you always have certain spells ready. When you reach certain Tamer levels, you thereafter always have the granted spells prepared.</p>",
+				"_id": "Hcvfnr7rAfY5aWiJ"
+			},
+			"TkYdAapVKvxIKDAG": {
+				"name": "Infuser Spells",
+				"type": "ItemGrant",
+				"configuration": {
+					"items": [
+						{
+							"optional": false,
+							"sort": 0,
+							"uuid": "Compendium.dnd5e.spells24.Item.phbProtectionFro"
+						},
+						{
+							"uuid": "Compendium.dnd5e.spells24.Item.phbsplWindWall00",
+							"optional": false,
+							"sort": 0
+						}
+					],
+					"optional": false,
+					"sorting": "m",
+					"spell": {
+						"ability": [
+							"int",
+							"wis",
+							"cha"
+						],
+						"method": "spell",
+						"uses": {
+							"max": "",
+							"per": "",
+							"requireSlot": false
+						},
+						"prepared": 2
+					}
+				},
+				"flags": {},
+				"value": {},
+				"level": 9,
+				"hint": "<p>Your elemental affinity ensures you always have certain spells ready. When you reach certain Tamer levels, you thereafter always have the granted spells prepared.</p>",
+				"_id": "TkYdAapVKvxIKDAG"
+			},
+			"liPPkk2Hp9uouJBK": {
+				"name": "Infuser Spells",
+				"type": "ItemGrant",
+				"configuration": {
+					"items": [
+						{
+							"optional": false,
+							"sort": 0,
+							"uuid": "Compendium.dnd5e.spells24.Item.phbsplControlWat"
+						},
+						{
+							"uuid": "Compendium.dnd5e.spells24.Item.phbsplFireShield",
+							"optional": false,
+							"sort": 0
+						}
+					],
+					"optional": false,
+					"sorting": "m",
+					"spell": {
+						"ability": [
+							"int",
+							"wis",
+							"cha"
+						],
+						"method": "spell",
+						"uses": {
+							"max": "",
+							"per": "",
+							"requireSlot": false
+						},
+						"prepared": 2
+					}
+				},
+				"flags": {},
+				"value": {},
+				"level": 13,
+				"hint": "<p>Your elemental affinity ensures you always have certain spells ready. When you reach certain Tamer levels, you thereafter always have the granted spells prepared.</p>",
+				"_id": "liPPkk2Hp9uouJBK"
+			},
+			"nOJg0axllmZp6ut1": {
+				"name": "Infuser Spells",
+				"type": "ItemGrant",
+				"configuration": {
+					"items": [
+						{
+							"optional": false,
+							"sort": 100000,
+							"uuid": "Compendium.dnd5e.spells24.Item.phbsplWallofSton"
+						},
+						{
+							"optional": false,
+							"sort": 0,
+							"uuid": "Compendium.loot-tavern-tamer.dnd5e-items.Item.K9J6fzGJLw6G67Ty"
+						}
+					],
+					"optional": false,
+					"sorting": "m",
+					"spell": {
+						"ability": [
+							"int",
+							"wis",
+							"cha"
+						],
+						"method": "spell",
+						"uses": {
+							"max": "",
+							"per": "",
+							"requireSlot": false
+						},
+						"prepared": 2
+					}
+				},
+				"flags": {},
+				"value": {},
+				"level": 17,
+				"hint": "<p>Your elemental affinity ensures you always have certain spells ready. When you reach certain Tamer levels, you thereafter always have the granted spells prepared.</p>",
+				"_id": "nOJg0axllmZp6ut1"
+			},
+			"JNub1GgMHHSI1AeG": {
+				"name": "Infuse Damage",
+				"type": "ScaleValue",
+				"_id": "JNub1GgMHHSI1AeG",
+				"configuration": {
+					"identifier": "infuse",
+					"type": "dice",
+					"distance": {
+						"units": ""
+					},
+					"scale": {
+						"3": {
+							"number": 1,
+							"faces": 4
+						},
+						"7": {
+							"faces": 6
+						},
+						"10": {
+							"faces": 8
+						},
+						"14": {
+							"faces": 10
+						}
+					}
+				},
+				"flags": {},
+				"value": {},
+				"hint": ""
+			}
+		},
+		"description": {
+			"value": "<p><em>Infuse Companions with Elemental Power</em></p><p>Infusers meld the power of the elements with their companions through the act of summoning. How you came across this power is anyone’s guess. Perhaps you took a tumble across the Elemental Flux during an inter-planar voyage, were born with some primordial heritage, or were tutored by an elementalist wizard. However it happened, you have the ability to empower those with which you are most closely bonded: your companions.</p>",
+			"chat": ""
+		},
+		"identifier": "infuser",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"classIdentifier": "tamer",
+		"spellcasting": {
+			"progression": "none",
+			"preparation": {
+				"formula": ""
+			},
+			"ability": ""
+		}
+	},
+	"effects": [],
+	"folder": null,
+	"sort": 0,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1794796208039,
+		"modifiedTime": 1797261806396,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!H46YfFgyD2Nw7jue"
+}

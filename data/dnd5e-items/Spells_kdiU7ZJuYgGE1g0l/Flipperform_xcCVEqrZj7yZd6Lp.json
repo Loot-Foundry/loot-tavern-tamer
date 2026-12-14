@@ -1,0 +1,215 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Flipperform",
+	"type": "spell",
+	"_id": "xcCVEqrZj7yZd6Lp",
+	"img": "icons/creatures/fish/fish-shark-swimming.webp",
+	"system": {
+		"activities": {
+			"BMxCtx9Jq9FoaWGT": {
+				"type": "utility",
+				"name": "",
+				"_id": "BMxCtx9Jq9FoaWGT",
+				"img": null,
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "ZCdZv6tskAo47zT4",
+						"uuid": null,
+						"level": {}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": []
+				},
+				"visibility": {
+					"level": {},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Druid, Ranger, Sorcerer, Tamer, Wizard</p><p>You change the morphology of a willing creature within range. It grows webbed fingers and gains a Swim Speed equal to its Walk Speed.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> You can target one additional creature, and the duration of the spell doubles, for each spell slot level above 1.</p>",
+			"chat": ""
+		},
+		"identifier": "flipperform",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "inst",
+			"expiry": null
+		},
+		"level": 1,
+		"materials": {
+			"value": "a fish's fin",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material",
+			"ritual"
+		],
+		"range": {
+			"units": "ft",
+			"special": "",
+			"value": "30"
+		},
+		"school": "trs",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "willing",
+				"count": "1",
+				"special": ""
+			}
+		}
+	},
+	"effects": [
+		{
+			"name": "Flipperform",
+			"img": "icons/creatures/fish/fish-shark-swimming.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.xcCVEqrZj7yZd6Lp",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.attributes.movement.swim",
+						"type": "add",
+						"value": "@attributes.movement.walk",
+						"phase": "initial",
+						"_id": "XjchvLtYBgiyqE3V",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "ZCdZv6tskAo47zT4",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": null,
+				"units": "seconds",
+				"expiry": null,
+				"expired": false
+			},
+			"description": "<p>You change the morphology of a willing creature within range. It grows webbed fingers and gains a Swim Speed equal to its Walk Speed.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797108169047,
+				"modifiedTime": 1797108199204,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!xcCVEqrZj7yZd6Lp.ZCdZv6tskAo47zT4"
+		}
+	],
+	"sort": 5600000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796653966131,
+		"modifiedTime": 1797136039040,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!xcCVEqrZj7yZd6Lp"
+}

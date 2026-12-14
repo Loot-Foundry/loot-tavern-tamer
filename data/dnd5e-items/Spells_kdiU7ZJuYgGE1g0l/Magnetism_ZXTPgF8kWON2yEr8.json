@@ -1,0 +1,322 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Magnetism",
+	"type": "spell",
+	"_id": "ZXTPgF8kWON2yEr8",
+	"img": "icons/magic/control/energy-stream-link-large-white.webp",
+	"system": {
+		"activities": {
+			"1enW1Tlrr5rUlCwx": {
+				"type": "save",
+				"name": "Cast",
+				"_id": "1enW1Tlrr5rUlCwx",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"damage": {
+					"onSave": "half",
+					"parts": []
+				},
+				"save": {
+					"ability": [
+						"str"
+					],
+					"dc": {
+						"calculation": "spellcasting",
+						"formula": ""
+					},
+					"visible": true,
+					"bonus": ""
+				}
+			},
+			"TLYKPuwOdoZkzVm7": {
+				"type": "check",
+				"name": "",
+				"_id": "TLYKPuwOdoZkzVm7",
+				"img": "",
+				"sort": 100000,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": false,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"check": {
+					"associated": [
+						"ath"
+					],
+					"dc": {
+						"calculation": "spellcasting",
+						"formula": ""
+					},
+					"visible": true,
+					"ability": "",
+					"bonus": ""
+				}
+			},
+			"FxoF6lDA2FckCaBT": {
+				"type": "damage",
+				"name": "",
+				"_id": "FxoF6lDA2FckCaBT",
+				"img": "",
+				"sort": 200000,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": false,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"damage": {
+					"critical": {
+						"allow": false
+					},
+					"parts": [
+						{
+							"custom": {
+								"enabled": false,
+								"formula": ""
+							},
+							"number": 2,
+							"denomination": 8,
+							"bonus": "",
+							"modifiers": [],
+							"types": [
+								"bludgeoning"
+							],
+							"scaling": {
+								"mode": "whole",
+								"number": 1,
+								"formula": ""
+							}
+						}
+					]
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Bard, Sorcerer, Tamer, Warlock, Wizard</p><p>You magnetically charge two targets, which can be metal objects or creatures wearing metal armour or made of metal, that you can see within range. Until the end of your next turn, the first time the targets are within <strong>30 feet</strong> of each other, each target must make a <strong>Strength saving throw</strong>. A creature has <strong>Disadvantage</strong> on this saving throw if it is not holding onto an object anchored to a surface. Objects that weigh equal to or less than thirty times your spellcasting ability score in pounds automatically fail this saving throw; objects that weigh more automatically succeed.</p><p>On a failed save, a target immediately flies <strong>30 feet</strong> in a straight line towards the other target, and its Speed is reduced to <strong>0</strong> until the end of your next turn. Until the end of your next turn, the two targets can only be separated if a creature within reach uses its action to make a <strong>Strength (Athletics)</strong> check against your <strong>spell save DC</strong> to separate the two creatures, ending the spell on a success. If both targets fail the saving throw, each takes <strong>2d8</strong> Bludgeoning damage when they collide.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> The range of the spell, the distance between the two targets when they must make their saving throw, and the distance a target flies all increase by <strong>10 feet</strong>, and the damage increases by <strong>1d8</strong>, for each spell slot level above 1.</p>",
+			"chat": ""
+		},
+		"identifier": "magnetism",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "bonus",
+			"condition": ""
+		},
+		"duration": {
+			"units": "round",
+			"expiry": null,
+			"value": "1"
+		},
+		"level": 1,
+		"materials": {
+			"value": "a piece of meteorite",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material"
+		],
+		"range": {
+			"units": "ft",
+			"special": "",
+			"value": "30"
+		},
+		"school": "trs",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "creatureOrObject",
+				"count": "2",
+				"special": ""
+			}
+		}
+	},
+	"effects": [],
+	"sort": 3500000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796653996077,
+		"modifiedTime": 1797223741362,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!ZXTPgF8kWON2yEr8"
+}

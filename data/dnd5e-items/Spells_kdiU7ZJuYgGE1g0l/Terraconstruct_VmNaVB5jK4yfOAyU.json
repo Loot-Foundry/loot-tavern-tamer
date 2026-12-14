@@ -1,0 +1,399 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Terraconstruct",
+	"type": "spell",
+	"_id": "VmNaVB5jK4yfOAyU",
+	"img": "icons/magic/earth/barrier-stone-brown-green.webp",
+	"system": {
+		"activities": {
+			"XuxhcC6QSzEyGZtZ": {
+				"type": "heal",
+				"name": "",
+				"_id": "XuxhcC6QSzEyGZtZ",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "pgKfxgvWYfEnNS4h",
+						"uuid": null,
+						"level": {}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"healing": {
+					"types": [
+						"temphp"
+					],
+					"custom": {
+						"enabled": false
+					},
+					"modifiers": [],
+					"scaling": {
+						"number": 1,
+						"mode": "whole"
+					},
+					"number": 4,
+					"denomination": 8,
+					"bonus": ""
+				}
+			},
+			"634IJEBXtJjv6SQY": {
+				"type": "damage",
+				"name": "Unarmed Strike damage",
+				"_id": "634IJEBXtJjv6SQY",
+				"img": "",
+				"sort": 100000,
+				"activation": {
+					"type": "action",
+					"override": true
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": false,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": true
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "spec",
+					"override": true,
+					"special": ""
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"type": ""
+					},
+					"affects": {
+						"choice": false,
+						"type": "creature",
+						"count": "",
+						"special": ""
+					},
+					"override": true,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"damage": {
+					"critical": {
+						"allow": false
+					},
+					"parts": [
+						{
+							"custom": {
+								"enabled": false,
+								"formula": ""
+							},
+							"number": 1,
+							"denomination": 10,
+							"bonus": "+@abilities.str.mod",
+							"modifiers": [],
+							"types": [
+								"bludgeoning"
+							],
+							"scaling": {
+								"mode": "",
+								"number": 1
+							}
+						}
+					]
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Druid, Ranger, Tamer</p><p>You create a hard ceramic shell around yourself for the duration. You gain <strong>4d8</strong> Temporary Hit Points, and the spell ends early when you lose all of them. For the duration, your size becomes Large unless it’s already bigger, you have <strong>Resistance</strong> to Acid, Cold, Fire, Lightning, Piercing, and Slashing damage, and you have <strong>Vulnerability</strong> to Bludgeoning and Thunder damage.</p><p>Additionally, when you deal damage with an Unarmed Strike, you can deal Bludgeoning damage equal to <strong>1d10</strong> plus your Strength modifier, instead of the strike’s normal damage.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> The Temporary Hit Points increase by <strong>1d8</strong> for each spell slot level above 3.</p>",
+			"chat": ""
+		},
+		"identifier": "terraconstruct",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "hour",
+			"expiry": null,
+			"value": "1"
+		},
+		"level": 3,
+		"materials": {
+			"value": "some wet clay",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material"
+		],
+		"range": {
+			"units": "self",
+			"special": ""
+		},
+		"school": "trs",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "self"
+			}
+		}
+	},
+	"effects": [
+		{
+			"name": "Terraconstruct",
+			"img": "icons/magic/earth/barrier-stone-brown-green.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.VmNaVB5jK4yfOAyU",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "acid",
+						"phase": "initial",
+						"_id": "gaXQIOgYbyszL9R0",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "cold",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "8rKQVfP6RpiCrqHw"
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "fire",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "0yUL07xW6eJYhefl"
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "lightning",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "O8e8hhlqeg68pMnF"
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "piercing",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "tDNrm7dxe8q9y5RT"
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "slashing",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "YZUR2IKD0QskXj5M"
+					},
+					{
+						"key": "system.traits.dv.value",
+						"type": "add",
+						"value": "bludgeoning",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "sBQUQTZCK1w1pe0L"
+					},
+					{
+						"key": "system.traits.dv.value",
+						"type": "add",
+						"value": "thunder",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "y8Ol5cPMVkcOF40S"
+					},
+					{
+						"key": "system.traits.size",
+						"type": "upgrade",
+						"value": "lg",
+						"phase": "initial",
+						"_id": "tle1qbEPX9WHWcAP",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "pgKfxgvWYfEnNS4h",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 1,
+				"units": "hours",
+				"expiry": "turnEnd",
+				"expired": false
+			},
+			"description": "<p>You gain <strong>4d8</strong> Temporary Hit Points, and the spell ends early when you lose all of them. For the duration, your size becomes Large unless it’s already bigger, you have <strong>Resistance</strong> to Acid, Cold, Fire, Lightning, Piercing, and Slashing damage, and you have <strong>Vulnerability</strong> to Bludgeoning and Thunder damage.</p><p>Additionally, when you deal damage with an Unarmed Strike, you can deal Bludgeoning damage equal to <strong>1d10</strong> plus your Strength modifier, instead of the strike’s normal damage.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797223123488,
+				"modifiedTime": 1797223330022,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!VmNaVB5jK4yfOAyU.pgKfxgvWYfEnNS4h"
+		}
+	],
+	"sort": 3300000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654224874,
+		"modifiedTime": 1797223123506,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!VmNaVB5jK4yfOAyU"
+}

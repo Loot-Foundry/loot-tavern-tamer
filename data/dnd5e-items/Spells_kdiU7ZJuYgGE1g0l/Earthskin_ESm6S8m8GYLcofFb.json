@@ -1,0 +1,231 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Earthskin",
+	"type": "spell",
+	"_id": "ESm6S8m8GYLcofFb",
+	"img": "icons/magic/earth/strike-fist-stone.webp",
+	"system": {
+		"activities": {
+			"UEQ3si5sOEH5CCBg": {
+				"type": "heal",
+				"name": "Temporary Hit Points",
+				"_id": "UEQ3si5sOEH5CCBg",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "XaLVMrezgRbMxBOr",
+						"uuid": null,
+						"level": {}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"healing": {
+					"types": [
+						"temphp"
+					],
+					"custom": {
+						"enabled": false
+					},
+					"modifiers": [],
+					"scaling": {
+						"number": 1,
+						"mode": ""
+					},
+					"number": 2,
+					"denomination": 4,
+					"bonus": ""
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Druid, Ranger, Sorcerer, Tamer, Wizard</p><p>At your touch, the skin of a willing creature hardens with stone-like fortification. Its Speed is reduced by <strong>5 feet</strong> and, when you cast this spell and at the start of each of the target’s turns, it gains <strong>2d4</strong> Temporary Hit Points. When the spell ends, the target loses any remaining Temporary Hit Points granted by this spell.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> You can target one additional creature for each spell slot level above 2.</p>",
+			"chat": ""
+		},
+		"identifier": "earthskin",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "minute",
+			"expiry": null,
+			"value": "10"
+		},
+		"level": 2,
+		"materials": {
+			"value": "",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material"
+		],
+		"range": {
+			"units": "touch",
+			"special": ""
+		},
+		"school": "trs",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "willing",
+				"count": "1",
+				"special": ""
+			}
+		}
+	},
+	"effects": [
+		{
+			"name": "Earthskin",
+			"img": "icons/magic/earth/strike-fist-stone.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.ESm6S8m8GYLcofFb",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.attributes.movement.bonus",
+						"type": "add",
+						"value": -5,
+						"phase": "initial",
+						"_id": "OFowv4vZFIZFsAPn",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "XaLVMrezgRbMxBOr",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 600,
+				"units": "seconds",
+				"expiry": "turnStart",
+				"expired": false
+			},
+			"description": "<p>Its Speed is reduced by <strong>5 feet</strong> and, when you cast this spell and at the start of each of the target’s turns, it gains <strong>2d4</strong> Temporary Hit Points. When the spell ends, the target loses any remaining Temporary Hit Points granted by this spell.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797105853839,
+				"modifiedTime": 1797105910361,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!ESm6S8m8GYLcofFb.XaLVMrezgRbMxBOr"
+		}
+	],
+	"sort": 1800000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654047630,
+		"modifiedTime": 1797223828653,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!ESm6S8m8GYLcofFb"
+}

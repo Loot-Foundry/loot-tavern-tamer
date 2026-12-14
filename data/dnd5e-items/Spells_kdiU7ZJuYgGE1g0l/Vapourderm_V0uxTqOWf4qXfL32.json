@@ -1,0 +1,296 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Vapourderm",
+	"type": "spell",
+	"_id": "V0uxTqOWf4qXfL32",
+	"img": "icons/magic/air/wind-stream-purple-blue.webp",
+	"system": {
+		"activities": {
+			"KDhtXX2Rr5kk30OF": {
+				"type": "utility",
+				"name": "Cast",
+				"_id": "KDhtXX2Rr5kk30OF",
+				"img": null,
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "6eSzTJvZLF8KsAsq",
+						"uuid": null,
+						"level": {}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": []
+				},
+				"visibility": {
+					"level": {},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false
+				}
+			},
+			"ujObVCrG4NrhwAmV": {
+				"type": "damage",
+				"name": "",
+				"_id": "ujObVCrG4NrhwAmV",
+				"img": "",
+				"sort": 100000,
+				"activation": {
+					"type": "",
+					"override": true,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": false,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": true
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "spec",
+					"override": true,
+					"special": ""
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"type": "radius",
+						"size": "5",
+						"count": ""
+					},
+					"affects": {
+						"choice": false,
+						"type": "creature",
+						"count": "",
+						"special": ""
+					},
+					"override": true,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"damage": {
+					"critical": {
+						"allow": false
+					},
+					"parts": [
+						{
+							"custom": {
+								"enabled": false,
+								"formula": ""
+							},
+							"number": 4,
+							"denomination": 6,
+							"bonus": "",
+							"modifiers": [],
+							"types": [
+								"fire"
+							],
+							"scaling": {
+								"mode": "whole",
+								"number": 1
+							}
+						}
+					]
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Cleric, Druid, Sorcerer, Tamer, Warlock, Wizard</p><p>You touch a willing creature, reinforcing its skin as you cause it to bloat with stored steam. Whenever the target takes <strong>5</strong>+ Piercing or Slashing damage in a single instance, it emits a gout of scalding steam, and each creature within <strong>5 feet</strong> of it takes 14 (<strong>4d6</strong>) Fire damage. Once this effect has triggered, it can’t trigger again until the start of the target’s next turn.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> The damage increases by <strong>1d6</strong> for each spell slot level above 2.</p>",
+			"chat": ""
+		},
+		"identifier": "vapourderm",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "minute",
+			"expiry": null,
+			"value": "1"
+		},
+		"level": 2,
+		"materials": {
+			"value": "a piece of cactice",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"somatic",
+			"material",
+			"concentration"
+		],
+		"range": {
+			"units": "touch",
+			"special": ""
+		},
+		"school": "trs",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "willing",
+				"count": "1",
+				"special": ""
+			}
+		}
+	},
+	"effects": [
+		{
+			"name": "Vapourderm",
+			"img": "icons/magic/air/wind-stream-purple-blue.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.V0uxTqOWf4qXfL32",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "6eSzTJvZLF8KsAsq",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 60,
+				"units": "seconds",
+				"expiry": "turnEnd",
+				"expired": false
+			},
+			"description": "<p>Whenever this creature takes <strong>5</strong>+ Piercing or Slashing damage in a single instance, it emits a gout of scalding steam, and each creature within <strong>5 feet</strong> of it takes 14 (<strong>4d6</strong>) Fire damage. Once this effect has triggered, it can’t trigger again until the start of this creature's next turn.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797223523880,
+				"modifiedTime": 1797223584887,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!V0uxTqOWf4qXfL32.6eSzTJvZLF8KsAsq"
+		}
+	],
+	"sort": 3200000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654176042,
+		"modifiedTime": 1797223619524,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!V0uxTqOWf4qXfL32"
+}

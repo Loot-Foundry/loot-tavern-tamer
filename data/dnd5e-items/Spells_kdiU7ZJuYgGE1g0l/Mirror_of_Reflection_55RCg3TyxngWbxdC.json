@@ -1,0 +1,239 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Mirror of Reflection",
+	"type": "spell",
+	"_id": "55RCg3TyxngWbxdC",
+	"img": "icons/commodities/treasure/token-silver-blue.webp",
+	"system": {
+		"activities": {
+			"4woigCUCN1MMBzGo": {
+				"type": "utility",
+				"name": "Cast",
+				"_id": "4woigCUCN1MMBzGo",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"type": "sphere",
+						"size": "10",
+						"count": ""
+					},
+					"affects": {
+						"choice": false,
+						"type": ""
+					},
+					"override": true,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false,
+					"name": "",
+					"formula": ""
+				}
+			},
+			"mzrhsPDtZg4wAiyW": {
+				"type": "attack",
+				"name": "",
+				"_id": "mzrhsPDtZg4wAiyW",
+				"img": "",
+				"sort": 100000,
+				"activation": {
+					"type": "reaction",
+					"override": true,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": false,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"attack": {
+					"critical": {
+						"threshold": null
+					},
+					"flat": false,
+					"type": {
+						"value": "ranged",
+						"classification": ""
+					},
+					"ability": "",
+					"bonus": ""
+				},
+				"damage": {
+					"critical": {
+						"bonus": ""
+					},
+					"includeBase": true,
+					"parts": []
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Bard, Cleric, Druid, Ranger, Tamer</p><p>You create a floating sheet of curved, reflective ice within range that lasts for the duration or until you cast this spell again. When a creature you can see makes a ranged attack with a piece of ammunition or other physical missile that passes through a space within <strong>10 feet</strong> of the mirror, you can take a Reaction to move the mirror to intercept the missile. Make a <strong>ranged spell attack</strong>. If the result of your attack roll is higher than the missile’s attack roll, the missile is redirected back at the attacking creature, using your ranged attack roll to determine whether it hits or misses.</p><p>As a Bonus Action on your turn, you can move the mirror up to <strong>20 feet</strong>.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> The distance at which the mirror can intercept a missile increases by <strong>5 feet</strong>, and the distance you can move the mirror as a Bonus Action on your turn increases by <strong>10 feet</strong>, for each spell slot level above 2.</p>",
+			"chat": ""
+		},
+		"identifier": "mirror-of-reflection",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "bonus",
+			"condition": ""
+		},
+		"duration": {
+			"units": "minute",
+			"expiry": null,
+			"value": "10"
+		},
+		"level": 2,
+		"materials": {
+			"value": "a shard of reflective glass",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material"
+		],
+		"range": {
+			"units": "ft",
+			"special": "",
+			"value": "60"
+		},
+		"school": "con",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "space",
+				"count": "1",
+				"special": ""
+			}
+		}
+	},
+	"effects": [],
+	"sort": 600000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654114180,
+		"modifiedTime": 1797223731920,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!55RCg3TyxngWbxdC"
+}

@@ -1,0 +1,203 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Arcanovision",
+	"type": "spell",
+	"_id": "1Ju51UVYPnqcWiEA",
+	"img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+	"system": {
+		"activities": {
+			"ORbpKZgxOG3e1gBf": {
+				"type": "utility",
+				"name": "Cast",
+				"_id": "ORbpKZgxOG3e1gBf",
+				"img": null,
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "bm1IOgnuuK6WcVBk",
+						"uuid": null,
+						"level": {}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": []
+				},
+				"visibility": {
+					"level": {},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Bard, Cleric, Druid, Paladin, Ranger, Sorcerer, Tamer, Warlock, Wizard</p><p>You touch a willing creature to grant it Arcanovision out to a range of 60 feet for the duration. See the Arcanovision sidebar for more information.</p><p><em><strong>Using a Higher-Level Spell Slot</strong></em> You can target one additional creature for each spell slot level above 3.</p><blockquote><p><strong>Arcanovision</strong></p><p>Arcanovision is the ability to see magic itself in the form of shimmering twists of the weave. Within the range of a creature's Arcanovision, it has the following benefits:</p><ul><li><p>It can see a glowing outline around magic items, as well as creatures and objects under the effect of spells, including those that cause invisibility.</p></li><li><p>When a creature casts a spell or activates a magic item, a creature with Arcanovision, even if it has the Blinded condition, can see that creature until the end of that creature’s next turn.</p></li></ul><p>However, the following are <strong>&amp;reference[invisible]</strong> to a creature's Arcanovision:</p><ul><li><p>Creatures devoid of the weave’s touch.</p></li><li><p>Creatures wielding or wearing magic items other than non-Shield armour (but not the items themselves).</p></li></ul><p>This sense is blocked by any barrier that blocks sight.</p></blockquote>",
+			"chat": ""
+		},
+		"identifier": "arcanovision",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "hour",
+			"expiry": "turnEnd",
+			"value": "1"
+		},
+		"level": 3,
+		"materials": {
+			"value": "a one-carat gold carrot with 1+ SP",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material"
+		],
+		"range": {
+			"units": "touch",
+			"special": ""
+		},
+		"school": "div",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "willing",
+				"count": "1",
+				"special": ""
+			}
+		}
+	},
+	"effects": [
+		{
+			"name": "Arcanovision",
+			"img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.1Ju51UVYPnqcWiEA",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "bm1IOgnuuK6WcVBk",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 1,
+				"units": "seconds",
+				"expiry": "turnEnd",
+				"expired": false
+			},
+			"description": "<p>This creature has Arcanovision out to a range of <strong>60 feet</strong> for the duration. See the @UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.1Ju51UVYPnqcWiEA]{Arcanovision} sidebar for more information.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1796654530764,
+				"modifiedTime": 1796654591234,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!1Ju51UVYPnqcWiEA.bm1IOgnuuK6WcVBk"
+		}
+	],
+	"sort": 300000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654184166,
+		"modifiedTime": 1797136039034,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!1Ju51UVYPnqcWiEA"
+}

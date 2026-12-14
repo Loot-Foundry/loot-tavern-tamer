@@ -1,0 +1,230 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Battle Bond",
+	"type": "spell",
+	"_id": "xXieRZ0p6Yntoh4f",
+	"img": "icons/magic/perception/eye-ringed-glow-angry-small-red.webp",
+	"system": {
+		"activities": {
+			"TWWeB33ABY9jZmGw": {
+				"type": "utility",
+				"name": "Cast",
+				"_id": "TWWeB33ABY9jZmGw",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "98nWB2hPyJsp6CVG",
+						"uuid": null,
+						"level": {}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false,
+					"name": "",
+					"formula": ""
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Druid, Ranger, Tamer, Warlock, Wizard</p><p>You touch a willing creature and connect your minds together. This connection lasts for the duration, and the target can dismiss the spell (no action required) if it isn’t Incapacitated. While connected, you and the target can communicate with each other telepathically as well as see and hear through each other’s senses so long as you’re on the same plane of existence. This shared perception grants greater awareness during combat: so long as you and the target are within <strong>15 feet</strong> of each other and not behind Total Cover, you both gain a <strong>+1 bonus</strong> to AC and saving throws, and <strong>Advantage</strong> on attack rolls.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> The distance within which you gain combat benefits increases by <strong>5 feet</strong> for each spell slot level above 4.</p>",
+			"chat": ""
+		},
+		"identifier": "battle-bond",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "hour",
+			"expiry": null,
+			"value": "1"
+		},
+		"level": 4,
+		"materials": {
+			"value": "",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic"
+		],
+		"range": {
+			"units": "touch",
+			"special": ""
+		},
+		"school": "enc",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "willing",
+				"count": "1",
+				"special": ""
+			}
+		}
+	},
+	"effects": [
+		{
+			"name": "Battle Bond",
+			"img": "icons/magic/perception/eye-ringed-glow-angry-small-red.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.xXieRZ0p6Yntoh4f",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.rolls.ability.save.bonus",
+						"type": "add",
+						"value": 1,
+						"phase": "initial",
+						"_id": "WTBdqFIMyAOPXi4Z",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.attributes.ac.bonus",
+						"type": "add",
+						"value": 1,
+						"phase": "initial",
+						"_id": "4EnVyTDvHpHtzdUI",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "98nWB2hPyJsp6CVG",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 3600,
+				"units": "seconds",
+				"expiry": "turnEnd",
+				"expired": false
+			},
+			"description": "<p>This shared perception grants greater awareness during combat: so long as you and the linked creature are within <strong>15 feet</strong> of each other and not behind Total Cover, you both gain a <strong>+1 bonus</strong> to AC and saving throws, and Advantage on attack rolls.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1796655373935,
+				"modifiedTime": 1796656573804,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!xXieRZ0p6Yntoh4f.98nWB2hPyJsp6CVG"
+		}
+	],
+	"sort": 5500000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654246879,
+		"modifiedTime": 1797136039040,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!xXieRZ0p6Yntoh4f"
+}

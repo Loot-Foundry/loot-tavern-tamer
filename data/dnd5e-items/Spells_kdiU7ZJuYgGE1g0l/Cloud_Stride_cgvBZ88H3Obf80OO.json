@@ -1,0 +1,206 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Cloud Stride",
+	"type": "spell",
+	"_id": "cgvBZ88H3Obf80OO",
+	"img": "icons/magic/air/air-wave-gust-smoke-yellow.webp",
+	"system": {
+		"activities": {
+			"9pvwnTXlM8KzOyXK": {
+				"type": "utility",
+				"name": "",
+				"_id": "9pvwnTXlM8KzOyXK",
+				"img": null,
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "tbIfCGd4gQcjHGob",
+						"uuid": null,
+						"level": {}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": []
+				},
+				"visibility": {
+					"level": {},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Druid, Ranger, Sorcerer, Tamer, Wizard</p><p>This spell grants up to ten willing creatures you can see within range the ability to walk on water vapour that is Heavily Obscured (such as cloud, fog, or mist) as if it were solid ground until the spell ends. An affected creature can suspend this effect on itself as a Bonus Action, allowing it to pass through water vapour until it restarts the effect, which it can do as a Bonus Action.</p><p>A creature affected by this spell falls at a rate of <strong>60 feet</strong> per round and takes no damage from Falling when it lands. In addition, its jump distance is quadrupled when it jumps off of water vapour, but it leaves an obvious contrail in its wake.</p>",
+			"chat": ""
+		},
+		"identifier": "cloud-stride",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "minute",
+			"condition": "",
+			"value": 1
+		},
+		"duration": {
+			"units": "hour",
+			"expiry": null,
+			"value": "24"
+		},
+		"level": 4,
+		"materials": {
+			"value": "a mithral feather worth 100+ GP, which the spell consumes",
+			"consumed": true,
+			"cost": 100,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material",
+			"ritual"
+		],
+		"range": {
+			"units": "ft",
+			"special": "",
+			"value": "30"
+		},
+		"school": "trs",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "willing",
+				"count": "10",
+				"special": ""
+			}
+		}
+	},
+	"effects": [
+		{
+			"name": "Cloud Stride",
+			"img": "icons/magic/air/air-wave-gust-smoke-yellow.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.cgvBZ88H3Obf80OO",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "tbIfCGd4gQcjHGob",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 24,
+				"units": "hours",
+				"expiry": "turnEnd",
+				"expired": false
+			},
+			"description": "<p>This creature gains the ability to walk on water vapour that is Heavily Obscured (such as cloud, fog, or mist) as if it were solid ground until the spell ends. An affected creature can suspend this effect on itself as a Bonus Action, allowing it to pass through water vapour until it restarts the effect, which it can do as a Bonus Action.</p><p>A creature affected by this spell falls at a rate of <strong>60 feet</strong> per round and takes no damage from Falling when it lands. In addition, its jump distance is quadrupled when it jumps off of water vapour, but it leaves an obvious contrail in its wake.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1796659665309,
+				"modifiedTime": 1796659704269,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!cgvBZ88H3Obf80OO.tbIfCGd4gQcjHGob"
+		}
+	],
+	"sort": 3600000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654253286,
+		"modifiedTime": 1797136039038,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!cgvBZ88H3Obf80OO"
+}

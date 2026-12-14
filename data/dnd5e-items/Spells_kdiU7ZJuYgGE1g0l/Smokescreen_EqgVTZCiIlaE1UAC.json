@@ -1,0 +1,373 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Smokescreen",
+	"type": "spell",
+	"_id": "EqgVTZCiIlaE1UAC",
+	"img": "icons/magic/air/fog-gas-smoke-blue-gray.webp",
+	"system": {
+		"activities": {
+			"YLZN7qoHAFvgaISx": {
+				"type": "utility",
+				"name": "Level 1",
+				"_id": "YLZN7qoHAFvgaISx",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false,
+					"name": "",
+					"formula": ""
+				}
+			},
+			"MwYt3aKx3Bc80pHw": {
+				"type": "utility",
+				"name": "Level 5",
+				"img": "",
+				"sort": 100000,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"type": "cylinder",
+						"size": "7.5",
+						"height": "10",
+						"count": ""
+					},
+					"affects": {
+						"choice": false,
+						"type": ""
+					},
+					"override": true,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false,
+					"formula": "",
+					"name": ""
+				},
+				"_id": "MwYt3aKx3Bc80pHw"
+			},
+			"hdk4BOlIbUJgxzSp": {
+				"type": "utility",
+				"name": "Level 11",
+				"img": "",
+				"sort": 200000,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"count": "",
+						"type": "cylinder",
+						"size": "12.5",
+						"height": "10"
+					},
+					"affects": {
+						"choice": false,
+						"type": ""
+					},
+					"override": true,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false,
+					"formula": "",
+					"name": ""
+				},
+				"_id": "hdk4BOlIbUJgxzSp"
+			},
+			"gkv3PphmeOZZjdSK": {
+				"type": "utility",
+				"name": "Level 17",
+				"img": "",
+				"sort": 300000,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"count": "",
+						"type": "cylinder",
+						"size": "20",
+						"height": "10"
+					},
+					"affects": {
+						"choice": false,
+						"type": ""
+					},
+					"override": true,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false,
+					"formula": "",
+					"name": ""
+				},
+				"_id": "gkv3PphmeOZZjdSK"
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Bard, Druid, Sorcerer, Tamer, Wizard</p><p>You spew a thick cloud of dense black smoke that forms a <strong>5-foot-diameter</strong>, <strong>10-foot-high Cylinder</strong> centred on you that lasts until the start of your next turn. The Cylinder is Heavily Obscured. When you cast the spell, you can choose whether the Cylinder remains in the location where you cast it or if it moves with you, centred on you.</p><p>Cantrip Upgrade. The maximum diameter and height of the Cylinder increases when you reach levels 5 (<strong>15 feet</strong>), 11 (<strong>25 feet</strong>), and 17 (<strong>40 feet</strong>). You choose the dimensions of the Cylinder, up to this maximum, when you cast the spell.</p>",
+			"chat": ""
+		},
+		"identifier": "smokescreen",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "round",
+			"expiry": null,
+			"value": "1"
+		},
+		"level": 0,
+		"materials": {
+			"value": "a puffball mushroom",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material",
+			"concentration"
+		],
+		"range": {
+			"units": "self",
+			"special": ""
+		},
+		"school": "con",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": "cylinder",
+				"size": "2.5",
+				"height": "10",
+				"count": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "",
+				"count": "",
+				"special": ""
+			}
+		}
+	},
+	"effects": [],
+	"sort": 1900000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796653848095,
+		"modifiedTime": 1797223683924,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!EqgVTZCiIlaE1UAC"
+}

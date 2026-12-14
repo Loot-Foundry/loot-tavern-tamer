@@ -1,0 +1,231 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Static Charge",
+	"type": "spell",
+	"_id": "HFvlr6nWSp62znge",
+	"img": "icons/magic/lightning/bolt-strike-sparks-yellow.webp",
+	"system": {
+		"activities": {
+			"FmqdHLxDr4xduc71": {
+				"type": "utility",
+				"name": "",
+				"_id": "FmqdHLxDr4xduc71",
+				"img": null,
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": []
+				},
+				"visibility": {
+					"level": {},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false
+				}
+			},
+			"0YMxY5ZbUz3chBVv": {
+				"type": "damage",
+				"name": "",
+				"_id": "0YMxY5ZbUz3chBVv",
+				"img": "",
+				"sort": 100000,
+				"activation": {
+					"type": "",
+					"override": true,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"damage": {
+					"critical": {
+						"allow": false
+					},
+					"parts": [
+						{
+							"custom": {
+								"enabled": false,
+								"formula": ""
+							},
+							"number": 1,
+							"denomination": 6,
+							"bonus": "",
+							"modifiers": [],
+							"types": [
+								"lightning"
+							],
+							"scaling": {
+								"mode": "whole",
+								"number": 1,
+								"formula": ""
+							}
+						}
+					]
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Sorcerer, Tamer, Wizard</p><p>You create a strong static charge in a creature you touch. The next time the target is hit with a melee weapon attack before the start of your next turn, the attacker takes <strong>1d6</strong> Lightning damage.</p><p><em><strong>Cantrip Upgrade.</strong></em> The damage increases by 1d6 when you reach levels 5 (<strong>2d6</strong>), 11 (<strong>3d6</strong>), and 17 (<strong>4d6</strong>).</p>",
+			"chat": ""
+		},
+		"identifier": "static-charge",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "inst",
+			"expiry": null
+		},
+		"level": 0,
+		"materials": {
+			"value": "a pair of socks",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"somatic",
+			"material"
+		],
+		"range": {
+			"units": "touch",
+			"special": ""
+		},
+		"school": "abj",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "creature",
+				"count": "1",
+				"special": ""
+			}
+		}
+	},
+	"effects": [],
+	"sort": 2300000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796653873004,
+		"modifiedTime": 1797223653752,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!HFvlr6nWSp62znge"
+}

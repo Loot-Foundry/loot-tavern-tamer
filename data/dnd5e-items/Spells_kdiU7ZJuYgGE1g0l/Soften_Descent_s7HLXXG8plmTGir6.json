@@ -1,0 +1,141 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Soften Descent",
+	"type": "spell",
+	"_id": "s7HLXXG8plmTGir6",
+	"img": "icons/magic/air/wind-vortex-swirl-blue-purple.webp",
+	"system": {
+		"activities": {
+			"d5d2p3FdWHhSZLNj": {
+				"type": "utility",
+				"name": "",
+				"_id": "d5d2p3FdWHhSZLNj",
+				"img": null,
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": []
+				},
+				"visibility": {
+					"level": {},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Bard, Druid, Sorcerer, Tamer, Wizard</p><p>With a gesture, you cause an updraft in the air, slowing your descent. You ignore the first 30 feet when calculating damage from the fall.</p><p><em><strong>Cantrip Upgrade.</strong></em> This spell ignores an additional 30 feet of falling damage when you reach levels 5 (<strong>60 feet</strong>), 11 (<strong>90 feet</strong>), and 17 (<strong>120 feet</strong>).</p>",
+			"chat": ""
+		},
+		"identifier": "soften-descent",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "reaction",
+			"condition": "when you are about to hit a surface after falling"
+		},
+		"duration": {
+			"units": "inst",
+			"expiry": null
+		},
+		"level": 0,
+		"materials": {
+			"value": "",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"somatic"
+		],
+		"range": {
+			"units": "self",
+			"special": ""
+		},
+		"school": "trs",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": ""
+			}
+		}
+	},
+	"effects": [],
+	"sort": 5000000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796653856420,
+		"modifiedTime": 1797223676786,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!s7HLXXG8plmTGir6"
+}

@@ -1,0 +1,326 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Protection",
+	"type": "spell",
+	"_id": "fiE6HN8uZ1CLejKz",
+	"img": "icons/magic/defensive/shield-barrier-blue.webp",
+	"system": {
+		"activities": {
+			"QBM36n4cUhcqIaHh": {
+				"type": "utility",
+				"name": "",
+				"_id": "QBM36n4cUhcqIaHh",
+				"img": null,
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "atJYTrpClOVC0CXg",
+						"uuid": null,
+						"level": {}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": []
+				},
+				"visibility": {
+					"level": {},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Bard, Cleric, Druid, Paladin, Ranger, Tamer</p><p>You trace a warding sigil in the air, sending it to slowly circle a willing creature you can see for the next <strong>hour</strong>. Immediately before the target next takes damage, except Psychic damage, the ward triggers. Until the end of the target’s next turn, it has <strong>Resistance</strong> to all damage excluding Psychic, including against the triggering damage. The warding sigil then disappears, and the spell ends on the target.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> You can target one additional creature for each spell slot level above 2.</p>",
+			"chat": ""
+		},
+		"identifier": "protection",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "hour",
+			"expiry": null,
+			"value": "1"
+		},
+		"level": 2,
+		"materials": {
+			"value": "a miniature silver shield worth 10+ GP, which the spell consumes",
+			"consumed": true,
+			"cost": 10,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material",
+			"concentration"
+		],
+		"range": {
+			"units": "ft",
+			"special": "",
+			"value": "30"
+		},
+		"school": "abj",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "willing",
+				"count": "1",
+				"special": ""
+			}
+		}
+	},
+	"effects": [
+		{
+			"name": "Protection",
+			"img": "icons/magic/defensive/shield-barrier-blue.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.fiE6HN8uZ1CLejKz",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "acid",
+						"phase": "initial",
+						"_id": "aUhTUpNrxnmDKcCT",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "bludgeoning",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "eGM9ct7lZ2PQNH5U"
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "cold",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "zO0QuckpyzUwwSDK"
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "fire",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "zoALJTANFgiXfjwO"
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "force",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "sJcZHV0ED4uD8gKp"
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "lightning",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "tUEhuHmtvrwzOWcu"
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "necrotic",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "ZEJu8tX9w9Q4hTXR"
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "piercing",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "zuUFaz4vhmqg6hom"
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "poison",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "iQdY20NnBcohvRic"
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "radiant",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "R0oe3mQt1PA4i7U5"
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "slashing",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "yrEP02QDSneuS4MI"
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "thunder",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "5jSGZU1hlJgIPnlv"
+					}
+				],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "atJYTrpClOVC0CXg",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 1,
+				"units": "seconds",
+				"expiry": "turnEnd",
+				"expired": false
+			},
+			"description": "<p>For the next <strong>hour</strong>, immediately before the target next takes damage, except Psychic damage, the ward triggers. Until the end of the target’s next turn, it has <strong>Resistance</strong> to all damage excluding Psychic, including against the triggering damage. The warding sigil then disappears, and the spell ends on the target.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797135515518,
+				"modifiedTime": 1797135869157,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!fiE6HN8uZ1CLejKz.atJYTrpClOVC0CXg"
+		}
+	],
+	"sort": 3900000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654136902,
+		"modifiedTime": 1797223704534,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!fiE6HN8uZ1CLejKz"
+}

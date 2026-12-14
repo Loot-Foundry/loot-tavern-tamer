@@ -1,0 +1,223 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Frighten",
+	"type": "spell",
+	"_id": "CTxvbTGRJS4KSqYa",
+	"img": "icons/magic/control/fear-fright-monster-purple-blue.webp",
+	"system": {
+		"activities": {
+			"jJOGbxGQ9gD61x68": {
+				"type": "save",
+				"name": "",
+				"_id": "jJOGbxGQ9gD61x68",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "KyUfEwM9sbVkRpRQ",
+						"uuid": null,
+						"level": {},
+						"onSave": false
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"damage": {
+					"onSave": "half",
+					"parts": []
+				},
+				"save": {
+					"ability": [
+						"wis"
+					],
+					"dc": {
+						"calculation": "spellcasting",
+						"formula": ""
+					},
+					"visible": true,
+					"bonus": ""
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Bard, Sorcerer, Tamer, Warlock, Wizard</p><p>You attempt to instill the sensation of impending doom in a creature you can see within range. A Construct or an Undead is Immune to this effect. The target must succeed on a <strong>Wisdom saving throw</strong> or become <strong>&amp;reference[frightened]</strong> of one creature or object of your choice for the duration. The Frightened target repeats the saving throw at the end of each of its turns, ending the effect on itself on a success. The effect also ends on a creature that hits the source of its fear with an attack.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> You can target one additional creature for each spell slot level above 2. The creatures must be within <strong>30 feet</strong> of each other when you target them.</p>",
+			"chat": ""
+		},
+		"identifier": "frighten",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "minute",
+			"expiry": null,
+			"value": "1"
+		},
+		"level": 2,
+		"materials": {
+			"value": "a tiny, creepy doll",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material"
+		],
+		"range": {
+			"units": "ft",
+			"special": "",
+			"value": "60"
+		},
+		"school": "enc",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "creature",
+				"count": "1",
+				"special": ""
+			}
+		}
+	},
+	"effects": [
+		{
+			"name": "Frighten",
+			"img": "icons/magic/control/fear-fright-monster-purple-blue.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.CTxvbTGRJS4KSqYa",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "KyUfEwM9sbVkRpRQ",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 60,
+				"units": "seconds",
+				"expiry": "turnEnd",
+				"expired": false
+			},
+			"description": "<p>This creature is <strong>&amp;reference[frightened]</strong> of one creature or object of the caster's choice for the duration. The Frightened target repeats the saving throw at the end of each of its turns, ending the effect on itself on a success. The effect also ends on a creature that hits the source of its fear with an attack.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [
+				"frightened"
+			],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797109373291,
+				"modifiedTime": 1797109439945,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!CTxvbTGRJS4KSqYa.KyUfEwM9sbVkRpRQ"
+		}
+	],
+	"sort": 1600000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654085401,
+		"modifiedTime": 1797223781107,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!CTxvbTGRJS4KSqYa"
+}

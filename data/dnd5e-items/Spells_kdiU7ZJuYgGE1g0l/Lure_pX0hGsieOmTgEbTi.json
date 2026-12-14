@@ -1,0 +1,162 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Lure",
+	"type": "spell",
+	"_id": "pX0hGsieOmTgEbTi",
+	"img": "icons/magic/light/light-lantern-lit-white.webp",
+	"system": {
+		"activities": {
+			"Ur7k94TFF6R7PV5p": {
+				"type": "save",
+				"name": "",
+				"_id": "Ur7k94TFF6R7PV5p",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"damage": {
+					"onSave": "half",
+					"parts": []
+				},
+				"save": {
+					"ability": [
+						"wis"
+					],
+					"dc": {
+						"calculation": "spellcasting",
+						"formula": ""
+					},
+					"visible": true,
+					"bonus": ""
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Bard, Cleric, Paladin, Ranger, Tamer</p><p>A creature you can see within range must succeed on a <strong>Wisdom saving throw</strong> or be lured by you. The lured target must immediately move a distance equal to its Speed to approach you by the shortest route, avoiding obvious hazards. Until the end of your next turn, the creature can’t willingly move away from you, and it has <strong>Disadvantage</strong> on attack rolls against targets other than you.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> You can target one additional creature for each spell slot level above 1.</p>",
+			"chat": ""
+		},
+		"identifier": "lure",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "bonus",
+			"condition": ""
+		},
+		"duration": {
+			"units": "round",
+			"expiry": null,
+			"value": "1"
+		},
+		"level": 1,
+		"materials": {
+			"value": "a fishing lure",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"somatic",
+			"material"
+		],
+		"range": {
+			"units": "ft",
+			"special": "",
+			"value": "60"
+		},
+		"school": "enc",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "creature",
+				"count": "1",
+				"special": ""
+			}
+		}
+	},
+	"effects": [],
+	"sort": 4700000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796653989021,
+		"modifiedTime": 1797223756916,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!pX0hGsieOmTgEbTi"
+}

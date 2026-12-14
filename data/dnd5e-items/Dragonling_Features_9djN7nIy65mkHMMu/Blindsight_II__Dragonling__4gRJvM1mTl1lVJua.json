@@ -1,0 +1,119 @@
+{
+	"folder": "9djN7nIy65mkHMMu",
+	"name": "Blindsight II (Dragonling)",
+	"type": "feat",
+	"_id": "4gRJvM1mTl1lVJua",
+	"img": "icons/creatures/eyes/lizard-single-slit-blue.webp",
+	"system": {
+		"activities": {},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"advancement": {},
+		"description": {
+			"value": "<p><em>Prerequisite: Level 9+ Tamer, Blindsight I</em></p><p><em>Type: Passive (Companion)</em></p><p>The range of the dragonling’s Blindsight increases to <strong>30 feet</strong>.</p>",
+			"chat": ""
+		},
+		"identifier": "blindsight-ii-dragonling",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"crewed": false,
+		"enchant": {},
+		"prerequisites": {
+			"items": [],
+			"repeatable": false,
+			"level": 9
+		},
+		"properties": [],
+		"requirements": "Tamer 9, Blindsight I",
+		"type": {
+			"value": "monster",
+			"subtype": ""
+		}
+	},
+	"effects": [
+		{
+			"name": "Blindsight II",
+			"img": "icons/creatures/eyes/lizard-single-slit-blue.webp",
+			"system": {
+				"magical": false,
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.4gRJvM1mTl1lVJua",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.attributes.senses.ranges.blindsight",
+						"type": "upgrade",
+						"value": 30,
+						"phase": "initial",
+						"_id": "8xOxiVNIMTTVlqSc",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"rider": {
+					"statuses": []
+				}
+			},
+			"type": "base",
+			"_id": "1reLhpaV7hFYyLDe",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": null,
+				"units": "seconds",
+				"expiry": null,
+				"expired": false
+			},
+			"description": "",
+			"origin": null,
+			"tint": "#ffffff",
+			"transfer": true,
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1795440613585,
+				"modifiedTime": 1795440725694,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!4gRJvM1mTl1lVJua.1reLhpaV7hFYyLDe"
+		}
+	],
+	"sort": 800000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1795439411574,
+		"modifiedTime": 1795440607929,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!4gRJvM1mTl1lVJua"
+}

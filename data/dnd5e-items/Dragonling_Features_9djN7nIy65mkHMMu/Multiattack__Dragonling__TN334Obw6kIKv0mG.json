@@ -1,0 +1,118 @@
+{
+	"folder": "9djN7nIy65mkHMMu",
+	"name": "Multiattack (Dragonling)",
+	"type": "feat",
+	"_id": "TN334Obw6kIKv0mG",
+	"img": "icons/skills/melee/blade-tips-triple-steel.webp",
+	"system": {
+		"activities": {
+			"YljXoFpc47lSRbkd": {
+				"type": "utility",
+				"name": "",
+				"_id": "YljXoFpc47lSRbkd",
+				"img": null,
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": []
+				},
+				"visibility": {
+					"level": {},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"advancement": {},
+		"description": {
+			"value": "<p><em>Prerequisite: Level 5+ Tamer</em></p><p><em>Type: Active (Action)</em></p><p>As an action, the dragonling can make two attacks.</p>",
+			"chat": ""
+		},
+		"identifier": "multiattack-dragonling",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"crewed": false,
+		"enchant": {},
+		"prerequisites": {
+			"items": [],
+			"repeatable": false,
+			"level": 5
+		},
+		"properties": [],
+		"requirements": "Tamer 5",
+		"type": {
+			"value": "monster",
+			"subtype": ""
+		}
+	},
+	"effects": [],
+	"sort": 700000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1795439403483,
+		"modifiedTime": 1795440853580,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!TN334Obw6kIKv0mG"
+}

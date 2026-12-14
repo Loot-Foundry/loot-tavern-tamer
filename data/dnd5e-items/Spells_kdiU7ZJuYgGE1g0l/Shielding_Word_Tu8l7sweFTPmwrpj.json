@@ -1,0 +1,165 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Shielding Word",
+	"type": "spell",
+	"_id": "Tu8l7sweFTPmwrpj",
+	"img": "icons/magic/defensive/barrier-shield-dome-deflect-blue.webp",
+	"system": {
+		"activities": {
+			"YW8lTSQHrcoercE0": {
+				"type": "heal",
+				"name": "Cast",
+				"_id": "YW8lTSQHrcoercE0",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "",
+					"override": true,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": true
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"healing": {
+					"types": [
+						"temphp"
+					],
+					"custom": {
+						"enabled": true,
+						"formula": "15"
+					},
+					"modifiers": [],
+					"scaling": {
+						"number": null,
+						"mode": "whole",
+						"formula": "5"
+					},
+					"number": null,
+					"denomination": null,
+					"bonus": ""
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Bard, Cleric, Paladin, Sorcerer, Tamer</p><p>With a word, you coat a creature in a shimmering shield that absorbs the energy of incoming blows. The creature gains <strong>15</strong> Temporary Hit Points the instant before it takes the triggering damage. These Hit Points last until the start of the creature’s next turn.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> Choose A or B: (A) The range increases by <strong>30 feet</strong> for each spell slot level above 2; or (B) the Temporary Hit Points increase by <strong>5</strong> for each spell slot level above 2.</p>",
+			"chat": ""
+		},
+		"identifier": "shielding-word",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "reaction",
+			"condition": "when a creature within range that you can see is hit by an attack from an attacker you can see or fails a Strength or Dexterity saving throw"
+		},
+		"duration": {
+			"units": "round",
+			"expiry": null,
+			"value": "1"
+		},
+		"level": 2,
+		"materials": {
+			"value": "",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal"
+		],
+		"range": {
+			"units": "ft",
+			"special": "",
+			"value": "30"
+		},
+		"school": "abj",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "creature",
+				"count": "1",
+				"special": ""
+			}
+		}
+	},
+	"effects": [],
+	"sort": 2900000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654144861,
+		"modifiedTime": 1797223690349,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!Tu8l7sweFTPmwrpj"
+}

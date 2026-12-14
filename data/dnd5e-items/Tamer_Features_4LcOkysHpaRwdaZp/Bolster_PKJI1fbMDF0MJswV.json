@@ -1,0 +1,92 @@
+{
+	"folder": "4LcOkysHpaRwdaZp",
+	"name": "Bolster",
+	"type": "feat",
+	"_id": "PKJI1fbMDF0MJswV",
+	"img": "icons/magic/life/cross-beam-green.webp",
+	"system": {
+		"activities": {},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"advancement": {
+			"Au47suSsdU7rHZaH": {
+				"name": "",
+				"type": "ItemGrant",
+				"_id": "Au47suSsdU7rHZaH",
+				"configuration": {
+					"items": [
+						{
+							"uuid": "Compendium.dnd5e.spells24.Item.phbsplCureWounds",
+							"optional": false,
+							"sort": 0
+						}
+					],
+					"optional": false,
+					"sorting": "m",
+					"spell": {
+						"ability": [
+							"int",
+							"wis",
+							"cha"
+						],
+						"method": "spell",
+						"uses": {
+							"max": "",
+							"per": "",
+							"requireSlot": false
+						},
+						"prepared": 2
+					}
+				},
+				"flags": {},
+				"value": {},
+				"level": 0,
+				"hint": ""
+			}
+		},
+		"description": {
+			"value": "<p><em>Level 2 Tamer Feature</em></p><p>You always have the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplCureWounds]{Cure Wounds}</em> spell prepared. </p><p>When you target one of your companions with <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplCureWounds]{Cure Wounds}</em>, that companion gains a number of Temporary Hit Points equal to your spellcasting ability modifier.</p>",
+			"chat": ""
+		},
+		"identifier": "bolster",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"crewed": false,
+		"enchant": {},
+		"prerequisites": {
+			"items": [],
+			"repeatable": false,
+			"level": 2
+		},
+		"properties": [],
+		"requirements": "Tamer 2",
+		"type": {
+			"value": "class",
+			"subtype": ""
+		}
+	},
+	"effects": [],
+	"sort": 0,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1794795904150,
+		"modifiedTime": 1795407313319,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!PKJI1fbMDF0MJswV"
+}

@@ -1,0 +1,145 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Detect Heartbeat",
+	"type": "spell",
+	"_id": "7HEXtXxEFRA3yA8M",
+	"img": "icons/skills/wounds/anatomy-organ-heart-red.webp",
+	"system": {
+		"activities": {
+			"Mk4uBWzTAVFQ5B5M": {
+				"type": "utility",
+				"name": "",
+				"_id": "Mk4uBWzTAVFQ5B5M",
+				"img": null,
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": []
+				},
+				"visibility": {
+					"level": {},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Bard, Cleric, Druid, Ranger, Sorcerer, Tamer, Wizard</p><p>You magically enhance your hearing to detect the rhythmic thud-thud of hearts. For the duration, you automatically succeed on <strong>Wisdom (Perception)</strong> checks to hear heartbeats within <strong>30 feet</strong> of yourself, and you know the direction (though not the distance) towards any heartbeat you hear. Your magical hearing is blocked by 1 foot of stone, dirt, or wood; 1 inch of metal; or a thin sheet of lead.</p><p>In addition, for the duration, you have <strong>Disadvantage</strong> on saving throws you make to avoid or end the Deafened condition, and you have <strong>Vulnerability</strong> to Thunder damage.</p>",
+			"chat": ""
+		},
+		"identifier": "detect-heartbeat",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "minute",
+			"expiry": null,
+			"value": "10"
+		},
+		"level": 2,
+		"materials": {
+			"value": "a small hearing horn",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material",
+			"concentration"
+		],
+		"range": {
+			"units": "self",
+			"special": ""
+		},
+		"school": "div",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "self"
+			}
+		}
+	},
+	"effects": [],
+	"sort": 1000000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654040939,
+		"modifiedTime": 1797136039035,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!7HEXtXxEFRA3yA8M"
+}

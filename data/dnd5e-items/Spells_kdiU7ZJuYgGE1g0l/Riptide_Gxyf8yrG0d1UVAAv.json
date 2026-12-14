@@ -1,0 +1,357 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Riptide",
+	"type": "spell",
+	"_id": "Gxyf8yrG0d1UVAAv",
+	"img": "icons/magic/water/vortex-water-whirlpool.webp",
+	"system": {
+		"activities": {
+			"nAk4Fi0MltB5A7AY": {
+				"type": "save",
+				"name": "",
+				"_id": "nAk4Fi0MltB5A7AY",
+				"img": "",
+				"sort": 200000,
+				"activation": {
+					"type": "",
+					"override": true,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": false,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": true
+				},
+				"effects": [
+					{
+						"_id": "ugnuLbnOHJsbTQco",
+						"uuid": null,
+						"level": {},
+						"onSave": false
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "spec",
+					"override": true,
+					"special": ""
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"damage": {
+					"onSave": "half",
+					"parts": []
+				},
+				"save": {
+					"ability": [
+						"str"
+					],
+					"dc": {
+						"calculation": "spellcasting",
+						"formula": ""
+					},
+					"visible": true,
+					"bonus": ""
+				}
+			},
+			"taJIgrxFzgFmbxI0": {
+				"type": "utility",
+				"name": "Cast",
+				"_id": "taJIgrxFzgFmbxI0",
+				"img": "",
+				"sort": 100000,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "UmcsydQj7JMlFxdK",
+						"uuid": null,
+						"level": {}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false,
+					"name": "",
+					"formula": ""
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Druid, Sorcerer, Warlock, Wizard</p><p>Choose one creature you can see within range that is in at least <strong>2 feet</strong> of water and choose a direction. Turbulent currents wrap around the creature. For the duration, the target must make a <strong>Strength saving throw</strong> at the start of each of its turns. On a failed save, the target is dragged <strong>30 feet</strong> in the direction you chose, and its Swim Speed is reduced to <strong>0</strong> until the start of its next turn. On a successful save, the target can move normally until the start of its next turn.</p><p>As a Bonus Action, you can change the direction of the underwater currents. The spell ends if the creature is ever out of the spell’s range or is no longer in water at least 2 feet deep.</p>",
+			"chat": ""
+		},
+		"identifier": "riptide",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "minute",
+			"expiry": null,
+			"value": "1"
+		},
+		"level": 2,
+		"materials": {
+			"value": "",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"concentration"
+		],
+		"range": {
+			"units": "ft",
+			"special": "",
+			"value": "300"
+		},
+		"school": "trs",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "creature",
+				"count": "1",
+				"special": ""
+			}
+		}
+	},
+	"effects": [
+		{
+			"name": "Riptide",
+			"img": "icons/magic/water/vortex-water-whirlpool.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.Gxyf8yrG0d1UVAAv",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "UmcsydQj7JMlFxdK",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 60,
+				"units": "seconds",
+				"expiry": "turnEnd",
+				"expired": false
+			},
+			"description": "<p>For the duration, the target must make a <strong>Strength saving throw</strong> at the start of each of its turns. On a failed save, the target is dragged <strong>30 feet</strong> in the direction of the caster's choice, and its Swim Speed is reduced to <strong>0</strong> until the start of its next turn. On a successful save, the target can move normally until the start of its next turn.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797261635862,
+				"modifiedTime": 1797261750333,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!Gxyf8yrG0d1UVAAv.UmcsydQj7JMlFxdK"
+		},
+		{
+			"name": "Swim Speed",
+			"img": "icons/magic/water/vortex-water-whirlpool.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.Gxyf8yrG0d1UVAAv",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.traits.movement.swim",
+						"type": "downgrade",
+						"value": 0,
+						"phase": "initial",
+						"_id": "VAetY7J23Oa1Bgxl",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "ugnuLbnOHJsbTQco",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": null,
+				"units": "seconds",
+				"expiry": null,
+				"expired": false
+			},
+			"description": "",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797261765415,
+				"modifiedTime": 1797261788072,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!Gxyf8yrG0d1UVAAv.ugnuLbnOHJsbTQco"
+		}
+	],
+	"sort": 0,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1797261478344,
+		"modifiedTime": 1797261765443,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!Gxyf8yrG0d1UVAAv"
+}

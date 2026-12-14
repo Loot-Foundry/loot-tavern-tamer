@@ -1,0 +1,161 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Objection",
+	"type": "spell",
+	"_id": "nhLlJmuBShFeZUPg",
+	"img": "icons/magic/control/buff-flight-wings-runes-red-yellow.webp",
+	"system": {
+		"activities": {
+			"LcBGsH4gdn8gBdQq": {
+				"type": "save",
+				"name": "",
+				"_id": "LcBGsH4gdn8gBdQq",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"damage": {
+					"onSave": "half",
+					"parts": []
+				},
+				"save": {
+					"ability": [
+						"wis"
+					],
+					"dc": {
+						"calculation": "spellcasting",
+						"formula": ""
+					},
+					"visible": true,
+					"bonus": ""
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Bard, Paladin, Tamer, Wizard</p><p>“Objection!” you cry, gesturing at a creature within range. That creature must succeed on a <strong>Wisdom saving throw</strong> or be unable to take the action, Bonus Action, or Reaction it was going to take until the end of the current turn. For example, if the creature was a monster taking the Multiattack or Spellcasting action on its turn and failed the saving throw, it would have to take a different action that turn. Similarly, a creature taking a Legendary Action that fails this saving throw can’t take that Legendary Action on that turn. A creature whose CR or level is 12 or higher automatically succeeds on its saving throw.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> The CR or level at which a creature automatically succeeds on this saving throw increases by <strong>4</strong> for each spell slot level above 4.</p>",
+			"chat": ""
+		},
+		"identifier": "objection",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "reaction",
+			"condition": "when you see a creature within the spell’s range taking an action, Bonus Action, Reaction, or Legendary Action"
+		},
+		"duration": {
+			"units": "inst",
+			"expiry": null
+		},
+		"level": 4,
+		"materials": {
+			"value": "",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic"
+		],
+		"range": {
+			"units": "ft",
+			"special": "",
+			"value": "60"
+		},
+		"school": "enc",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "creature",
+				"count": "1",
+				"special": ""
+			}
+		}
+	},
+	"effects": [],
+	"sort": 4300000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654267467,
+		"modifiedTime": 1797136039039,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!nhLlJmuBShFeZUPg"
+}

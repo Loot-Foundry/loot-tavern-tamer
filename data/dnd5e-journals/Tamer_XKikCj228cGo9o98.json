@@ -1,0 +1,429 @@
+{
+	"name": "Tamer",
+	"_id": "XKikCj228cGo9o98",
+	"pages": [
+		{
+			"sort": 300000,
+			"name": "Tamer Companion Summary Table",
+			"type": "text",
+			"_id": "vfum8D9XzxFwTWWE",
+			"system": {},
+			"title": {
+				"show": true,
+				"level": 1
+			},
+			"image": {},
+			"text": {
+				"format": 1,
+				"content": "<table><thead><tr><td rowspan=\"2\"><p>Tamer Level</p></td><td rowspan=\"2\"><p>Maximum # of Bonded Companions</p></td><td rowspan=\"2\"><p>Maximum Companion Size</p></td><td rowspan=\"2\"><p>Maximum Companion CR</p></td><td colspan=\"7\"><p>Improvements/Hit Dice Gained on Taming*</p></td></tr><tr><td><p>CR 0-1/2</p></td><td><p>CR 1</p></td><td><p>CR 2</p></td><td><p>CR 3</p></td><td><p>CR 4</p></td><td><p>CR 5</p></td><td><p>CR 6</p></td></tr></thead><tbody><tr><td><p><strong>1</strong></p></td><td><p>1</p></td><td><p>Small</p></td><td><p>1/2</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td></tr><tr><td><p><strong>2</strong></p></td><td><p>1</p></td><td><p>Small</p></td><td><p>1/2</p></td><td><p>1 / 0</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td></tr><tr><td><p><strong>3</strong></p></td><td><p>2</p></td><td><p>Small</p></td><td><p>1/2</p></td><td><p>2 / 0</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td></tr><tr><td><p><strong>4</strong></p></td><td><p>2</p></td><td><p>Small</p></td><td><p>1</p></td><td><p>3 / 1</p></td><td><p>0 / 0</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td></tr><tr><td><p><strong>5</strong></p></td><td><p>2</p></td><td><p>Medium</p></td><td><p>1</p></td><td><p>4 / 1</p></td><td><p>1 / 0</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td></tr><tr><td><p><strong>6</strong></p></td><td><p>2</p></td><td><p>Medium</p></td><td><p>1</p></td><td><p>5 / 1</p></td><td><p>2 / 0</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td></tr><tr><td><p><strong>7</strong></p></td><td><p>3</p></td><td><p>Medium</p></td><td><p>2</p></td><td><p>6 / 1</p></td><td><p>3 / 0</p></td><td><p>0 / 0</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td></tr><tr><td><p><strong>8</strong></p></td><td><p>3</p></td><td><p>Medium</p></td><td><p>2</p></td><td><p>7 / 2</p></td><td><p>4 / 1</p></td><td><p>1 / 1</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td></tr><tr><td><p><strong>9</strong></p></td><td><p>3</p></td><td><p>Medium</p></td><td><p>2</p></td><td><p>8 / 2</p></td><td><p>5 / 1</p></td><td><p>2 / 1</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td></tr><tr><td><p><strong>10</strong></p></td><td><p>3</p></td><td><p>Medium</p></td><td><p>3</p></td><td><p>9 / 2</p></td><td><p>6 / 1</p></td><td><p>3 / 1</p></td><td><p>0 / 0</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td></tr><tr><td><p><strong>11</strong></p></td><td><p>4</p></td><td><p>Large</p></td><td><p>3</p></td><td><p>10 / 2</p></td><td><p>7 / 1</p></td><td><p>4 / 1</p></td><td><p>1 / 0</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td></tr><tr><td><p><strong>12</strong></p></td><td><p>4</p></td><td><p>Large</p></td><td><p>3</p></td><td><p>11 / 3</p></td><td><p>8 / 2</p></td><td><p>5 / 2</p></td><td><p>2 / 1</p></td><td><p>—</p></td><td><p>—</p></td><td><p>—</p></td></tr><tr><td><p><strong>13</strong></p></td><td><p>4</p></td><td><p>Large</p></td><td><p>4</p></td><td><p>12 / 3</p></td><td><p>9 / 2</p></td><td><p>6 / 2</p></td><td><p>3 / 1</p></td><td><p>0 / 0</p></td><td><p>—</p></td><td><p>—</p></td></tr><tr><td><p><strong>14</strong></p></td><td><p>4</p></td><td><p>Large</p></td><td><p>4</p></td><td><p>13 / 3</p></td><td><p>10 / 2</p></td><td><p>7 / 2</p></td><td><p>4 / 1</p></td><td><p>1 / 0</p></td><td><p>—</p></td><td><p>—</p></td></tr><tr><td><p><strong>15</strong></p></td><td><p>5</p></td><td><p>Large</p></td><td><p>4</p></td><td><p>14 / 3</p></td><td><p>11 / 2</p></td><td><p>8 / 2</p></td><td><p>5 / 1</p></td><td><p>2 / 0</p></td><td><p>—</p></td><td><p>—</p></td></tr><tr><td><p><strong>16</strong></p></td><td><p>5</p></td><td><p>Large</p></td><td><p>5</p></td><td><p>15 / 4</p></td><td><p>12 / 3</p></td><td><p>9 / 3</p></td><td><p>6 / 2</p></td><td><p>3 / 1</p></td><td><p>0 / 0</p></td><td><p>—</p></td></tr><tr><td><p><strong>17</strong></p></td><td><p>5</p></td><td><p>Huge</p></td><td><p>5</p></td><td><p>16 / 4</p></td><td><p>13 / 3</p></td><td><p>10 / 3</p></td><td><p>7 / 2</p></td><td><p>4 / 1</p></td><td><p>1 / 0</p></td><td><p>—</p></td></tr><tr><td><p><strong>18</strong></p></td><td><p>5</p></td><td><p>Huge</p></td><td><p>5</p></td><td><p>17 / 4</p></td><td><p>14 / 3</p></td><td><p>11 / 3</p></td><td><p>8 / 2</p></td><td><p>5 / 1</p></td><td><p>2 / 0</p></td><td><p>—</p></td></tr><tr><td><p><strong>19</strong></p></td><td><p>6</p></td><td><p>Huge</p></td><td><p>6</p></td><td><p>18 / 5</p></td><td><p>15 / 4</p></td><td><p>12 / 4</p></td><td><p>9 / 3</p></td><td><p>6 / 2</p></td><td><p>3 / 1</p></td><td><p>0 / 0</p></td></tr><tr><td><p><strong>20</strong></p></td><td><p>6</p></td><td><p>Huge</p></td><td><p>6</p></td><td><p>19 / 5</p></td><td><p>16 / 4</p></td><td><p>13 / 4</p></td><td><p>10 / 3</p></td><td><p>7 / 2</p></td><td><p>4 / 1</p></td><td><p>1 / 0</p></td></tr></tbody></table><p><sup>*For example, if a level 10 Tamer tamed a CR 1 creature, that creature would immediately gain six improvements and one Hit Point Die. This is indicated by the value ‘6/1’ in the ‘CR 1’ column and the level ‘10’ row.</sup></p><blockquote><p><strong>Abilities and Proficiency</strong></p><p>As your companions’ ability scores change—often through gaining improvements—their attack, saving throw, and skill modifiers, as well as their saving throw DCs, will also change. Working out what ability a creature’s attack or saving throw uses can require a bit of detective work.</p><p>First, you have to know the creature’s Proficiency Bonus (PB). Luckily this is quite easy: it all depends on the creature’s CR and the player character’s PB. A creature with a CR of 0-4 has a PB of +2, while a creature with a CR of 5-6 has a PB of +3. To proceed, subtract the creature’s PB from its modifiers and save DCs. For save DCs, subtract an additional 8 from the DC. Finally, match the remaining values to one of the creature’s ability score modifiers.</p><p>Let’s use the CR 4 <strong>Red Dragon Wyrmling’</strong>s Rend attack and Fire Breath action as examples. The dragon has a PB of +2, a Strength of 19 (+4), a Dexterity of 10 (+0), and a Constitution of 17 (+3). Its Rend attack has a +6 modifier, while its Fire Breath requires a saving throw with a DC of 13. Subtracting the PB from these values (and 8 from the DC), we are left with +4 and DC 3. We can deduce that the Rend attack uses Strength (the +4 matches the wyrmling’s Strength modifier), and the Fire Breath uses Constitution (DC 3 matches the wyrmling’s +3 Constitution modifier).</p><p>If the wyrmling’s Tamer is level 13 (with a PB of +5), then the wyrmling’s PB increases from +2 to +5 when it becomes a companion. This results in its attack modifier and save DC increasing to +9 and DC 16, respectively.</p></blockquote>"
+			},
+			"video": {
+				"controls": true,
+				"volume": 0.5
+			},
+			"src": null,
+			"category": null,
+			"ownership": {
+				"default": -1,
+				"SW0PYMy19TYRB2j2": 3
+			},
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1795407818044,
+				"modifiedTime": 1795437602769,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!journal.pages!XKikCj228cGo9o98.vfum8D9XzxFwTWWE"
+		},
+		{
+			"sort": 200000,
+			"name": "Tamer",
+			"type": "class",
+			"_id": "BrmX4CwNoGkvZpxW",
+			"system": {
+				"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.E6AoEUijejcxNYlu",
+				"description": {
+					"value": "<p>Flourishing a gilded skull snatched from within the folds of a cloak, a dwarf summons a fierce-eyed angel in a flare of blinding radiance, emphatically encouraging it to fantastical feats of fury.</p><p>Beaming from ear to ear, a chemical-stained gnome admires her handiwork amongst the clutter of her laboratory: a “snektopus”—eight venom-fanged maws perfectly spliced with the intelligence of a cephalopod.</p><p>Coughing in the smoking ruins of the cultists’ former hideout, a tiefling gives their fire-infused owlbear a playful rub behind the ears, contemplating a job well done and the rewards to be claimed.</p><p>Whether imbuing their companions with the primordial elements, enhancing them through the ‘very tiny stitches’ of biomancy, or inciting them with words of encouragement, Tamers work through their captured friends. Alone, a Tamer possesses little in the way of destructive ability. With carefully selected companions, a Tamer can become an unstoppable menagerie of mayhem.</p><h3>Becoming a Tamer…</h3><h4>As a Level 1 Character</h4><ul><li><p>Gain all the traits in the Core Tamer Traits table.</p></li></ul><ul><li><p>Gain the Tamer’s level 1 features, which are listed in the Tamer Features table.</p></li></ul><h4>As a Multiclass Character</h4><ul><li><p>Gain the following traits from the Core Tamer Traits table: Hit Point Die, proficiency with Simple weapons, and training with Light armour.</p></li><li><p>Gain the Tamer’s level 1 features, which are listed in the Tamer Features table. See the multiclassing rules in the 5e rules to determine your available spell slots.</p></li></ul>",
+					"additionalHitPoints": "",
+					"additionalTraits": "",
+					"additionalEquipment": "",
+					"subclass": ""
+				},
+				"subclassItems": [],
+				"style": "",
+				"subclassHeader": ""
+			},
+			"title": {
+				"show": true,
+				"level": 1
+			},
+			"image": {},
+			"text": {
+				"format": 1
+			},
+			"video": {
+				"controls": true,
+				"volume": 0.5
+			},
+			"src": null,
+			"category": null,
+			"ownership": {
+				"default": -1,
+				"SW0PYMy19TYRB2j2": 3
+			},
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1795408539193,
+				"modifiedTime": 1795437138679,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!journal.pages!XKikCj228cGo9o98.BrmX4CwNoGkvZpxW"
+		},
+		{
+			"sort": 400000,
+			"name": "Bespoke Familiars",
+			"type": "text",
+			"_id": "E2bHMW5hB13u59RP",
+			"system": {},
+			"title": {
+				"show": true,
+				"level": 1
+			},
+			"image": {},
+			"text": {
+				"format": 1,
+				"content": "<p>This familiar can be crafted and then summoned by any character with the <em>@UUID[Compendium.dnd5e.spells.Item.JGT5bNqu9REL7Fuz]{find familiar}</em> spell as a 'bespoke familiar'. In addition, each of these familiars comes replete with bespoke tech trees, granting additional options tamers (a class introduced in Heliana's Guide) can spend their improvements on. A GM can even choose to grant these improvements to a player character's familiar as a small power boost.</p><h3><span>Crafting Familiars</span></h3><p><span>To craft a bespoke familiar, Humperdink (or another biomancer) needs one of the unique monster’s components, a drop of the player character’s blood, and a fee equal to 20 times the player character’s level in gold pieces. After 24 hours, the familiar is crafted and is immediately bonded to the character from whom the blood was donated. When that character casts the <em>@UUID[Compendium.dnd5e.spells.Item.JGT5bNqu9REL7Fuz]{find familiar}</em> spell, they can choose this crafted familiar instead of one of the normal options.</span></p><h4><span>Pact of the Chain</span></h4><p><span>If you’re using a bespoke familiar as the familiar for a warlock’s @UUID[Compendium.dnd5e.classfeatures.Item.Ic1CSjvbWKudVUv9]{Pact of the Chain}, you might want to make it slightly more powerful so that it compares with the other available options. To do so, simply give it an extra three Hit Dice (and adjust its hit points accordingly), the 1st-level improvement on its skill tree, and your choice of one of the 3rd-level improvements.</span></p><h2>Tamer</h2><p>The full Tamer class and one subclass is available as a <a>foundry module</a> (which you currently have installed). You can get even more subclasses with the Heliana's Guide module.</p><h3>Bespoke Companions</h3><p><span>These crafted familiars are primed to be trained by monster tamers. A creature crafted in this way can be tamed by its bonded tamer without requiring an ability check. Upon being tamed, the creature can no longer be summoned by the <em>@UUID[Compendium.dnd5e.spells.JGT5bNqu9REL7Fuz]{find familiar}</em> spell and becomes a bespoke companion.</span></p><p><span><em><strong>Shared Resilience.</strong></em> </span>When a crafted familiar becomes a companion, it gains the ‘Bonus Tamer Improvement’ listed in its section without requiring the tamer to spend one of its improvements. Furthermore, as a tamer increases in power, its link to its bespoke companions emboldens them. When a character reaches 3rd, 5th, 11th, or 17th level in the tamer class, each of its bespoke companions gain <span>1</span> additional Hit Die. Each time this happens, the companion’s hit point maximum increases by a roll of the Hit Die plus the companion’s Constitution modifier (minimum of 0). These increases are also applied retroactively, should the tamer gain a bespoke companion after they have reached these levels.</p>"
+			},
+			"video": {
+				"controls": true,
+				"volume": 0.5
+			},
+			"src": null,
+			"category": null,
+			"ownership": {
+				"default": -1,
+				"SW0PYMy19TYRB2j2": 3
+			},
+			"flags": {},
+			"_stats": {
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null,
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1795441286635,
+				"modifiedTime": 1795441346125,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2"
+			},
+			"_key": "!journal.pages!XKikCj228cGo9o98.E2bHMW5hB13u59RP"
+		},
+		{
+			"name": "Dragonling",
+			"type": "text",
+			"text": {
+				"content": "<img src=\"modules/loot-tavern-tamer/assets/actors/Familiar-Dragonling.webp\" style=\"max-width:70%;margin-right:auto;margin-left:auto\"><p>@UUID[Compendium.loot-tavern-tamer.dnd5e-actors.Actor.sz2UDckxgndJz9uG]{Dragonling}</p><p>@embed[Compendium.loot-tavern-tamer.dnd5e-actors.Actor.sz2UDckxgndJz9uG cite=false caption=false]{Dragonling}</p><p>@embed[Compendium.loot-tavern-tamer.dnd5e-actors.Actor.sz2UDckxgndJz9uG statblock classes=\"double-column\" cite=false caption=false]</p><hr><h2>Monster Trainer</h2><p>If you are a tamer, you can grant this familiar the following improvements using your Monster Trainer feature in addition to those normally available for your companions.</p><h4>@UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.gdfyzsttnHB1VkpU]{Growth I (Dragonling)}</h4><p>@embed[Compendium.loot-tavern-tamer.dnd5e-items.Item.gdfyzsttnHB1VkpU cite=false caption=false]</p><h4>@UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.1L3BmDkWo3okOMEy]{Blindsight I (Dragonling)}</h4><p>@embed[Compendium.loot-tavern-tamer.dnd5e-items.Item.1L3BmDkWo3okOMEy cite=false caption=false]</p><h4>@UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.McMQzXpxHlT6dOJO]{Harden I (Dragonling)}</h4><p>@embed[Compendium.loot-tavern-tamer.dnd5e-items.Item.McMQzXpxHlT6dOJO cite=false caption=false]</p><h4>@UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.6KCpnvqpWoIAlzZ5]{Growth II (Dragonling)}</h4><p>@embed[Compendium.loot-tavern-tamer.dnd5e-items.Item.6KCpnvqpWoIAlzZ5 cite=false caption=false]</p><h4>@UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.axNKclT2DDhOhKVM]{Breath Weapon I (Dragonling)}</h4><p>@embed[Compendium.loot-tavern-tamer.dnd5e-items.Item.axNKclT2DDhOhKVM cite=false caption=false]</p><h4>@UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.TN334Obw6kIKv0mG]{Multiattack (Dragonling)}</h4><p>@embed[Compendium.loot-tavern-tamer.dnd5e-items.Item.TN334Obw6kIKv0mG cite=false caption=false]</p><h4>@UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.4gRJvM1mTl1lVJua]{Blindsight II (Dragonling)}</h4><p>@embed[Compendium.loot-tavern-tamer.dnd5e-items.Item.4gRJvM1mTl1lVJua cite=false caption=false]</p><h4>@UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.D0SNcKLlT4FUFLBf]{Harden II (Dragonling)}</h4><p>@embed[Compendium.loot-tavern-tamer.dnd5e-items.Item.D0SNcKLlT4FUFLBf cite=false caption=false]</p><h4>@UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.RHvHVfrK670HEYSg]{Growth III (Dragonling)}</h4><p>@embed[Compendium.loot-tavern-tamer.dnd5e-items.Item.RHvHVfrK670HEYSg cite=false caption=false]</p><h4>@UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.YqEHolrJ7tgQIBiS]{Breath Weapon II (Dragonling)}</h4><p>@embed[Compendium.loot-tavern-tamer.dnd5e-items.Item.YqEHolrJ7tgQIBiS cite=false caption=false]</p><h4>@UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.Bw7ZJfNia9iCCIKT]{Wing Attack (Dragonling)}</h4><p>@embed[Compendium.loot-tavern-tamer.dnd5e-items.Item.Bw7ZJfNia9iCCIKT cite=false caption=false]</p>",
+				"format": 1
+			},
+			"_id": "0pxwxDjRYowFqszT",
+			"system": {},
+			"title": {
+				"show": true,
+				"level": 2
+			},
+			"image": {},
+			"video": {
+				"controls": true,
+				"volume": 0.5
+			},
+			"src": null,
+			"category": null,
+			"sort": 500000,
+			"ownership": {
+				"default": -1,
+				"SW0PYMy19TYRB2j2": 3
+			},
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1795441288027,
+				"modifiedTime": 1795441407039,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!journal.pages!XKikCj228cGo9o98.0pxwxDjRYowFqszT"
+		},
+		{
+			"sort": 600000,
+			"name": "Tamer Spell List",
+			"type": "spells",
+			"_id": "GHRN4oPZW6H4VvhG",
+			"system": {
+				"type": "class",
+				"grouping": "level",
+				"description": {
+					"value": ""
+				},
+				"spells": [
+					"Compendium.dnd5e.spells24.Item.phbsplGuidance00",
+					"Compendium.dnd5e.spells24.Item.phbsplLight00000",
+					"Compendium.dnd5e.spells24.Item.phbsplResistance",
+					"Compendium.dnd5e.spells24.Item.phbsplSparetheDy",
+					"Compendium.dnd5e.spells24.Item.phbsplViciousMoc",
+					"Compendium.dnd5e.spells24.Item.phbsplAnimalFrie",
+					"Compendium.dnd5e.spells24.Item.phbsplCureWounds",
+					"Compendium.dnd5e.spells24.Item.phbsplDetectMagi",
+					"Compendium.dnd5e.spells24.Item.phbsplExpeditiou",
+					"Compendium.dnd5e.spells24.Item.phbsplFaerieFire",
+					"Compendium.dnd5e.spells24.Item.phbsplFalseLife0",
+					"Compendium.dnd5e.spells24.Item.phbsplFeatherFal",
+					"Compendium.dnd5e.spells24.Item.phbsplGrease0000",
+					"Compendium.dnd5e.spells24.Item.phbsplHealingWor",
+					"Compendium.dnd5e.spells24.Item.phbsplHeroism000",
+					"Compendium.dnd5e.spells24.Item.phbsplIdentify00",
+					"Compendium.dnd5e.spells24.Item.phbsplJump000000",
+					"Compendium.dnd5e.spells24.Item.phbsplLongstride",
+					"Compendium.dnd5e.spells24.Item.phbEvilAndGoodPr",
+					"Compendium.dnd5e.spells24.Item.phbsplPurifyFood",
+					"Compendium.dnd5e.spells24.Item.phbSanctuary0000",
+					"Compendium.dnd5e.spells24.Item.phbsplShieldofFa",
+					"Compendium.dnd5e.spells24.Item.phbsplSilentImag",
+					"Compendium.dnd5e.spells24.Item.phbsplSleep00000",
+					"Compendium.dnd5e.spells24.Item.phbsplSpeakwithA",
+					"Compendium.dnd5e.spells24.Item.phbsplAid0000000",
+					"Compendium.dnd5e.spells24.Item.phbsplAlterSelf0",
+					"Compendium.dnd5e.spells24.Item.phbsplAnimalMess",
+					"Compendium.dnd5e.spells24.Item.phbsplBarkskin00",
+					"Compendium.dnd5e.spells24.Item.phbsplBlur000000",
+					"Compendium.dnd5e.spells24.Item.phbsplCalmEmotio",
+					"Compendium.dnd5e.spells24.Item.phbsplDarkvision",
+					"Compendium.dnd5e.spells24.Item.phbsplDetectThou",
+					"Compendium.dnd5e.spells24.Item.phbsplDragonsBre",
+					"Compendium.dnd5e.spells24.Item.phbsplEnhanceAbi",
+					"Compendium.dnd5e.spells24.Item.phbsplEnlargeRed",
+					"Compendium.dnd5e.spells24.Item.phbsplInvisibili",
+					"Compendium.dnd5e.spells24.Item.phbsplLesserRest",
+					"Compendium.dnd5e.spells24.Item.phbsplLevitate00",
+					"Compendium.dnd5e.spells24.Item.phbsplLocateAnim",
+					"Compendium.dnd5e.spells24.Item.phbsplLocateObje",
+					"Compendium.dnd5e.spells24.Item.phbsplMirrorImag",
+					"Compendium.dnd5e.spells24.Item.phbsplPasswithou",
+					"Compendium.dnd5e.spells24.Item.phbsplProtection",
+					"Compendium.dnd5e.spells24.Item.phbsplSeeInvisib",
+					"Compendium.dnd5e.spells24.Item.phbsplSilence000",
+					"Compendium.dnd5e.spells24.Item.phbsplSpiderClim",
+					"Compendium.dnd5e.spells24.Item.phbsplWardingBon",
+					"Compendium.dnd5e.spells24.Item.phbsplBlink00000",
+					"Compendium.dnd5e.spells24.Item.phbsplCreateFood",
+					"Compendium.dnd5e.spells24.Item.phbsplDaylight00",
+					"Compendium.dnd5e.spells24.Item.phbsplDispelMagi",
+					"Compendium.dnd5e.spells24.Item.phbsplFear000000",
+					"Compendium.dnd5e.spells24.Item.phbsplFly0000000",
+					"Compendium.dnd5e.spells24.Item.phbsplHaste00000",
+					"Compendium.dnd5e.spells24.Item.phbsplNondetecti",
+					"Compendium.dnd5e.spells24.Item.phbProtectionFro",
+					"Compendium.dnd5e.spells24.Item.phbsplRemoveCurs",
+					"Compendium.dnd5e.spells24.Item.phbsplTongues000",
+					"Compendium.dnd5e.spells24.Item.phbsplWaterBreat",
+					"Compendium.dnd5e.spells24.Item.phbsplWaterWalk0",
+					"Compendium.dnd5e.spells24.Item.phbsplAuraofLife",
+					"Compendium.dnd5e.spells24.Item.phbsplCharmMonst",
+					"Compendium.dnd5e.spells24.Item.phbsplControlWat",
+					"Compendium.dnd5e.spells24.Item.phbsplDeathWard0",
+					"Compendium.dnd5e.spells24.Item.phbsplDimensionD",
+					"Compendium.dnd5e.spells24.Item.phbsplDominateBe",
+					"Compendium.dnd5e.spells24.Item.phbsplFireShield",
+					"Compendium.dnd5e.spells24.Item.phbsplFreedomofM",
+					"Compendium.dnd5e.spells24.Item.phbsplGreaterInv",
+					"Compendium.dnd5e.spells24.Item.phbsplLocateCrea",
+					"Compendium.dnd5e.spells24.Item.phbsplOtilukesRe",
+					"Compendium.dnd5e.spells24.Item.phbsplStoneskin0",
+					"Compendium.dnd5e.spells24.Item.phbsplAntilifeSh",
+					"Compendium.dnd5e.spells24.Item.phbsplAwaken0000",
+					"Compendium.dnd5e.spells24.Item.phbsplDispelEvil",
+					"Compendium.dnd5e.spells24.Item.phbsplDominatePe",
+					"Compendium.dnd5e.spells24.Item.phbsplGeas000000",
+					"Compendium.dnd5e.spells24.Item.phbsplGreaterRes",
+					"Compendium.dnd5e.spells24.Item.phbsplLegendLore",
+					"Compendium.dnd5e.spells24.Item.phbsplMislead000",
+					"Compendium.dnd5e.spells24.Item.phbsplScrying000",
+					"Compendium.dnd5e.spells24.Item.phbsplRarysTelep",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.1Ju51UVYPnqcWiEA",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.qt2TjLvl1HqWz2fZ",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.oVRogiImSdoHGFVt",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.xXieRZ0p6Yntoh4f",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.0gMYMqS59UVV6sS9",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.0wUW2ATkOzz98101",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.2Hw1IaTj6pCM7qWE",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.4OTloV2ba2DjczcI",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.55RCg3TyxngWbxdC",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.5DLn3NQzJENUuO9O",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.5monkTqrtCekfYmb",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.60popaN7r4Jysydt",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.6fpErMgIanmFl9JK",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.7HEXtXxEFRA3yA8M",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.7mcaJCS4wNkBgZnq",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.9PB72NFHikoLJOjG",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.Bc4dOWDgsz1h0Mi3",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.BkvRtl5RO8aleOuw",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.CFKpyOIRtgXPAyyr",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.CTxvbTGRJS4KSqYa",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.DtGGIow5q5dl5Mtf",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.ESm6S8m8GYLcofFb",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.EqgVTZCiIlaE1UAC",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.F5vnNP5sPI2FiUGh",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.FENIVnZ8jiRBUuOF",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.FrfgrpG1lxL1wJ9Y",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.HFvlr6nWSp62znge",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.HHEcplX5sedn9Mwq",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.IG0x5S7u3HaTYG3N",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.K9J6fzGJLw6G67Ty",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.PYM5V3v3CqzEsJTO",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.RFxCrxgxwrTa63ja",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.Tu8l7sweFTPmwrpj",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.UQm8Ey4Oo7xBRd5p",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.V0uxTqOWf4qXfL32",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.VmNaVB5jK4yfOAyU",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.YiwbT6e8rlQNXnud",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.ZXTPgF8kWON2yEr8",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.cgvBZ88H3Obf80OO",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.e1nszsjG5pqaBHn5",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.feHBNiSxQmafSPem",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.fiE6HN8uZ1CLejKz",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.h9tnyuSCf9uUP7Pt",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.kA1NfXscy9JcfDW1",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.lpCyOUt8XT1uQAoR",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.nhLlJmuBShFeZUPg",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.oKkdBGF3VSGWc1aJ",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.oNOCBWZFn4Dm3QD6",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.pX0hGsieOmTgEbTi",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.pv8qVSvDw9KJvSwV",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.s7HLXXG8plmTGir6",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.tFGVdauk8VjgRD73",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.tNmXNZWJqaJ3fVf2",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.wEUZixLtHOhhTwRB",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.wHEbTYdyCC7DzeH7",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.xcCVEqrZj7yZd6Lp",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.xhIgvoGC881orfSd",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.xzJCVrmt7Qcd4GzB",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.yU72BU1tUIK6c24T",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.z1sexxeMP3Na7JHB",
+					"Compendium.loot-tavern-tamer.dnd5e-items.Item.zpB9UaeaOVFAqf34"
+				],
+				"unlinkedSpells": [],
+				"identifier": "tamer"
+			},
+			"title": {
+				"show": true,
+				"level": 1
+			},
+			"image": {},
+			"text": {
+				"format": 1
+			},
+			"video": {
+				"controls": true,
+				"volume": 0.5
+			},
+			"src": null,
+			"category": null,
+			"ownership": {
+				"default": -1,
+				"SW0PYMy19TYRB2j2": 3
+			},
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1796052629339,
+				"modifiedTime": 1797261321912,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!journal.pages!XKikCj228cGo9o98.GHRN4oPZW6H4VvhG"
+		},
+		{
+			"sort": 250000,
+			"name": "Infuser Subclass",
+			"type": "subclass",
+			"_id": "n4SBNpkNa0WWxW5i",
+			"system": {
+				"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.H46YfFgyD2Nw7jue",
+				"description": {
+					"value": "<p><em>Infuse Companions with Elemental Power</em></p><p>Infusers meld the power of the elements with their companions through the act of summoning. How you came across this power is anyone’s guess. Perhaps you took a tumble across the Elemental Flux during an inter-planar voyage, were born with some primordial heritage, or were tutored by an elementalist wizard. However it happened, you have the ability to empower those with which you are most closely bonded: your companions.</p><h3>Infuser Spells</h3><p>Your elemental affinity ensures you always have certain spells ready. When you reach a Tamer level specified in the Infuser Spells table, you thereafter always have the listed spells prepared.</p><h4>Infuser Spells</h4><table><thead><tr><td><p>Tamer Level</p></td><td><p>Prepared Spells</p></td></tr></thead><tbody><tr><td><p>3</p></td><td><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplHellishReb]{Hellish Rebuke}, @UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.oNOCBWZFn4Dm3QD6]{Peppermint Plate}</p></td></tr><tr><td><p>5</p></td><td><p>@UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.RFxCrxgxwrTa63ja]{Eelskin}, @UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.Gxyf8yrG0d1UVAAv]{Riptide}</p></td></tr><tr><td><p>9</p></td><td><p>@UUID[Compendium.dnd5e.spells24.Item.phbProtectionFro]{Protection from Energy}, @UUID[Compendium.dnd5e.spells24.Item.phbsplWindWall00]{Wind Wall}</p></td></tr><tr><td><p>13</p></td><td><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplControlWat]{Control Water}, @UUID[Compendium.dnd5e.spells24.Item.phbsplFireShield]{Fire Shield}</p></td></tr><tr><td><p>17</p></td><td><p>@UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.K9J6fzGJLw6G67Ty]{Feverskin}, @UUID[Compendium.dnd5e.spells24.Item.phbsplWallofSton]{Wall of Stone}</p></td></tr></tbody></table><p></p>"
+				},
+				"style": ""
+			},
+			"title": {
+				"show": true,
+				"level": 2
+			},
+			"image": {},
+			"text": {
+				"format": 1
+			},
+			"video": {
+				"controls": true,
+				"volume": 0.5
+			},
+			"src": null,
+			"category": null,
+			"ownership": {
+				"default": -1,
+				"SW0PYMy19TYRB2j2": 3
+			},
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797261377836,
+				"modifiedTime": 1797261980686,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!journal.pages!XKikCj228cGo9o98.n4SBNpkNa0WWxW5i"
+		}
+	],
+	"folder": null,
+	"categories": [],
+	"sort": 0,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1795407807499,
+		"modifiedTime": 1795407807499,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!journal!XKikCj228cGo9o98"
+}

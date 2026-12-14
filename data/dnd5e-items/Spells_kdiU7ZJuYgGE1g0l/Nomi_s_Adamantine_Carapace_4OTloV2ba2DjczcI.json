@@ -1,0 +1,701 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Nomi's Adamantine Carapace",
+	"type": "spell",
+	"_id": "4OTloV2ba2DjczcI",
+	"img": "icons/magic/defensive/shield-barrier-flaming-diamond-acid.webp",
+	"system": {
+		"activities": {
+			"gjYo45HNnq1HjdNM": {
+				"type": "utility",
+				"name": "",
+				"_id": "gjYo45HNnq1HjdNM",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "jtdGRfp8bSTXrPSn",
+						"uuid": null,
+						"level": {
+							"min": 5,
+							"max": 5
+						}
+					},
+					{
+						"_id": "CBVu4L0kwQ9XlEqY",
+						"uuid": null,
+						"level": {
+							"min": 6,
+							"max": 6
+						}
+					},
+					{
+						"_id": "rXaWEwxewQHzIjoF",
+						"uuid": null,
+						"level": {
+							"min": 7,
+							"max": 7
+						}
+					},
+					{
+						"_id": "G4eQUepOpJ1Ay7Q7",
+						"uuid": null,
+						"level": {
+							"min": 8,
+							"max": 8
+						}
+					},
+					{
+						"_id": "ETAOZCFaTu7BMjvh",
+						"uuid": null,
+						"level": {
+							"min": 9,
+							"max": 9
+						}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false,
+					"name": "",
+					"formula": ""
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Bard, Cleric, Druid, Paladin, Ranger, Tamer</p><p>You touch a willing creature, causing blue-green veins of adamantine to thread through its skin, making it tougher than steel and as flexible as silk. For the duration, the target has <strong>Resistance</strong> to Acid, Bludgeoning, Piercing, and Slashing damage, and its base AC is 20 (a Shield's benefits apply as normal).</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> The base AC increases by 1 for each spell slot level above 5.</p>",
+			"chat": ""
+		},
+		"identifier": "nomis-adamantine-carapace",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "hour",
+			"expiry": null,
+			"value": "1"
+		},
+		"level": 5,
+		"materials": {
+			"value": "",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material",
+			"concentration"
+		],
+		"range": {
+			"units": "touch",
+			"special": ""
+		},
+		"school": "trs",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "willing",
+				"count": "1",
+				"special": ""
+			}
+		}
+	},
+	"effects": [
+		{
+			"name": "Nomi's Adamantine Carapace (Level 5)",
+			"img": "icons/magic/defensive/shield-barrier-flaming-diamond-acid.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.4OTloV2ba2DjczcI",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "acid",
+						"phase": "initial",
+						"_id": "iSpGjiqlPEavdFHL",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "bludgeoning",
+						"phase": "initial",
+						"_id": "600G9OxsPvm5m2JD",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "piercing",
+						"phase": "initial",
+						"_id": "fNbskJ4MPLurydxz",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "slashing",
+						"phase": "initial",
+						"_id": "hVEUq50XICm6QAHF",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.attributes.ac.formulas",
+						"type": "add",
+						"value": 20,
+						"phase": "initial",
+						"_id": "j2TG5t4CZcwcFkBU",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "jtdGRfp8bSTXrPSn",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 1,
+				"units": "hours",
+				"expiry": "turnEnd",
+				"expired": false
+			},
+			"description": "<p>For the duration, the creature has <strong>Resistance</strong> to Acid, Bludgeoning, Piercing, and Slashing damage, and its base AC is 20 (a Shield's benefits apply as normal).</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797133846420,
+				"modifiedTime": 1797134174810,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!4OTloV2ba2DjczcI.jtdGRfp8bSTXrPSn"
+		},
+		{
+			"name": "Nomi's Adamantine Carapace (Level 6)",
+			"img": "icons/magic/defensive/shield-barrier-flaming-diamond-acid.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.4OTloV2ba2DjczcI",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "acid",
+						"phase": "initial",
+						"_id": "iSpGjiqlPEavdFHL",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "bludgeoning",
+						"phase": "initial",
+						"_id": "600G9OxsPvm5m2JD",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "piercing",
+						"phase": "initial",
+						"_id": "fNbskJ4MPLurydxz",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "slashing",
+						"phase": "initial",
+						"_id": "hVEUq50XICm6QAHF",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.attributes.ac.formulas",
+						"type": "add",
+						"value": 21,
+						"phase": "initial",
+						"_id": "j2TG5t4CZcwcFkBU",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 1,
+				"units": "hours",
+				"expiry": "turnEnd",
+				"expired": false
+			},
+			"description": "<p>For the duration, the creature has <strong>Resistance</strong> to Acid, Bludgeoning, Piercing, and Slashing damage, and its base AC is 20 (a Shield's benefits apply as normal).</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797134194166,
+				"modifiedTime": 1797134216077,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": "Compendium.loot-tavern-tamer.dnd5e-items.Item.4OTloV2ba2DjczcI.ActiveEffect.jtdGRfp8bSTXrPSn",
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_id": "CBVu4L0kwQ9XlEqY",
+			"_key": "!items.effects!4OTloV2ba2DjczcI.CBVu4L0kwQ9XlEqY"
+		},
+		{
+			"name": "Nomi's Adamantine Carapace (Level 7)",
+			"img": "icons/magic/defensive/shield-barrier-flaming-diamond-acid.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.4OTloV2ba2DjczcI",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "acid",
+						"phase": "initial",
+						"_id": "iSpGjiqlPEavdFHL",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "bludgeoning",
+						"phase": "initial",
+						"_id": "600G9OxsPvm5m2JD",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "piercing",
+						"phase": "initial",
+						"_id": "fNbskJ4MPLurydxz",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "slashing",
+						"phase": "initial",
+						"_id": "hVEUq50XICm6QAHF",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.attributes.ac.formulas",
+						"type": "add",
+						"value": 22,
+						"phase": "initial",
+						"_id": "j2TG5t4CZcwcFkBU",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 1,
+				"units": "hours",
+				"expiry": "turnEnd",
+				"expired": false
+			},
+			"description": "<p>For the duration, the creature has <strong>Resistance</strong> to Acid, Bludgeoning, Piercing, and Slashing damage, and its base AC is 22 (a Shield's benefits apply as normal).</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797134196002,
+				"modifiedTime": 1797134272419,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": "Compendium.loot-tavern-tamer.dnd5e-items.Item.4OTloV2ba2DjczcI.ActiveEffect.jtdGRfp8bSTXrPSn",
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_id": "rXaWEwxewQHzIjoF",
+			"_key": "!items.effects!4OTloV2ba2DjczcI.rXaWEwxewQHzIjoF"
+		},
+		{
+			"name": "Nomi's Adamantine Carapace (Level 8)",
+			"img": "icons/magic/defensive/shield-barrier-flaming-diamond-acid.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.4OTloV2ba2DjczcI",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "acid",
+						"phase": "initial",
+						"_id": "iSpGjiqlPEavdFHL",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "bludgeoning",
+						"phase": "initial",
+						"_id": "600G9OxsPvm5m2JD",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "piercing",
+						"phase": "initial",
+						"_id": "fNbskJ4MPLurydxz",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "slashing",
+						"phase": "initial",
+						"_id": "hVEUq50XICm6QAHF",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.attributes.ac.formulas",
+						"type": "add",
+						"value": 23,
+						"phase": "initial",
+						"_id": "j2TG5t4CZcwcFkBU",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 1,
+				"units": "hours",
+				"expiry": "turnEnd",
+				"expired": false
+			},
+			"description": "<p>For the duration, the creature has <strong>Resistance</strong> to Acid, Bludgeoning, Piercing, and Slashing damage, and its base AC is 20 (a Shield's benefits apply as normal).</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797134198470,
+				"modifiedTime": 1797134262411,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": "Compendium.loot-tavern-tamer.dnd5e-items.Item.4OTloV2ba2DjczcI.ActiveEffect.jtdGRfp8bSTXrPSn",
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_id": "G4eQUepOpJ1Ay7Q7",
+			"_key": "!items.effects!4OTloV2ba2DjczcI.G4eQUepOpJ1Ay7Q7"
+		},
+		{
+			"name": "Nomi's Adamantine Carapace (Level 9)",
+			"img": "icons/magic/defensive/shield-barrier-flaming-diamond-acid.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.4OTloV2ba2DjczcI",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "acid",
+						"phase": "initial",
+						"_id": "iSpGjiqlPEavdFHL",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "bludgeoning",
+						"phase": "initial",
+						"_id": "600G9OxsPvm5m2JD",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "piercing",
+						"phase": "initial",
+						"_id": "fNbskJ4MPLurydxz",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "slashing",
+						"phase": "initial",
+						"_id": "hVEUq50XICm6QAHF",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.attributes.ac.formulas",
+						"type": "add",
+						"value": 20,
+						"phase": "initial",
+						"_id": "j2TG5t4CZcwcFkBU",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 1,
+				"units": "hours",
+				"expiry": "turnEnd",
+				"expired": false
+			},
+			"description": "<p>For the duration, the creature has <strong>Resistance</strong> to Acid, Bludgeoning, Piercing, and Slashing damage, and its base AC is 24 (a Shield's benefits apply as normal).</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797134201592,
+				"modifiedTime": 1797134289275,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": "Compendium.loot-tavern-tamer.dnd5e-items.Item.4OTloV2ba2DjczcI.ActiveEffect.jtdGRfp8bSTXrPSn",
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_id": "ETAOZCFaTu7BMjvh",
+			"_key": "!items.effects!4OTloV2ba2DjczcI.ETAOZCFaTu7BMjvh"
+		}
+	],
+	"sort": 500000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654312913,
+		"modifiedTime": 1797223725919,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!4OTloV2ba2DjczcI"
+}

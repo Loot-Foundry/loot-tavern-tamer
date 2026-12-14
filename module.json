@@ -94,7 +94,12 @@
 	],
 	"flags": {
 		"host": "https://loottavern.com/Foundry%20packs",
-		"path": "LLTT/loot-tavern-tamer"
+		"path": "LLTT/loot-tavern-tamer",
+		"dnd5e": {
+			"spellLists": [ 
+				"Compendium.loot-tavern-tamer.dnd5e-journals.JournalEntry.XKikCj228cGo9o98.JournalEntryPage.GHRN4oPZW6H4VvhG" 
+			]
+		}
 	},
 	"url": "https://loottavern.com/shop/",
 	"bugs": "https://github.com/Loot-Foundry/loot-tavern-tamer",

@@ -1,0 +1,143 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Primal Scent",
+	"type": "spell",
+	"_id": "2Hw1IaTj6pCM7qWE",
+	"img": "icons/creatures/mammals/wolf-shadow-black.webp",
+	"system": {
+		"activities": {
+			"27xTHxfgrzg50Vq3": {
+				"type": "utility",
+				"name": "",
+				"_id": "27xTHxfgrzg50Vq3",
+				"img": null,
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": []
+				},
+				"visibility": {
+					"level": {},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Druid, Tamer</p><p>You inhale deeply, magically enhancing your ability to identify the source of scents around you. You have <strong>Advantage</strong> on the next ability check you make that relies on smell, and you can treat a roll of 4 or lower as a <strong>5</strong>.</p><p><em><strong>Cantrip Upgrade.</strong></em> The roll that you can treat as a higher number increases when you reach levels 5 (roll of 7 or lower as an <strong>8</strong>), 11 (roll of 10 or lower as an <strong>11</strong>), and 17 (roll of 13 or lower as a <strong>14</strong>).</p>",
+			"chat": ""
+		},
+		"identifier": "primal-scent",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "minute",
+			"expiry": null,
+			"value": "1"
+		},
+		"level": 0,
+		"materials": {
+			"value": "",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"somatic",
+			"concentration"
+		],
+		"range": {
+			"units": "self",
+			"special": ""
+		},
+		"school": "div",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "self"
+			}
+		}
+	},
+	"effects": [],
+	"sort": 400000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796653823754,
+		"modifiedTime": 1797136039034,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!2Hw1IaTj6pCM7qWE"
+}

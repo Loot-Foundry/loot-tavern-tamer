@@ -1,0 +1,62 @@
+{
+	"folder": "4LcOkysHpaRwdaZp",
+	"name": "Alpha Strike",
+	"type": "feat",
+	"_id": "FaARolaj1BmQWsRi",
+	"img": "icons/creatures/claws/claw-talons-glowing-purple.webp",
+	"system": {
+		"activities": {},
+		"uses": {
+			"spent": 0,
+			"recovery": [
+				{
+					"period": "lr",
+					"type": "recoverAll"
+				}
+			],
+			"max": "@attributes.spell.mod"
+		},
+		"advancement": {},
+		"description": {
+			"value": "<p><em>Level 6 Tamer Feature</em></p><p>While summoning a companion, your psychic connection is at its closest, allowing you to quickly relay your intent. As part of the action to summon a companion, you can command it to take actions other than the Dodge action, as per your Pocket Familiar feature.</p><p>You can use this feature a number of times equal to your spellcasting ability modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.</p>",
+			"chat": ""
+		},
+		"identifier": "alpha-strike",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"crewed": false,
+		"enchant": {},
+		"prerequisites": {
+			"items": [],
+			"repeatable": false,
+			"level": 6
+		},
+		"properties": [],
+		"requirements": "Tamer 6",
+		"type": {
+			"value": "class",
+			"subtype": ""
+		}
+	},
+	"effects": [],
+	"sort": 0,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1794796038702,
+		"modifiedTime": 1795409757981,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!FaARolaj1BmQWsRi"
+}

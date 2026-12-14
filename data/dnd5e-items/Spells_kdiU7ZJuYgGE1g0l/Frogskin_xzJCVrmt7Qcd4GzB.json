@@ -1,0 +1,396 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Frogskin",
+	"type": "spell",
+	"_id": "xzJCVrmt7Qcd4GzB",
+	"img": "icons/creatures/amphibians/bullfrog-glowing-green.webp",
+	"system": {
+		"activities": {
+			"FrWku9Sf9PaoecUt": {
+				"type": "utility",
+				"name": "",
+				"_id": "FrWku9Sf9PaoecUt",
+				"img": null,
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "bf7RIvxZ3ewaTMKy",
+						"uuid": null,
+						"level": {}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": []
+				},
+				"visibility": {
+					"level": {},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false
+				}
+			},
+			"q0xrL29WWR6DIv2b": {
+				"type": "save",
+				"name": "",
+				"_id": "q0xrL29WWR6DIv2b",
+				"img": "",
+				"sort": 100000,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": false,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"damage": {
+					"onSave": "half",
+					"parts": [
+						{
+							"custom": {
+								"enabled": false,
+								"formula": ""
+							},
+							"number": 3,
+							"denomination": 10,
+							"bonus": "",
+							"modifiers": [],
+							"types": [
+								"poison"
+							],
+							"scaling": {
+								"mode": "whole",
+								"number": 1
+							}
+						}
+					]
+				},
+				"save": {
+					"ability": [
+						"con"
+					],
+					"dc": {
+						"calculation": "spellcasting",
+						"formula": ""
+					},
+					"visible": true,
+					"bonus": ""
+				}
+			},
+			"QeIk3FYO952ooHYN": {
+				"type": "attack",
+				"name": "",
+				"_id": "QeIk3FYO952ooHYN",
+				"img": "",
+				"sort": 200000,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": false,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"attack": {
+					"critical": {
+						"threshold": null
+					},
+					"flat": false,
+					"type": {
+						"value": "",
+						"classification": ""
+					},
+					"ability": "",
+					"bonus": ""
+				},
+				"damage": {
+					"critical": {
+						"bonus": ""
+					},
+					"includeBase": true,
+					"parts": [
+						{
+							"custom": {
+								"enabled": false,
+								"formula": ""
+							},
+							"number": 3,
+							"denomination": 10,
+							"bonus": "",
+							"modifiers": [],
+							"types": [
+								"poison"
+							],
+							"scaling": {
+								"mode": "whole",
+								"number": 1
+							}
+						}
+					]
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Druid, Sorcerer, Tamer, Warlock, Wizard</p><p>You morph your skin and clothing into that of a slimy, poisonous frog. Make a <strong>melee spell attack</strong> against a creature within reach. On a hit, the target takes <strong>3d10</strong> Poison damage and is <strong>&amp;reference[poisoned]</strong> until the end of your next turn. Until the spell ends, you can take a Magic action on each of your subsequent turns to make this attack again.</p><p><em><strong>Slimy.</strong></em> For the duration, you have <strong>Advantage</strong> on ability checks and saving throws made to avoid being Grappled or Restrained, and creatures have <strong>Advantage</strong> on ability checks and saving throws made to avoid being Grappled by you. Any creature grappling you, or that you are grappling, makes a <strong>Constitution saving throw</strong> at the start of each of its turns, taking <strong>3d10</strong> Poison damage on a failed save or half as much damage on a successful one.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> Both instances of damage increase by <strong>1d10</strong> for each spell slot level above 4.</p>",
+			"chat": ""
+		},
+		"identifier": "frogskin",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "minute",
+			"expiry": null,
+			"value": "1"
+		},
+		"level": 4,
+		"materials": {
+			"value": "some frogspawn",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material",
+			"concentration"
+		],
+		"range": {
+			"units": "self",
+			"special": ""
+		},
+		"school": "trs",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "self",
+				"count": "",
+				"special": ""
+			}
+		}
+	},
+	"effects": [
+		{
+			"name": "Frogskin",
+			"img": "icons/creatures/amphibians/bullfrog-glowing-green.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.xzJCVrmt7Qcd4GzB",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "bf7RIvxZ3ewaTMKy",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": null,
+				"units": "seconds",
+				"expiry": null,
+				"expired": false
+			},
+			"description": "<p><em><strong>Slimy.</strong></em> For the duration, you have <strong>Advantage</strong> on ability checks and saving throws made to avoid being Grappled or Restrained, and creatures have <strong>Advantage</strong> on ability checks and saving throws made to avoid being Grappled by you. Any creature grappling you, or that you are grappling, makes a <strong>Constitution saving throw</strong> at the start of each of its turns, taking <strong>3d10</strong> Poison damage on a failed save or half as much damage on a successful one.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797109618868,
+				"modifiedTime": 1797109751982,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!xzJCVrmt7Qcd4GzB.bf7RIvxZ3ewaTMKy"
+		}
+	],
+	"sort": 5800000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654261077,
+		"modifiedTime": 1797136039040,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!xzJCVrmt7Qcd4GzB"
+}

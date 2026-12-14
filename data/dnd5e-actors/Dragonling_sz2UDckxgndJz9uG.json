@@ -1,0 +1,1401 @@
+{
+	"name": "Dragonling",
+	"type": "npc",
+	"_id": "sz2UDckxgndJz9uG",
+	"img": "modules/loot-tavern-tamer/assets/actors/Familiar-Dragonling.webp",
+	"system": {
+		"currency": {
+			"pp": 0,
+			"gp": 0,
+			"ep": 0,
+			"sp": 0,
+			"cp": 0
+		},
+		"identifier": "dragonling",
+		"abilities": {
+			"str": {
+				"value": 14,
+				"proficient": 0,
+				"max": null,
+				"attack": {
+					"roll": {
+						"min": null,
+						"max": null,
+						"mode": 0
+					}
+				},
+				"check": {
+					"roll": {
+						"min": null,
+						"max": null,
+						"mode": 0
+					}
+				},
+				"save": {
+					"roll": {
+						"min": null,
+						"max": null,
+						"mode": 0
+					}
+				}
+			},
+			"dex": {
+				"value": 10,
+				"proficient": 0,
+				"max": null,
+				"attack": {
+					"roll": {
+						"min": null,
+						"max": null,
+						"mode": 0
+					}
+				},
+				"check": {
+					"roll": {
+						"min": null,
+						"max": null,
+						"mode": 0
+					}
+				},
+				"save": {
+					"roll": {
+						"min": null,
+						"max": null,
+						"mode": 0
+					}
+				}
+			},
+			"con": {
+				"value": 12,
+				"proficient": 0,
+				"max": null,
+				"attack": {
+					"roll": {
+						"min": null,
+						"max": null,
+						"mode": 0
+					}
+				},
+				"check": {
+					"roll": {
+						"min": null,
+						"max": null,
+						"mode": 0
+					}
+				},
+				"save": {
+					"roll": {
+						"min": null,
+						"max": null,
+						"mode": 0
+					}
+				}
+			},
+			"int": {
+				"value": 9,
+				"proficient": 0,
+				"max": null,
+				"attack": {
+					"roll": {
+						"min": null,
+						"max": null,
+						"mode": 0
+					}
+				},
+				"check": {
+					"roll": {
+						"min": null,
+						"max": null,
+						"mode": 0
+					}
+				},
+				"save": {
+					"roll": {
+						"min": null,
+						"max": null,
+						"mode": 0
+					}
+				}
+			},
+			"wis": {
+				"value": 11,
+				"proficient": 0,
+				"max": null,
+				"attack": {
+					"roll": {
+						"min": null,
+						"max": null,
+						"mode": 0
+					}
+				},
+				"check": {
+					"roll": {
+						"min": null,
+						"max": null,
+						"mode": 0
+					}
+				},
+				"save": {
+					"roll": {
+						"min": null,
+						"max": null,
+						"mode": 0
+					}
+				}
+			},
+			"cha": {
+				"value": 13,
+				"proficient": 0,
+				"max": null,
+				"attack": {
+					"roll": {
+						"min": null,
+						"max": null,
+						"mode": 0
+					}
+				},
+				"check": {
+					"roll": {
+						"min": null,
+						"max": null,
+						"mode": 0
+					}
+				},
+				"save": {
+					"roll": {
+						"min": null,
+						"max": null,
+						"mode": 0
+					}
+				}
+			}
+		},
+		"bonuses": {
+			"spell": {
+				"dc": ""
+			}
+		},
+		"rolls": {
+			"ability": {
+				"check": {
+					"bonus": "",
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"save": {
+					"bonus": "",
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"skill": {
+					"bonus": "",
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"tool": {
+					"bonus": "",
+					"min": null,
+					"max": null,
+					"mode": 0
+				}
+			},
+			"attack": {
+				"bonus": "",
+				"msak": {
+					"bonus": "",
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"mwak": {
+					"bonus": "",
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"rsak": {
+					"bonus": "",
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"rwak": {
+					"bonus": "",
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"min": null,
+				"max": null,
+				"mode": 0
+			},
+			"damage": {
+				"msak": {
+					"bonus": ""
+				},
+				"mwak": {
+					"bonus": ""
+				},
+				"rsak": {
+					"bonus": ""
+				},
+				"rwak": {
+					"bonus": ""
+				}
+			}
+		},
+		"skills": {
+			"acr": {
+				"ability": "dex",
+				"roll": {
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"bonuses": {
+					"passive": ""
+				},
+				"value": 0
+			},
+			"ani": {
+				"ability": "wis",
+				"roll": {
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"bonuses": {
+					"passive": ""
+				},
+				"value": 0
+			},
+			"arc": {
+				"ability": "int",
+				"roll": {
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"bonuses": {
+					"passive": ""
+				},
+				"value": 0
+			},
+			"ath": {
+				"ability": "str",
+				"roll": {
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"bonuses": {
+					"passive": ""
+				},
+				"value": 0
+			},
+			"dec": {
+				"ability": "cha",
+				"roll": {
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"bonuses": {
+					"passive": ""
+				},
+				"value": 0
+			},
+			"his": {
+				"ability": "int",
+				"roll": {
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"bonuses": {
+					"passive": ""
+				},
+				"value": 0
+			},
+			"ins": {
+				"ability": "wis",
+				"roll": {
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"bonuses": {
+					"passive": ""
+				},
+				"value": 0
+			},
+			"itm": {
+				"ability": "cha",
+				"roll": {
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"bonuses": {
+					"passive": ""
+				},
+				"value": 0
+			},
+			"inv": {
+				"ability": "int",
+				"roll": {
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"bonuses": {
+					"passive": ""
+				},
+				"value": 0
+			},
+			"med": {
+				"ability": "wis",
+				"roll": {
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"bonuses": {
+					"passive": ""
+				},
+				"value": 0
+			},
+			"nat": {
+				"ability": "int",
+				"roll": {
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"bonuses": {
+					"passive": ""
+				},
+				"value": 0
+			},
+			"prc": {
+				"ability": "wis",
+				"roll": {
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"bonuses": {
+					"passive": ""
+				},
+				"value": 1
+			},
+			"prf": {
+				"ability": "cha",
+				"roll": {
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"bonuses": {
+					"passive": ""
+				},
+				"value": 0
+			},
+			"per": {
+				"ability": "cha",
+				"roll": {
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"bonuses": {
+					"passive": ""
+				},
+				"value": 0
+			},
+			"rel": {
+				"ability": "int",
+				"roll": {
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"bonuses": {
+					"passive": ""
+				},
+				"value": 0
+			},
+			"slt": {
+				"ability": "dex",
+				"roll": {
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"bonuses": {
+					"passive": ""
+				},
+				"value": 0
+			},
+			"ste": {
+				"ability": "dex",
+				"roll": {
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"bonuses": {
+					"passive": ""
+				},
+				"value": 0
+			},
+			"sur": {
+				"ability": "wis",
+				"roll": {
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"bonuses": {
+					"passive": ""
+				},
+				"value": 0
+			}
+		},
+		"tools": {},
+		"spells": {
+			"spell1": {
+				"value": 0,
+				"override": null
+			},
+			"spell2": {
+				"value": 0,
+				"override": null
+			},
+			"spell3": {
+				"value": 0,
+				"override": null
+			},
+			"spell4": {
+				"value": 0,
+				"override": null
+			},
+			"spell5": {
+				"value": 0,
+				"override": null
+			},
+			"spell6": {
+				"value": 0,
+				"override": null
+			},
+			"spell7": {
+				"value": 0,
+				"override": null
+			},
+			"spell8": {
+				"value": 0,
+				"override": null
+			},
+			"spell9": {
+				"value": 0,
+				"override": null
+			},
+			"pact": {
+				"value": 0,
+				"override": null
+			}
+		},
+		"attributes": {
+			"ac": {
+				"calcs": [],
+				"flat": null,
+				"formulas": [
+					{
+						"formula": "14 + @abilities.dex.mod",
+						"label": "(14 + Dex)",
+						"armored": false,
+						"shielded": null
+					}
+				],
+				"override": null
+			},
+			"init": {
+				"ability": "",
+				"roll": {
+					"min": null,
+					"max": null,
+					"mode": 0
+				}
+			},
+			"movement": {
+				"speeds": {
+					"walk": "30",
+					"burrow": "",
+					"climb": "",
+					"fly": "30",
+					"swim": ""
+				},
+				"units": "ft",
+				"hover": false,
+				"ignoredDifficultTerrain": [],
+				"bonus": "",
+				"special": ""
+			},
+			"attunement": {
+				"max": 3
+			},
+			"senses": {
+				"ranges": {
+					"blindsight": null,
+					"darkvision": 60,
+					"tremorsense": null,
+					"truesight": null
+				},
+				"units": "ft",
+				"special": ""
+			},
+			"spell": {
+				"level": 0
+			},
+			"spellcasting": "",
+			"exhaustion": 0,
+			"concentration": {
+				"ability": "",
+				"roll": {
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"limit": 1
+			},
+			"loyalty": {},
+			"hd": {
+				"spent": 0
+			},
+			"hp": {
+				"max": 3,
+				"temp": null,
+				"tempmax": null,
+				"value": 3,
+				"formula": "1d4 + 1",
+				"dt": null
+			},
+			"death": {
+				"roll": {
+					"min": null,
+					"max": null,
+					"mode": 0
+				},
+				"success": 0,
+				"failure": 0
+			},
+			"price": {
+				"value": null,
+				"denomination": "gp"
+			}
+		},
+		"details": {
+			"biography": {
+				"value": "<p><em><strong>Foundry Note: Assign the Dragonling's Challenge Rating (CR) to your Tamer level for the correct proficiency bonus.</strong></em></p><h1>Dragonling</h1><blockquote><p>“I did mein best to downplay ze greed tendencies, but zese adorable drakes just kan’t help zemselves. If you need ein hot töddy or kold beer in a giffy, chuck von a gold or silver koin und vatch it get to vurk!”</p><p>—Humperdink, Hot Chocolate Aficionado</p></blockquote><p><strong>Type</strong>: Dragon</p><p><strong>Creature</strong> <strong>Component</strong>: Any Metallic Dragon</p><p><strong>Bonus Tamer Improvement:</strong> Growth I and +2 Hit Dice</p><p>Like a dragon, but a little less greedy and a little more pliant, dragonlings are Humperdink’s attempt at retaining a dragon’s useful characteristics and limiting the more… tyrannical ones. Able to shift its makeup depending on the metals to which it is exposed, a dragonling is an adaptable, if distractable, companion.</p><p>If any of the dragonling’s traits or actions require a saving throw, it is always against the dragonling’s <strong>save DC</strong>, as calculated below, unless otherwise specified.</p><p style=\"text-align:center\"><strong>Save DC</strong> = 8 + the tamer’s proficiency bonus + the dragonling's Constitution modifier</p><h2>Dragonling Improvements</h2><table border=\"1\" style=\"text-align:center\"><thead><tr><th><p>Tamer Level</p></th><th colspan=\"3\"><p>Choices</p></th></tr></thead><tbody><tr><th><p>1</p></th><td><p>@UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.gdfyzsttnHB1VkpU]{Growth I}</p></td><th><p></p></th><th><p></p></th></tr><tr><th><p>3</p></th><td><p>@UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.1L3BmDkWo3okOMEy]{Blindsight I}</p></td><td><p>@UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.McMQzXpxHlT6dOJO]{Harden I}</p></td><th><p></p></th></tr><tr><th><p>5</p></th><td><p>@UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.6KCpnvqpWoIAlzZ5]{Growth II}</p></td><td><p>@UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.axNKclT2DDhOhKVM]{Breath Weapon I}</p></td><td><p>@UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.TN334Obw6kIKv0mG]{Multiattack}</p></td></tr><tr><th><p>9</p></th><td><p>@UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.4gRJvM1mTl1lVJua]{Blindsight II}</p></td><td><p>@UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.D0SNcKLlT4FUFLBf]{Harden II}</p></td><td><p></p></td></tr><tr><th><p>13</p></th><td><p>@UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.RHvHVfrK670HEYSg]{Growth III}</p></td><td><p>@UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.YqEHolrJ7tgQIBiS]{Breath Weapon II}</p></td><th><p></p></th></tr><tr><th><p>17</p></th><td><p>@UUID[Compendium.loot-tavern-tamer.dnd5e-items.Item.Bw7ZJfNia9iCCIKT]{Wing Attack}</p></td><td><p></p></td><th><p></p></th></tr></tbody></table>",
+				"public": ""
+			},
+			"alignment": "Lawful Good",
+			"ideal": "",
+			"bond": "",
+			"flaw": "",
+			"race": null,
+			"type": {
+				"value": "dragon",
+				"custom": "",
+				"subtype": "",
+				"swarm": ""
+			},
+			"habitat": {
+				"value": [],
+				"custom": ""
+			},
+			"cr": 0.125,
+			"treasure": {
+				"value": []
+			}
+		},
+		"resources": {
+			"legact": {
+				"max": 0,
+				"spent": 0
+			},
+			"legres": {
+				"max": 0,
+				"spent": 0
+			},
+			"lair": {
+				"value": false,
+				"initiative": null,
+				"inside": false
+			}
+		},
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"traits": {
+			"size": "tiny",
+			"di": {
+				"value": [],
+				"custom": "",
+				"bypasses": []
+			},
+			"dr": {
+				"value": [],
+				"custom": "see Metallic Character trait",
+				"bypasses": []
+			},
+			"dv": {
+				"value": [],
+				"custom": "",
+				"bypasses": []
+			},
+			"dm": {
+				"amount": {},
+				"bypasses": []
+			},
+			"ci": {
+				"value": [],
+				"custom": ""
+			},
+			"languages": {
+				"value": [],
+				"custom": "",
+				"communication": {}
+			},
+			"important": false
+		}
+	},
+	"prototypeToken": {
+		"name": "Dragonling",
+		"displayName": 0,
+		"actorLink": false,
+		"width": 0.5,
+		"height": 0.5,
+		"depth": 1,
+		"texture": {
+			"src": "modules/loot-tavern-tamer/assets/actors/Familiar-Dragonling.webp",
+			"anchorX": 0.5,
+			"anchorY": 0.5,
+			"fit": "contain",
+			"scaleX": 1,
+			"scaleY": 1,
+			"tint": "#ffffff",
+			"alphaThreshold": 0.75
+		},
+		"lockRotation": false,
+		"rotation": 0,
+		"alpha": 1,
+		"disposition": -1,
+		"displayBars": 0,
+		"bar1": {
+			"attribute": "attributes.hp"
+		},
+		"bar2": {
+			"attribute": null
+		},
+		"light": {
+			"negative": false,
+			"priority": 0,
+			"alpha": 0.5,
+			"angle": 360,
+			"bright": 0,
+			"color": null,
+			"coloration": 1,
+			"dim": 0,
+			"attenuation": 0.5,
+			"luminosity": 0.5,
+			"saturation": 0,
+			"contrast": 0,
+			"shadows": 0,
+			"animation": {
+				"type": null,
+				"speed": 5,
+				"intensity": 5,
+				"reverse": false
+			},
+			"darkness": {
+				"min": 0,
+				"max": 1
+			}
+		},
+		"sight": {
+			"enabled": false,
+			"range": 0,
+			"angle": 360,
+			"visionMode": "basic",
+			"color": null,
+			"attenuation": 0.1,
+			"brightness": 0,
+			"saturation": 0,
+			"contrast": 0
+		},
+		"detectionModes": {},
+		"occludable": {
+			"radius": 0
+		},
+		"ring": {
+			"enabled": false,
+			"colors": {
+				"ring": null,
+				"background": null
+			},
+			"effects": 1,
+			"subject": {
+				"scale": 1,
+				"texture": null
+			}
+		},
+		"turnMarker": {
+			"mode": 1,
+			"animation": null,
+			"src": null,
+			"disposition": false
+		},
+		"movementAction": null,
+		"flags": {},
+		"randomImg": false,
+		"appendNumber": false,
+		"prependAdjective": false
+	},
+	"items": [
+		{
+			"name": "Greedy",
+			"type": "feat",
+			"_id": "6FeyBI0uGn6I7Vmn",
+			"img": "icons/commodities/currency/coins-plain-gold.webp",
+			"system": {
+				"activities": {},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"advancement": {},
+				"description": {
+					"value": "<p>Whenever the dragonling detects treasure worth 100+ GP that isn't being worn or carried, it is subjected to the following effect. <em>Saving Throw:</em> <strong>DC 11 Wisdom</strong>. <em>Failure:</em> The dragonling gets distracted. While distracted, the dragonling is <strong>Incapacitated</strong>, and moves on its turn toward the treasure by the safest route, trying to get within <strong>5 feet</strong> of the treasure.</p><p>The dragonling repeats the save at the end of each of its turns. On a success, it is no longer distracted and is <strong>Immune</strong> to the allure of that treasure for the next <strong>24 hours</strong>. </p>",
+					"chat": ""
+				},
+				"identifier": "feature",
+				"source": {
+					"revision": 1,
+					"rules": "2024"
+				},
+				"crewed": false,
+				"enchant": {},
+				"prerequisites": {
+					"items": [],
+					"repeatable": false,
+					"level": null
+				},
+				"properties": [],
+				"requirements": "",
+				"type": {
+					"value": "monster",
+					"subtype": ""
+				}
+			},
+			"effects": [],
+			"folder": null,
+			"sort": 0,
+			"ownership": {
+				"default": 0,
+				"SW0PYMy19TYRB2j2": 3
+			},
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1795438849776,
+				"modifiedTime": 1795438913215,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!actors.items!sz2UDckxgndJz9uG.6FeyBI0uGn6I7Vmn"
+		},
+		{
+			"name": "Metallic Character",
+			"type": "feat",
+			"_id": "Qi7msLeFJie6ElJy",
+			"img": "icons/commodities/metal/ingot-worn-gold.webp",
+			"system": {
+				"activities": {},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"advancement": {},
+				"description": {
+					"value": "<p>The first time the dragonling touches one of the metals listed below after finishing a Long Rest, it takes on certain characteristics of that metal, gaining Resistance to the associated damage type until it takes on a different metal's characteristics:</p><ul><li><p><strong>Brass or Gold.</strong> Fire</p></li><li><p><strong>Bronze.</strong> Lightning</p></li><li><p><strong>Copper.</strong> Acid</p></li><li><p><strong>Magnetite.</strong> Piercing</p></li><li><p><strong>Silver.</strong> Cold</p></li></ul><section id=\"secret-VMD4r3KrR1gx3ZzG\" class=\"secret\"><p><strong>Foundry Note.</strong></p><p>Activate one of the effects in the Effects tab to activate damage resistance for the specified metal type.</p></section>",
+					"chat": ""
+				},
+				"identifier": "feature",
+				"source": {
+					"revision": 1,
+					"rules": "2024"
+				},
+				"crewed": false,
+				"enchant": {},
+				"prerequisites": {
+					"items": [],
+					"repeatable": false,
+					"level": null
+				},
+				"properties": [],
+				"requirements": "",
+				"type": {
+					"value": "monster",
+					"subtype": ""
+				}
+			},
+			"effects": [
+				{
+					"name": "Brass or Gold",
+					"img": "icons/commodities/metal/ingot-worn-gold.webp",
+					"system": {
+						"magical": false,
+						"origin": {
+							"item": "Compendium.loot-tavern-tamer.dnd5e-actors.Actor.sz2UDckxgndJz9uG.Item.Qi7msLeFJie6ElJy",
+							"actor": null,
+							"behavior": null,
+							"effect": null,
+							"message": null
+						},
+						"changes": [
+							{
+								"key": "system.traits.dr.value",
+								"type": "add",
+								"value": "fire",
+								"phase": "initial",
+								"_id": "GiI1T1AkXXnQaekQ",
+								"conditions": "{}",
+								"replacement": "",
+								"priority": null
+							}
+						],
+						"conditions": "{}",
+						"rider": {
+							"statuses": []
+						}
+					},
+					"type": "base",
+					"_id": "0uby9RE7a4LGvkEt",
+					"disabled": true,
+					"start": null,
+					"duration": {
+						"value": null,
+						"units": "seconds",
+						"expiry": null,
+						"expired": false
+					},
+					"description": "",
+					"origin": null,
+					"tint": "#ffffff",
+					"transfer": true,
+					"statuses": [],
+					"showIcon": 1,
+					"folder": null,
+					"sort": 0,
+					"flags": {},
+					"_stats": {
+						"coreVersion": "14.370",
+						"systemId": "dnd5e",
+						"systemVersion": "6.1.0",
+						"createdTime": 1795438981074,
+						"modifiedTime": 1795439027001,
+						"lastModifiedBy": "SW0PYMy19TYRB2j2",
+						"compendiumSource": null,
+						"duplicateSource": null,
+						"exportSource": null
+					},
+					"_key": "!actors.items.effects!sz2UDckxgndJz9uG.Qi7msLeFJie6ElJy.0uby9RE7a4LGvkEt"
+				},
+				{
+					"name": "Bronze",
+					"img": "icons/commodities/metal/ingot-worn-gold.webp",
+					"system": {
+						"magical": false,
+						"origin": {
+							"item": "Compendium.loot-tavern-tamer.dnd5e-actors.Actor.sz2UDckxgndJz9uG.Item.Qi7msLeFJie6ElJy",
+							"actor": null,
+							"behavior": null,
+							"effect": null,
+							"message": null
+						},
+						"changes": [
+							{
+								"key": "system.traits.dr.value",
+								"type": "add",
+								"value": "lightning",
+								"phase": "initial",
+								"_id": "GiI1T1AkXXnQaekQ",
+								"conditions": "{}",
+								"replacement": "",
+								"priority": null
+							}
+						],
+						"conditions": "{}",
+						"rider": {
+							"statuses": []
+						}
+					},
+					"type": "base",
+					"disabled": true,
+					"start": null,
+					"duration": {
+						"value": null,
+						"units": "seconds",
+						"expiry": null,
+						"expired": false
+					},
+					"description": "",
+					"origin": null,
+					"tint": "#ffffff",
+					"transfer": true,
+					"statuses": [],
+					"showIcon": 1,
+					"folder": null,
+					"sort": 0,
+					"flags": {},
+					"_stats": {
+						"coreVersion": "14.370",
+						"systemId": "dnd5e",
+						"systemVersion": "6.1.0",
+						"createdTime": 1795439031341,
+						"modifiedTime": 1795439048246,
+						"lastModifiedBy": "SW0PYMy19TYRB2j2",
+						"compendiumSource": null,
+						"duplicateSource": null,
+						"exportSource": null
+					},
+					"_id": "bZS9gsYIQW2i1W75",
+					"_key": "!actors.items.effects!sz2UDckxgndJz9uG.Qi7msLeFJie6ElJy.bZS9gsYIQW2i1W75"
+				},
+				{
+					"name": "Copper",
+					"img": "icons/commodities/metal/ingot-worn-gold.webp",
+					"system": {
+						"magical": false,
+						"origin": {
+							"item": "Compendium.loot-tavern-tamer.dnd5e-actors.Actor.sz2UDckxgndJz9uG.Item.Qi7msLeFJie6ElJy",
+							"actor": null,
+							"behavior": null,
+							"effect": null,
+							"message": null
+						},
+						"changes": [
+							{
+								"key": "system.traits.dr.value",
+								"type": "add",
+								"value": "acid",
+								"phase": "initial",
+								"_id": "GiI1T1AkXXnQaekQ",
+								"conditions": "{}",
+								"replacement": "",
+								"priority": null
+							}
+						],
+						"conditions": "{}",
+						"rider": {
+							"statuses": []
+						}
+					},
+					"type": "base",
+					"disabled": true,
+					"start": null,
+					"duration": {
+						"value": null,
+						"units": "seconds",
+						"expiry": null,
+						"expired": false
+					},
+					"description": "",
+					"origin": null,
+					"tint": "#ffffff",
+					"transfer": true,
+					"statuses": [],
+					"showIcon": 1,
+					"folder": null,
+					"sort": 0,
+					"flags": {},
+					"_stats": {
+						"coreVersion": "14.370",
+						"systemId": "dnd5e",
+						"systemVersion": "6.1.0",
+						"createdTime": 1795439032925,
+						"modifiedTime": 1795439072603,
+						"lastModifiedBy": "SW0PYMy19TYRB2j2",
+						"compendiumSource": null,
+						"duplicateSource": null,
+						"exportSource": null
+					},
+					"_id": "TK3U6yeA1LjUIMk5",
+					"_key": "!actors.items.effects!sz2UDckxgndJz9uG.Qi7msLeFJie6ElJy.TK3U6yeA1LjUIMk5"
+				},
+				{
+					"name": "Magnetite",
+					"img": "icons/commodities/metal/ingot-worn-gold.webp",
+					"system": {
+						"magical": false,
+						"origin": {
+							"item": "Compendium.loot-tavern-tamer.dnd5e-actors.Actor.sz2UDckxgndJz9uG.Item.Qi7msLeFJie6ElJy",
+							"actor": null,
+							"behavior": null,
+							"effect": null,
+							"message": null
+						},
+						"changes": [
+							{
+								"key": "system.traits.dr.value",
+								"type": "add",
+								"value": "Piercing",
+								"phase": "initial",
+								"_id": "GiI1T1AkXXnQaekQ",
+								"conditions": "{}",
+								"replacement": "",
+								"priority": null
+							}
+						],
+						"conditions": "{}",
+						"rider": {
+							"statuses": []
+						}
+					},
+					"type": "base",
+					"disabled": true,
+					"start": null,
+					"duration": {
+						"value": null,
+						"units": "seconds",
+						"expiry": null,
+						"expired": false
+					},
+					"description": "",
+					"origin": null,
+					"tint": "#ffffff",
+					"transfer": true,
+					"statuses": [],
+					"showIcon": 1,
+					"folder": null,
+					"sort": 0,
+					"flags": {},
+					"_stats": {
+						"coreVersion": "14.370",
+						"systemId": "dnd5e",
+						"systemVersion": "6.1.0",
+						"createdTime": 1795439034927,
+						"modifiedTime": 1795439087307,
+						"lastModifiedBy": "SW0PYMy19TYRB2j2",
+						"compendiumSource": null,
+						"duplicateSource": null,
+						"exportSource": null
+					},
+					"_id": "OfnS0mHPVc4REfW6",
+					"_key": "!actors.items.effects!sz2UDckxgndJz9uG.Qi7msLeFJie6ElJy.OfnS0mHPVc4REfW6"
+				},
+				{
+					"name": "Silver",
+					"img": "icons/commodities/metal/ingot-worn-gold.webp",
+					"system": {
+						"magical": false,
+						"origin": {
+							"item": "Compendium.loot-tavern-tamer.dnd5e-actors.Actor.sz2UDckxgndJz9uG.Item.Qi7msLeFJie6ElJy",
+							"actor": null,
+							"behavior": null,
+							"effect": null,
+							"message": null
+						},
+						"changes": [
+							{
+								"key": "system.traits.dr.value",
+								"type": "add",
+								"value": "Silver",
+								"phase": "initial",
+								"_id": "GiI1T1AkXXnQaekQ",
+								"conditions": "{}",
+								"replacement": "",
+								"priority": null
+							}
+						],
+						"conditions": "{}",
+						"rider": {
+							"statuses": []
+						}
+					},
+					"type": "base",
+					"disabled": true,
+					"start": null,
+					"duration": {
+						"value": null,
+						"units": "seconds",
+						"expiry": null,
+						"expired": false
+					},
+					"description": "",
+					"origin": null,
+					"tint": "#ffffff",
+					"transfer": true,
+					"statuses": [],
+					"showIcon": 1,
+					"folder": null,
+					"sort": 0,
+					"flags": {},
+					"_stats": {
+						"coreVersion": "14.370",
+						"systemId": "dnd5e",
+						"systemVersion": "6.1.0",
+						"createdTime": 1795439036178,
+						"modifiedTime": 1795439101730,
+						"lastModifiedBy": "SW0PYMy19TYRB2j2",
+						"compendiumSource": null,
+						"duplicateSource": null,
+						"exportSource": null
+					},
+					"_id": "69q0dmTfC4ymIxVW",
+					"_key": "!actors.items.effects!sz2UDckxgndJz9uG.Qi7msLeFJie6ElJy.69q0dmTfC4ymIxVW"
+				}
+			],
+			"folder": null,
+			"sort": 0,
+			"ownership": {
+				"default": 0,
+				"SW0PYMy19TYRB2j2": 3
+			},
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1795438925501,
+				"modifiedTime": 1795440975797,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!actors.items!sz2UDckxgndJz9uG.Qi7msLeFJie6ElJy"
+		},
+		{
+			"name": "Bite",
+			"type": "feat",
+			"_id": "53ytjreEY4SIZYeR",
+			"img": "icons/creatures/abilities/mouth-teeth-fire-orange.webp",
+			"system": {
+				"activities": {
+					"AuHv39FyJa38RtaP": {
+						"type": "attack",
+						"name": "",
+						"_id": "AuHv39FyJa38RtaP",
+						"img": "",
+						"sort": 0,
+						"activation": {
+							"type": "action",
+							"override": false,
+							"condition": ""
+						},
+						"behaviors": [],
+						"consumption": {
+							"scaling": {
+								"allowed": false
+							},
+							"spellSlot": true,
+							"targets": []
+						},
+						"description": {
+							"value": "",
+							"chatFlavor": ""
+						},
+						"duration": {
+							"units": "inst",
+							"expiry": null,
+							"concentration": false,
+							"override": false
+						},
+						"effects": [],
+						"flags": {},
+						"range": {
+							"units": "self",
+							"override": false,
+							"special": ""
+						},
+						"target": {
+							"template": {
+								"contiguous": false,
+								"stationary": false,
+								"units": "ft",
+								"type": ""
+							},
+							"affects": {
+								"choice": false,
+								"type": ""
+							},
+							"override": false,
+							"prompt": true
+						},
+						"uses": {
+							"spent": 0,
+							"recovery": [],
+							"max": ""
+						},
+						"visibility": {
+							"level": {
+								"min": null,
+								"max": null
+							},
+							"requireAttunement": false,
+							"requireIdentification": false,
+							"requireMagic": false,
+							"identifier": ""
+						},
+						"attack": {
+							"critical": {
+								"threshold": null
+							},
+							"flat": false,
+							"type": {
+								"value": "",
+								"classification": ""
+							},
+							"ability": "",
+							"bonus": ""
+						},
+						"damage": {
+							"critical": {
+								"bonus": ""
+							},
+							"includeBase": true,
+							"parts": [
+								{
+									"custom": {
+										"enabled": true,
+										"formula": "@scale.bite.damage"
+									},
+									"number": 1,
+									"denomination": null,
+									"bonus": "",
+									"modifiers": [],
+									"types": [
+										"piercing"
+									],
+									"scaling": {
+										"number": 1
+									}
+								}
+							]
+						}
+					}
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"advancement": {
+					"TlOHJfIPdIoCB0lU": {
+						"name": "damage",
+						"type": "ScaleValue",
+						"_id": "TlOHJfIPdIoCB0lU",
+						"configuration": {
+							"identifier": "",
+							"type": "dice",
+							"distance": {
+								"units": ""
+							},
+							"scale": {
+								"0": {
+									"number": 1,
+									"faces": 6
+								}
+							}
+						},
+						"flags": {},
+						"value": {},
+						"hint": ""
+					}
+				},
+				"description": {
+					"value": "<p><em>Melee Weapon Attack: </em><strong>[[/attack]]</strong> (Str + PB), reach 5 ft. <em>Hit:</em> <strong>[[/damage average]]</strong> damage.</p>",
+					"chat": ""
+				},
+				"identifier": "bite",
+				"source": {
+					"revision": 1,
+					"rules": "2024",
+					"book": "",
+					"page": "",
+					"custom": "",
+					"license": ""
+				},
+				"crewed": false,
+				"enchant": {},
+				"prerequisites": {
+					"items": [],
+					"repeatable": false,
+					"level": null
+				},
+				"properties": [],
+				"requirements": "",
+				"type": {
+					"value": "monster",
+					"subtype": ""
+				}
+			},
+			"effects": [],
+			"folder": null,
+			"sort": 0,
+			"ownership": {
+				"default": 0,
+				"SW0PYMy19TYRB2j2": 3
+			},
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1795439172502,
+				"modifiedTime": 1795439306168,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!actors.items!sz2UDckxgndJz9uG.53ytjreEY4SIZYeR"
+		}
+	],
+	"effects": [],
+	"folder": null,
+	"sort": 0,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {
+		"dnd5e": {
+			"showTokenPortrait": true
+		}
+	},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1794779685095,
+		"modifiedTime": 1795441209566,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!actors!sz2UDckxgndJz9uG"
+}

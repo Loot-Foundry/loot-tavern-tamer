@@ -1,0 +1,222 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Preserve",
+	"type": "spell",
+	"_id": "IG0x5S7u3HaTYG3N",
+	"img": "icons/magic/control/encase-creature-spider-hold.webp",
+	"system": {
+		"activities": {
+			"RNFWMrhNmVud6avK": {
+				"type": "save",
+				"name": "",
+				"_id": "RNFWMrhNmVud6avK",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "6F12gAEW6UPCKDm1",
+						"uuid": null,
+						"level": {},
+						"onSave": false
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"damage": {
+					"onSave": "half",
+					"parts": []
+				},
+				"save": {
+					"ability": [
+						"cha"
+					],
+					"dc": {
+						"calculation": "spellcasting",
+						"formula": ""
+					},
+					"visible": true,
+					"bonus": ""
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Cleric, Druid, Paladin, Ranger, Tamer, Wizard</p><p>With a flare of brilliant octarine light, each creature within a <strong>10-foot-radius Sphere</strong> centred on a point you can see within range must succeed on a <strong>Charisma saving throw</strong> or become soulbound for the duration, its magical Essence becoming tied to its physical (or incorporeal) form. If a creature dies while soulbound, its magic is bound to its components for <strong>24 hours</strong>, allowing harvesting to start at any time within this period. Once harvesting starts on a corpse under the effect of this spell, the spell ends for that corpse. A creature that possesses Essence that is Robust or more powerful (typically CR 7+) automatically succeeds on this saving throw.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> The strength of the Essence possessed by a creature that allows it to automatically succeed on the saving throw increases if you use a level 4–5 spell slot (Potent or more powerful, typically CR 12+), a level 6–7 spell slot (Mythic or more powerful, typically CR 18+), or a level 8+ spell slot (Deific or more powerful, typically CR 25+).</p>",
+			"chat": ""
+		},
+		"identifier": "preserve",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "hour",
+			"expiry": null,
+			"value": "24"
+		},
+		"level": 2,
+		"materials": {
+			"value": "some ether",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material"
+		],
+		"range": {
+			"units": "self",
+			"special": ""
+		},
+		"school": "abj",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": "sphere",
+				"size": "10",
+				"count": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "creature",
+				"count": "",
+				"special": ""
+			}
+		}
+	},
+	"effects": [
+		{
+			"name": "Preserve",
+			"img": "icons/magic/control/encase-creature-spider-hold.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.IG0x5S7u3HaTYG3N",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "6F12gAEW6UPCKDm1",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 24,
+				"units": "seconds",
+				"expiry": "turnEnd",
+				"expired": false
+			},
+			"description": "<p>For the duration, this creature's magical Essence becomes tied to its physical (or incorporeal) form. If a creature dies while soulbound, its magic is bound to its components for <strong>24 hours</strong>, allowing harvesting to start at any time within this period.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797135075044,
+				"modifiedTime": 1797135140291,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!IG0x5S7u3HaTYG3N.6F12gAEW6UPCKDm1"
+		}
+	],
+	"sort": 2500000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654130279,
+		"modifiedTime": 1797136039037,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!IG0x5S7u3HaTYG3N"
+}

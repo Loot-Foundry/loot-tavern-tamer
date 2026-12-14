@@ -1,0 +1,151 @@
+{
+	"folder": "Fe2C9TqZicwYp6eD",
+	"name": "Infuse",
+	"type": "feat",
+	"_id": "OUixLUTvmLzF04eH",
+	"img": "icons/magic/fire/explosion-flame-blue.webp",
+	"system": {
+		"activities": {
+			"p3yz4DQeLB7iGHn1": {
+				"type": "damage",
+				"name": "",
+				"_id": "p3yz4DQeLB7iGHn1",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false,
+					"special": ""
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"type": ""
+					},
+					"affects": {
+						"choice": false,
+						"type": ""
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false,
+					"identifier": ""
+				},
+				"damage": {
+					"critical": {
+						"allow": true,
+						"bonus": ""
+					},
+					"parts": [
+						{
+							"custom": {
+								"enabled": true,
+								"formula": "@scale.infuser.infuse"
+							},
+							"number": 1,
+							"denomination": 4,
+							"bonus": "",
+							"modifiers": [],
+							"types": [
+								"acid",
+								"cold",
+								"fire",
+								"lightning"
+							],
+							"scaling": {
+								"number": 1
+							}
+						}
+					]
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"advancement": {},
+		"description": {
+			"value": "<p><em>Level 3 Infuser Feature</em></p><p>You have a deep connection with the elements and can infuse your companions with primordial energy. Whenever you finish a Long Rest, you can choose an element with which to infuse each of your companions: Acid, Cold, Fire, or Lightning. Each companion can have the same element or a different one. A companion can only be infused with one element at a time.</p><p>Once on each of your infused companion’s turns when it hits a target with an attack roll, you can cause the target to take an extra <strong>1d4</strong> damage of the infused type.</p><p>This damage increases when you reach Tamer levels 7 (<strong>1d6</strong>), 10 (<strong>1d8</strong>), and 14 (<strong>1d10</strong>).</p>",
+			"chat": ""
+		},
+		"identifier": "infuse",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"crewed": false,
+		"enchant": {},
+		"prerequisites": {
+			"items": [],
+			"repeatable": false,
+			"level": 3
+		},
+		"properties": [],
+		"requirements": "Infuser 3",
+		"type": {
+			"value": "class",
+			"subtype": ""
+		}
+	},
+	"effects": [],
+	"sort": 0,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1794796333366,
+		"modifiedTime": 1795410619734,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!OUixLUTvmLzF04eH"
+}

@@ -1,0 +1,161 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Fortify Summons",
+	"type": "spell",
+	"_id": "feHBNiSxQmafSPem",
+	"img": "icons/magic/defensive/shield-barrier-glowing-triangle-orange.webp",
+	"system": {
+		"activities": {
+			"ifD9lZsjg3BPyefc": {
+				"type": "heal",
+				"name": "",
+				"_id": "ifD9lZsjg3BPyefc",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"healing": {
+					"types": [
+						"temphp"
+					],
+					"custom": {
+						"enabled": false
+					},
+					"modifiers": [],
+					"scaling": {
+						"number": 1,
+						"mode": "whole"
+					},
+					"number": 1,
+					"denomination": 10,
+					"bonus": ""
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Cleric, Druid, Ranger, Sorcerer, Tamer, Warlock, Wizard</p><p>You weave protective magic around a willing creature within range that you summoned or created. The target gains <strong>1d10</strong> Temporary Hit Points, which last until the end of your next turn.</p><p><em><strong>Cantrip Upgrade.</strong></em> The Temporary Hit Points increase by 1d10 when you reach level 5 (<strong>2d10</strong>), 11 (<strong>3d10</strong>), and 17 (<strong>4d10</strong>).</p>",
+			"chat": ""
+		},
+		"identifier": "fortify-summons",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "round",
+			"expiry": null,
+			"value": "1"
+		},
+		"level": 0,
+		"materials": {
+			"value": "a dog biscuit",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material"
+		],
+		"range": {
+			"units": "self",
+			"special": ""
+		},
+		"school": "evo",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": ""
+			}
+		}
+	},
+	"effects": [],
+	"sort": 3800000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796653793107,
+		"modifiedTime": 1797136039038,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!feHBNiSxQmafSPem"
+}
