@@ -1,0 +1,517 @@
+{
+	"folder": "9djN7nIy65mkHMMu",
+	"name": "Breath Weapon I (Dragonling)",
+	"type": "feat",
+	"_id": "axNKclT2DDhOhKVM",
+	"img": "icons/creatures/abilities/dragon-ice-breath-blue.webp",
+	"system": {
+		"activities": {
+			"4WPOMOpUVKTd5qeW": {
+				"type": "save",
+				"name": "Cone (5d6)",
+				"_id": "4WPOMOpUVKTd5qeW",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": [
+						{
+							"type": "itemUses",
+							"value": "1",
+							"target": "",
+							"scaling": {}
+						}
+					]
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false,
+					"special": ""
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"type": "cone",
+						"size": "20",
+						"count": ""
+					},
+					"affects": {
+						"choice": false,
+						"type": "creature",
+						"count": "",
+						"special": ""
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false,
+					"identifier": ""
+				},
+				"damage": {
+					"onSave": "half",
+					"parts": [
+						{
+							"custom": {
+								"enabled": false,
+								"formula": ""
+							},
+							"number": 5,
+							"denomination": 6,
+							"bonus": "",
+							"modifiers": [],
+							"types": [
+								"piercing",
+								"acid",
+								"fire",
+								"lightning",
+								"cold"
+							],
+							"scaling": {
+								"number": 1
+							}
+						}
+					]
+				},
+				"save": {
+					"ability": [
+						"dex"
+					],
+					"dc": {
+						"calculation": "con",
+						"formula": ""
+					},
+					"visible": true,
+					"bonus": ""
+				}
+			},
+			"QJVFqweKkffIZJi1": {
+				"type": "save",
+				"name": "Cone (7d6)",
+				"img": "",
+				"sort": 100000,
+				"activation": {
+					"type": "action",
+					"override": false,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": [
+						{
+							"type": "itemUses",
+							"value": "1",
+							"target": "",
+							"scaling": {}
+						}
+					]
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false,
+					"special": ""
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"count": "",
+						"type": "cone",
+						"size": "20"
+					},
+					"affects": {
+						"choice": false,
+						"count": "",
+						"type": "creature",
+						"special": ""
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false,
+					"identifier": ""
+				},
+				"damage": {
+					"onSave": "half",
+					"parts": [
+						{
+							"custom": {
+								"enabled": false,
+								"formula": ""
+							},
+							"number": 7,
+							"denomination": 6,
+							"bonus": "",
+							"modifiers": [],
+							"types": [
+								"piercing",
+								"acid",
+								"cold",
+								"fire",
+								"lightning"
+							],
+							"scaling": {
+								"number": 1
+							}
+						}
+					]
+				},
+				"save": {
+					"ability": [
+						"dex"
+					],
+					"dc": {
+						"calculation": "con",
+						"formula": ""
+					},
+					"visible": true,
+					"bonus": ""
+				},
+				"_id": "QJVFqweKkffIZJi1"
+			},
+			"YID2H0n3ElpgP52z": {
+				"type": "save",
+				"name": "Line (5d6)",
+				"img": "",
+				"sort": 200000,
+				"activation": {
+					"type": "action",
+					"override": false,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": [
+						{
+							"type": "itemUses",
+							"value": "1",
+							"target": "",
+							"scaling": {}
+						}
+					]
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false,
+					"special": ""
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"count": "",
+						"type": "line",
+						"size": "30",
+						"width": "5"
+					},
+					"affects": {
+						"choice": false,
+						"count": "",
+						"type": "creature",
+						"special": ""
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false,
+					"identifier": ""
+				},
+				"damage": {
+					"onSave": "half",
+					"parts": [
+						{
+							"custom": {
+								"enabled": false,
+								"formula": ""
+							},
+							"number": 5,
+							"denomination": 6,
+							"bonus": "",
+							"modifiers": [],
+							"types": [
+								"piercing",
+								"acid",
+								"cold",
+								"fire",
+								"lightning"
+							],
+							"scaling": {
+								"number": 1
+							}
+						}
+					]
+				},
+				"save": {
+					"ability": [
+						"dex"
+					],
+					"dc": {
+						"calculation": "con",
+						"formula": ""
+					},
+					"visible": true,
+					"bonus": ""
+				},
+				"_id": "YID2H0n3ElpgP52z"
+			},
+			"aeV0EQG0lRwTESEI": {
+				"type": "save",
+				"name": "Line (7d6)",
+				"img": "",
+				"sort": 300000,
+				"activation": {
+					"type": "action",
+					"override": false,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": [
+						{
+							"type": "itemUses",
+							"value": "1",
+							"target": "",
+							"scaling": {}
+						}
+					]
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false,
+					"special": ""
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"count": "",
+						"type": "line",
+						"size": "30",
+						"width": "5"
+					},
+					"affects": {
+						"choice": false,
+						"count": "",
+						"type": "creature",
+						"special": ""
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false,
+					"identifier": ""
+				},
+				"damage": {
+					"onSave": "half",
+					"parts": [
+						{
+							"custom": {
+								"enabled": false,
+								"formula": ""
+							},
+							"number": 7,
+							"denomination": 6,
+							"bonus": "",
+							"modifiers": [],
+							"types": [
+								"piercing",
+								"acid",
+								"cold",
+								"fire",
+								"lightning"
+							],
+							"scaling": {
+								"number": 1
+							}
+						}
+					]
+				},
+				"save": {
+					"ability": [
+						"dex"
+					],
+					"dc": {
+						"calculation": "con",
+						"formula": ""
+					},
+					"visible": true,
+					"bonus": ""
+				},
+				"_id": "aeV0EQG0lRwTESEI"
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [
+				{
+					"period": "sr",
+					"type": "recoverAll"
+				}
+			],
+			"max": "1"
+		},
+		"advancement": {},
+		"description": {
+			"value": "<p><em>Prerequisite: Level 5+ Tamer</em></p><p><em>Type: Active (Action)</em></p><p>As an action, the dragonling can unleash a torrent of elemental energy in a <strong>20-foot Cone</strong> or a <strong>30-foot-long</strong>, <strong>5-foot-wide Line</strong> (dragonling’s Tamer’s choice). Each creature in the area makes a <strong>Dexterity saving throw</strong>, taking 17 (<strong>5d6</strong>) damage of the type associated with the dragonling’s Metallic Character trait on a failed save or half as much damage on a successful one.</p><p>Once the dragonling uses this action, it can’t use it again until its Tamer finishes a Short or Long Rest.</p><p>Starting at Tamer level 9, the damage of this action increases to 24 (<strong>7d6</strong>).</p>",
+			"chat": ""
+		},
+		"identifier": "breath-weapon-i-dragonling",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"crewed": false,
+		"enchant": {},
+		"prerequisites": {
+			"items": [],
+			"repeatable": false,
+			"level": 5
+		},
+		"properties": [],
+		"requirements": "Tamer 5",
+		"type": {
+			"value": "monster",
+			"subtype": ""
+		}
+	},
+	"effects": [],
+	"sort": 400000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1795439386932,
+		"modifiedTime": 1795440195361,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!axNKclT2DDhOhKVM"
+}

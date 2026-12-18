@@ -1,0 +1,289 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Eelskin",
+	"type": "spell",
+	"_id": "RFxCrxgxwrTa63ja",
+	"img": "icons/creatures/fish/fish-bioluminous-blue.webp",
+	"system": {
+		"activities": {
+			"Hi9yCKeUZh1aodqu": {
+				"type": "utility",
+				"name": "",
+				"_id": "Hi9yCKeUZh1aodqu",
+				"img": null,
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "IVnSAJ6c3bLMiWTX",
+						"uuid": null,
+						"level": {}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": []
+				},
+				"visibility": {
+					"level": {},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false
+				}
+			},
+			"uzSca7j0f13TY7oB": {
+				"type": "damage",
+				"name": "",
+				"_id": "uzSca7j0f13TY7oB",
+				"img": "",
+				"sort": 100000,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"damage": {
+					"critical": {
+						"allow": false
+					},
+					"parts": [
+						{
+							"custom": {
+								"enabled": false,
+								"formula": ""
+							},
+							"number": 1,
+							"denomination": 8,
+							"bonus": "",
+							"modifiers": [],
+							"types": [
+								"lightning"
+							],
+							"scaling": {
+								"mode": "half",
+								"number": 1
+							}
+						}
+					]
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Druid, Sorcerer, Tamer, Warlock, Wizard</p><p>As an action or a bonus action, you cause the skin of a willing creature you touch to produce a slimy, electrified mucus. The first time the target hits with an Unarmed Strike or an attack using a natural weapon on its turn, it deals an extra <strong>1d8</strong> Lightning damage as the stored lightning discharges.</p><p><em><strong>Slimy.</strong></em> For the duration, the target has <strong>Advantage</strong> on ability checks and saving throws made to avoid being Grappled or Restrained, and creatures other than the target have <strong>Advantage</strong> on ability checks and saving throws made to avoid being Grappled by the target.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> The damage increases by <strong>1d8</strong> for every two spell slot levels above 2.</p>",
+			"chat": ""
+		},
+		"identifier": "eelskin",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "minute",
+			"expiry": null,
+			"value": "1"
+		},
+		"level": 2,
+		"materials": {
+			"value": "some jellied eel",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material",
+			"concentration"
+		],
+		"range": {
+			"units": "touch",
+			"special": ""
+		},
+		"school": "evo",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "willing",
+				"count": "1",
+				"special": ""
+			}
+		}
+	},
+	"effects": [
+		{
+			"name": "Eelskin",
+			"img": "icons/creatures/fish/fish-bioluminous-blue.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.RFxCrxgxwrTa63ja",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "IVnSAJ6c3bLMiWTX",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 60,
+				"units": "seconds",
+				"expiry": "turnEnd",
+				"expired": false
+			},
+			"description": "<p>The first time this creature hits with an Unarmed Strike or an attack using a natural weapon on its turn, it deals an extra <strong>1d8</strong> Lightning damage as the stored lightning discharges.</p><p><em><strong>Slimy.</strong></em> For the duration, the creature has <strong>Advantage</strong> on ability checks and saving throws made to avoid being Grappled or Restrained, and creatures other than the target have <strong>Advantage</strong> on ability checks and saving throws made to avoid being Grappled by the target.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> The damage increases by <strong>1d8</strong> for every two spell slot levels above 2.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797106096813,
+				"modifiedTime": 1797106147863,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!RFxCrxgxwrTa63ja.IVnSAJ6c3bLMiWTX"
+		}
+	],
+	"sort": 2800000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654054753,
+		"modifiedTime": 1797136039037,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!RFxCrxgxwrTa63ja"
+}

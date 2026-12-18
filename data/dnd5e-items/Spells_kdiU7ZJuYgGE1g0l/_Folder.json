@@ -1,0 +1,23 @@
+{
+	"type": "Item",
+	"folder": null,
+	"name": "Spells",
+	"color": null,
+	"sorting": "a",
+	"_id": "kdiU7ZJuYgGE1g0l",
+	"description": "",
+	"sort": 400000,
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.360",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796052231304,
+		"modifiedTime": 1797559924522,
+		"lastModifiedBy": "c1zpKo6Bp6VQ6YzU",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!folders!kdiU7ZJuYgGE1g0l"
+}

@@ -1,0 +1,651 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Endure",
+	"type": "spell",
+	"_id": "7mcaJCS4wNkBgZnq",
+	"img": "icons/magic/defensive/armor-stone-skin.webp",
+	"system": {
+		"activities": {
+			"7jEc0ZUcN60Jah1o": {
+				"type": "utility",
+				"name": "",
+				"_id": "7jEc0ZUcN60Jah1o",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "o1drIyRatJjHXX3T",
+						"uuid": null,
+						"level": {
+							"min": 5,
+							"max": 5
+						}
+					},
+					{
+						"_id": "C4y4mRSylyMo4x5Z",
+						"uuid": null,
+						"level": {
+							"min": 6,
+							"max": 6
+						}
+					},
+					{
+						"_id": "7gOAIiOdejKAGMVD",
+						"uuid": null,
+						"level": {
+							"min": 7,
+							"max": 7
+						}
+					},
+					{
+						"_id": "HgAVt2dK59d3ky7e",
+						"uuid": null,
+						"level": {
+							"min": 8,
+							"max": 8
+						}
+					},
+					{
+						"_id": "z9F4M1YHKi0n7Whm",
+						"uuid": null,
+						"level": {
+							"min": 9,
+							"max": 9
+						}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false,
+					"name": "",
+					"formula": ""
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Cleric, Druid, Paladin, Ranger, Tamer, Warlock</p><p>Choose a willing creature you can see within range. It ceases to heed the pained calls of its body, needing neither food nor water to exist. For the duration, the target doesn’t suffer the effects of the Exhaustion and Poisoned conditions, and it can’t be Incapacitated, Paralysed, Stunned, or knocked Unconscious. Each time an affected creature takes damage that would reduce it to 0 Hit Points, it rolls <strong>1d20</strong>. If the roll is 9 or lower, it suffers a Death Saving Throw failure. If the creature accumulates 3 Death Saving Throws, it dies.</p><p>When the spell ends, the creature gains <strong>1 Exhaustion</strong> level for each Death Saving Throw it failed. If the creature is resurrected after dying from these failed Death Saving Throws, it remains Unconscious for a duration equal to the time for which this spell affected it. When it wakes, it gains <strong>3 Exhaustion</strong> levels.</p><p>If the creature is still alive when the spell ends, it falls <strong>Unconscious</strong> for a duration equal to the time for which this spell affected it. Whilst Unconscious in this way, the creature can not be awakened by any means short of a <em>Wish</em> spell.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> The duration increases with a spell slot of level 6 (<strong>10 minutes</strong>), 7 (<strong>1 hour</strong>), 8 (<strong>8 hours</strong>), and 9 (<strong>1 day</strong>).</p>",
+			"chat": ""
+		},
+		"identifier": "endure",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "minute",
+			"expiry": null,
+			"value": "1"
+		},
+		"level": 5,
+		"materials": {
+			"value": "a gem-encrusted cockroach worth 250+ GP, which the spell consumes",
+			"consumed": false,
+			"cost": 250,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material"
+		],
+		"range": {
+			"units": "ft",
+			"special": "",
+			"value": "60"
+		},
+		"school": "nec",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "creature",
+				"count": "1",
+				"special": ""
+			}
+		}
+	},
+	"effects": [
+		{
+			"name": "Endure (Level 5)",
+			"img": "icons/magic/defensive/armor-stone-skin.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.7mcaJCS4wNkBgZnq",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.traits.ci.value",
+						"type": "add",
+						"value": "incapacitated",
+						"phase": "initial",
+						"_id": "WKKRLLZPAp6Q2jjX",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.traits.ci.value",
+						"type": "add",
+						"value": "paralyzed",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "jYWuAiPSkAhgvkhn"
+					},
+					{
+						"key": "system.traits.ci.value",
+						"type": "add",
+						"value": "stunned",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "IJE8Cb3qElMl0rih"
+					},
+					{
+						"key": "system.traits.ci.value",
+						"type": "add",
+						"value": "unconscious",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "d6jxZIAShLRlzLSJ"
+					}
+				],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "o1drIyRatJjHXX3T",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 1,
+				"units": "minutes",
+				"expiry": "turnEnd",
+				"expired": false
+			},
+			"description": "<p>This creature ceases to heed the pained calls of its body, needing neither food nor water to exist. For the duration, the creature doesn’t suffer the effects of the Exhaustion and Poisoned conditions, and it can’t be Incapacitated, Paralysed, Stunned, or knocked Unconscious. Each time the creature takes damage that would reduce it to 0 Hit Points, it rolls <strong>1d20</strong>. If the roll is 9 or lower, it suffers a Death Saving Throw failure. If the creature accumulates 3 Death Saving Throws, it dies.</p><p>When the spell ends, the creature gains <strong>1 Exhaustion</strong> level for each Death Saving Throw it failed. If the creature is resurrected after dying from these failed Death Saving Throws, it remains Unconscious for a duration equal to the time for which this spell affected it. When it wakes, it gains <strong>3 Exhaustion</strong> levels.</p><p>If the creature is still alive when the spell ends, it falls <strong>Unconscious</strong> for a duration equal to the time for which this spell affected it. Whilst Unconscious in this way, the creature can not be awakened by any means short of a <em>Wish</em> spell.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797106395362,
+				"modifiedTime": 1797106682923,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!7mcaJCS4wNkBgZnq.o1drIyRatJjHXX3T"
+		},
+		{
+			"name": "Endure (Level 6)",
+			"img": "icons/magic/defensive/armor-stone-skin.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.7mcaJCS4wNkBgZnq",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.traits.ci.value",
+						"type": "add",
+						"value": "incapacitated",
+						"phase": "initial",
+						"_id": "WKKRLLZPAp6Q2jjX",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.traits.ci.value",
+						"type": "add",
+						"value": "paralyzed",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "jYWuAiPSkAhgvkhn"
+					},
+					{
+						"key": "system.traits.ci.value",
+						"type": "add",
+						"value": "stunned",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "IJE8Cb3qElMl0rih"
+					},
+					{
+						"key": "system.traits.ci.value",
+						"type": "add",
+						"value": "unconscious",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "d6jxZIAShLRlzLSJ"
+					}
+				],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 10,
+				"units": "minutes",
+				"expiry": "turnEnd",
+				"expired": false
+			},
+			"description": "<p>This creature ceases to heed the pained calls of its body, needing neither food nor water to exist. For the duration, the creature doesn’t suffer the effects of the Exhaustion and Poisoned conditions, and it can’t be Incapacitated, Paralysed, Stunned, or knocked Unconscious. Each time the creature takes damage that would reduce it to 0 Hit Points, it rolls <strong>1d20</strong>. If the roll is 9 or lower, it suffers a Death Saving Throw failure. If the creature accumulates 3 Death Saving Throws, it dies.</p><p>When the spell ends, the creature gains <strong>1 Exhaustion</strong> level for each Death Saving Throw it failed. If the creature is resurrected after dying from these failed Death Saving Throws, it remains Unconscious for a duration equal to the time for which this spell affected it. When it wakes, it gains <strong>3 Exhaustion</strong> levels.</p><p>If the creature is still alive when the spell ends, it falls <strong>Unconscious</strong> for a duration equal to the time for which this spell affected it. Whilst Unconscious in this way, the creature can not be awakened by any means short of a <em>Wish</em> spell.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797106613051,
+				"modifiedTime": 1797106636792,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_id": "C4y4mRSylyMo4x5Z",
+			"_key": "!items.effects!7mcaJCS4wNkBgZnq.C4y4mRSylyMo4x5Z"
+		},
+		{
+			"name": "Endure (Level 7)",
+			"img": "icons/magic/defensive/armor-stone-skin.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.7mcaJCS4wNkBgZnq",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.traits.ci.value",
+						"type": "add",
+						"value": "incapacitated",
+						"phase": "initial",
+						"_id": "WKKRLLZPAp6Q2jjX",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.traits.ci.value",
+						"type": "add",
+						"value": "paralyzed",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "jYWuAiPSkAhgvkhn"
+					},
+					{
+						"key": "system.traits.ci.value",
+						"type": "add",
+						"value": "stunned",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "IJE8Cb3qElMl0rih"
+					},
+					{
+						"key": "system.traits.ci.value",
+						"type": "add",
+						"value": "unconscious",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "d6jxZIAShLRlzLSJ"
+					}
+				],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 1,
+				"units": "hours",
+				"expiry": "turnEnd",
+				"expired": false
+			},
+			"description": "<p>This creature ceases to heed the pained calls of its body, needing neither food nor water to exist. For the duration, the creature doesn’t suffer the effects of the Exhaustion and Poisoned conditions, and it can’t be Incapacitated, Paralysed, Stunned, or knocked Unconscious. Each time the creature takes damage that would reduce it to 0 Hit Points, it rolls <strong>1d20</strong>. If the roll is 9 or lower, it suffers a Death Saving Throw failure. If the creature accumulates 3 Death Saving Throws, it dies.</p><p>When the spell ends, the creature gains <strong>1 Exhaustion</strong> level for each Death Saving Throw it failed. If the creature is resurrected after dying from these failed Death Saving Throws, it remains Unconscious for a duration equal to the time for which this spell affected it. When it wakes, it gains <strong>3 Exhaustion</strong> levels.</p><p>If the creature is still alive when the spell ends, it falls <strong>Unconscious</strong> for a duration equal to the time for which this spell affected it. Whilst Unconscious in this way, the creature can not be awakened by any means short of a <em>Wish</em> spell.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797106615785,
+				"modifiedTime": 1797106649590,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_id": "7gOAIiOdejKAGMVD",
+			"_key": "!items.effects!7mcaJCS4wNkBgZnq.7gOAIiOdejKAGMVD"
+		},
+		{
+			"name": "Endure (Level 8)",
+			"img": "icons/magic/defensive/armor-stone-skin.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.7mcaJCS4wNkBgZnq",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.traits.ci.value",
+						"type": "add",
+						"value": "incapacitated",
+						"phase": "initial",
+						"_id": "WKKRLLZPAp6Q2jjX",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.traits.ci.value",
+						"type": "add",
+						"value": "paralyzed",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "jYWuAiPSkAhgvkhn"
+					},
+					{
+						"key": "system.traits.ci.value",
+						"type": "add",
+						"value": "stunned",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "IJE8Cb3qElMl0rih"
+					},
+					{
+						"key": "system.traits.ci.value",
+						"type": "add",
+						"value": "unconscious",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "d6jxZIAShLRlzLSJ"
+					}
+				],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 8,
+				"units": "hours",
+				"expiry": "turnEnd",
+				"expired": false
+			},
+			"description": "<p>This creature ceases to heed the pained calls of its body, needing neither food nor water to exist. For the duration, the creature doesn’t suffer the effects of the Exhaustion and Poisoned conditions, and it can’t be Incapacitated, Paralysed, Stunned, or knocked Unconscious. Each time the creature takes damage that would reduce it to 0 Hit Points, it rolls <strong>1d20</strong>. If the roll is 9 or lower, it suffers a Death Saving Throw failure. If the creature accumulates 3 Death Saving Throws, it dies.</p><p>When the spell ends, the creature gains <strong>1 Exhaustion</strong> level for each Death Saving Throw it failed. If the creature is resurrected after dying from these failed Death Saving Throws, it remains Unconscious for a duration equal to the time for which this spell affected it. When it wakes, it gains <strong>3 Exhaustion</strong> levels.</p><p>If the creature is still alive when the spell ends, it falls <strong>Unconscious</strong> for a duration equal to the time for which this spell affected it. Whilst Unconscious in this way, the creature can not be awakened by any means short of a <em>Wish</em> spell.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797106617051,
+				"modifiedTime": 1797106661558,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_id": "HgAVt2dK59d3ky7e",
+			"_key": "!items.effects!7mcaJCS4wNkBgZnq.HgAVt2dK59d3ky7e"
+		},
+		{
+			"name": "Endure (Level 9)",
+			"img": "icons/magic/defensive/armor-stone-skin.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.7mcaJCS4wNkBgZnq",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.traits.ci.value",
+						"type": "add",
+						"value": "incapacitated",
+						"phase": "initial",
+						"_id": "WKKRLLZPAp6Q2jjX",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.traits.ci.value",
+						"type": "add",
+						"value": "paralyzed",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "jYWuAiPSkAhgvkhn"
+					},
+					{
+						"key": "system.traits.ci.value",
+						"type": "add",
+						"value": "stunned",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "IJE8Cb3qElMl0rih"
+					},
+					{
+						"key": "system.traits.ci.value",
+						"type": "add",
+						"value": "unconscious",
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "d6jxZIAShLRlzLSJ"
+					}
+				],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 1,
+				"units": "days",
+				"expiry": "turnEnd",
+				"expired": false
+			},
+			"description": "<p>This creature ceases to heed the pained calls of its body, needing neither food nor water to exist. For the duration, the creature doesn’t suffer the effects of the Exhaustion and Poisoned conditions, and it can’t be Incapacitated, Paralysed, Stunned, or knocked Unconscious. Each time the creature takes damage that would reduce it to 0 Hit Points, it rolls <strong>1d20</strong>. If the roll is 9 or lower, it suffers a Death Saving Throw failure. If the creature accumulates 3 Death Saving Throws, it dies.</p><p>When the spell ends, the creature gains <strong>1 Exhaustion</strong> level for each Death Saving Throw it failed. If the creature is resurrected after dying from these failed Death Saving Throws, it remains Unconscious for a duration equal to the time for which this spell affected it. When it wakes, it gains <strong>3 Exhaustion</strong> levels.</p><p>If the creature is still alive when the spell ends, it falls <strong>Unconscious</strong> for a duration equal to the time for which this spell affected it. Whilst Unconscious in this way, the creature can not be awakened by any means short of a <em>Wish</em> spell.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797106622027,
+				"modifiedTime": 1797106674569,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_id": "z9F4M1YHKi0n7Whm",
+			"_key": "!items.effects!7mcaJCS4wNkBgZnq.z9F4M1YHKi0n7Whm"
+		}
+	],
+	"sort": 1100000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654286503,
+		"modifiedTime": 1797136039035,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!7mcaJCS4wNkBgZnq"
+}

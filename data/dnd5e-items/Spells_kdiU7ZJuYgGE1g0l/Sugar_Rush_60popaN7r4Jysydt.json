@@ -1,0 +1,365 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Sugar Rush",
+	"type": "spell",
+	"_id": "60popaN7r4Jysydt",
+	"img": "icons/consumables/food/salt-seasoning-spice-pink.webp",
+	"system": {
+		"activities": {
+			"vEn9TQoi9tqjbHwp": {
+				"type": "utility",
+				"name": "Cast",
+				"_id": "vEn9TQoi9tqjbHwp",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "kcR9omueqY3BN1OC",
+						"uuid": null,
+						"level": {
+							"min": null,
+							"max": null
+						}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false,
+					"name": "",
+					"formula": ""
+				}
+			},
+			"ZbXBjaS6TLYsn3Au": {
+				"type": "utility",
+				"name": "Poisoned effect",
+				"_id": "ZbXBjaS6TLYsn3Au",
+				"img": "",
+				"sort": 100000,
+				"activation": {
+					"type": "",
+					"override": true,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": false,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": true
+				},
+				"effects": [
+					{
+						"_id": "OgDEkUtDGOXlsTW9",
+						"uuid": null,
+						"level": {
+							"min": null,
+							"max": null
+						}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false,
+					"name": "",
+					"formula": ""
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Bard, Cleric, Paladin, Sorcerer, Tamer</p><p>Choose a willing creature that you can see within range. Until the spell ends, the target’s Speed is increased by <strong>15 feet</strong>, and it gains a <strong>+1 bonus</strong> to AC. In addition, the target can take a Bonus Action on its turns to take the Dash, Disengage, Hide, or Utilize action.</p><p>When the spell ends, or if the target does not spend an amount of movement equal to or greater than its Speed by the end of its turn, it develops a stomach ache and is <strong>&amp;reference[poisoned]</strong> until the end of its next turn.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> You can target one additional creature for each spell slot level above 2.</p>",
+			"chat": ""
+		},
+		"identifier": "sugar-rush",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "minute",
+			"expiry": null,
+			"value": "1"
+		},
+		"level": 2,
+		"materials": {
+			"value": "some candy",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material",
+			"concentration"
+		],
+		"range": {
+			"units": "ft",
+			"special": "",
+			"value": "30"
+		},
+		"school": "trs",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "willing",
+				"count": "1",
+				"special": ""
+			}
+		}
+	},
+	"effects": [
+		{
+			"name": "Sugar Rush",
+			"img": "icons/consumables/food/salt-seasoning-spice-pink.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.60popaN7r4Jysydt",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.attributes.movement.bonus",
+						"type": "add",
+						"value": 15,
+						"phase": "initial",
+						"_id": "VMT6Ucajs51LCM1e",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.attribute.ac.bonus",
+						"type": "add",
+						"value": 1,
+						"phase": "initial",
+						"_id": "9s0JIWz2cUphxDPS",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "kcR9omueqY3BN1OC",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 60,
+				"units": "seconds",
+				"expiry": null,
+				"expired": false
+			},
+			"description": "<p>Until the spell ends, the target’s Speed is increased by <strong>15 feet</strong>, and it gains a <strong>+1 bonus</strong> to AC. In addition, the target can take a Bonus Action on its turns to take the Dash, Disengage, Hide, or Utilize action.</p><p>When the spell ends, or if the target does not spend an amount of movement equal to or greater than its Speed by the end of its turn, it develops a stomach ache and is Poisoned until the end of its next turn.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797139158550,
+				"modifiedTime": 1797139300741,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!60popaN7r4Jysydt.kcR9omueqY3BN1OC"
+		},
+		{
+			"name": "Poisoned",
+			"img": "icons/consumables/food/salt-seasoning-spice-pink.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.60popaN7r4Jysydt",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "OgDEkUtDGOXlsTW9",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": null,
+				"units": "seconds",
+				"expiry": "targetEnd",
+				"expired": false
+			},
+			"description": "<p>This creature is <strong>&amp;reference[poisoned]</strong> until the end of its next turn</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [
+				"poisoned"
+			],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797139260434,
+				"modifiedTime": 1797139333994,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!60popaN7r4Jysydt.OgDEkUtDGOXlsTW9"
+		}
+	],
+	"sort": 900000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654159191,
+		"modifiedTime": 1797139431039,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!60popaN7r4Jysydt"
+}

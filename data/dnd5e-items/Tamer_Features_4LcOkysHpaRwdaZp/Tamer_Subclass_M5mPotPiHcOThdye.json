@@ -1,0 +1,57 @@
+{
+	"folder": "4LcOkysHpaRwdaZp",
+	"name": "Tamer Subclass",
+	"type": "feat",
+	"_id": "M5mPotPiHcOThdye",
+	"img": "icons/magic/symbols/fleur-de-lis-yellow.webp",
+	"system": {
+		"activities": {},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"advancement": {},
+		"description": {
+			"value": "<p><em>Level 3 Tamer Feature</em></p><p>You gain a Tamer subclass of your choice that reflects your style of leadership and your relationship with your companions. The Infuser subclass is included within this module.</p><p>A subclass is a specialization that grants you features at certain Tamer levels. For the rest of your career, you gain each of your subclass features that are of your Tamer level or lower.</p>",
+			"chat": ""
+		},
+		"identifier": "tamer-subclass",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"crewed": false,
+		"enchant": {},
+		"prerequisites": {
+			"items": [],
+			"repeatable": false,
+			"level": 3
+		},
+		"properties": [],
+		"requirements": "Tamer 3",
+		"type": {
+			"value": "class",
+			"subtype": ""
+		}
+	},
+	"effects": [],
+	"sort": 0,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1795408859327,
+		"modifiedTime": 1795409529423,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!M5mPotPiHcOThdye"
+}

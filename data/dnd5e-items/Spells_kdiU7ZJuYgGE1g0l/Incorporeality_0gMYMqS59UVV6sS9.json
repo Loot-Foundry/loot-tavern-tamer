@@ -1,0 +1,203 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Incorporeality",
+	"type": "spell",
+	"_id": "0gMYMqS59UVV6sS9",
+	"img": "icons/creatures/magical/spirit-undead-horned-blue.webp",
+	"system": {
+		"activities": {
+			"n3twkbuvQtVbHEv5": {
+				"type": "utility",
+				"name": "",
+				"_id": "n3twkbuvQtVbHEv5",
+				"img": null,
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "pewq6zQKfsN4uvxz",
+						"uuid": null,
+						"level": {}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": []
+				},
+				"visibility": {
+					"level": {},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Bard, Cleric, Druid, Sorcerer, Tamer, Warlock, Wizard</p><p>You touch a willing creature, causing it, and everything it is wearing and carrying, to become translucent. At the start of each of the target’s turns for the duration, it can choose to become incorporeal (no action required) until the end of its turn. While incorporeal, it has <strong>Advantage</strong> on Stealth checks; it gains <strong>Resistance</strong> to Bludgeoning, Piercing, and Slashing damage; and it can move through other creatures and objects as if they were Difficult Terrain. If the target ends its turn inside an object, it is shunted to the nearest unoccupied space and takes <strong>1d10</strong> Force damage for every <strong>5 feet</strong> travelled.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> Choose A or B: (A) You can target one additional creature for each spell slot level above 5; or (B) your Concentration can last longer with a spell slot of level 6 (up to <strong>10 minutes</strong>), 7 (up to <strong>1 hour</strong>), 8 (up to <strong>8 hours</strong>), or 9 (up to <strong>24 hours</strong>).</p>",
+			"chat": ""
+		},
+		"identifier": "incorporeality",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "minute",
+			"expiry": null,
+			"value": "1"
+		},
+		"level": 5,
+		"materials": {
+			"value": "",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"concentration"
+		],
+		"range": {
+			"units": "touch",
+			"special": ""
+		},
+		"school": "trs",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "willing",
+				"count": "1",
+				"special": ""
+			}
+		}
+	},
+	"effects": [
+		{
+			"name": "Incorporeality",
+			"img": "icons/creatures/magical/spirit-undead-horned-blue.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.0gMYMqS59UVV6sS9",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "pewq6zQKfsN4uvxz",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": null,
+				"units": "seconds",
+				"expiry": null,
+				"expired": false
+			},
+			"description": "<p>At the start of each of the creature's turns for the duration, it can choose to become incorporeal (no action required) until the end of its turn. While incorporeal, it has <strong>Advantage</strong> on Stealth checks; it gains <strong>Resistance</strong> to Bludgeoning, Piercing, and Slashing damage; and it can move through other creatures and objects as if they were Difficult Terrain. If the target ends its turn inside an object, it is shunted to the nearest unoccupied space and takes <strong>1d10</strong> Force damage for every <strong>5 feet</strong> travelled.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797110867524,
+				"modifiedTime": 1797110955792,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!0gMYMqS59UVV6sS9.pewq6zQKfsN4uvxz"
+		}
+	],
+	"sort": 100000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654303153,
+		"modifiedTime": 1797136039033,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!0gMYMqS59UVV6sS9"
+}

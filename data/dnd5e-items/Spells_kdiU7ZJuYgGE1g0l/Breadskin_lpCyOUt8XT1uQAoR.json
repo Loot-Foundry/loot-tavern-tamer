@@ -1,0 +1,204 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Breadskin",
+	"type": "spell",
+	"_id": "lpCyOUt8XT1uQAoR",
+	"img": "icons/consumables/grains/bread-loaf-boule-rustic-brown.webp",
+	"system": {
+		"activities": {
+			"Q2VcROm0NnMNDaWt": {
+				"type": "utility",
+				"name": "",
+				"_id": "Q2VcROm0NnMNDaWt",
+				"img": null,
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "DHXzC6V4WWk4Gtyp",
+						"uuid": null,
+						"level": {}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": []
+				},
+				"visibility": {
+					"level": {},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Bard, Ranger, Sorcerer, Tamer, Wizard</p><p>You touch a willing creature, causing a layer of spongy bread to grow from its skin, quickly forming a hard, golden outer crust which lasts for the spell’s duration. Until the spell ends, whenever the target is hit by an attack, any Bludgeoning, Piercing, or Slashing damage dealt to it by that attack is reduced by <strong>2</strong>. The spell ends early if the target is ever submerged in water or has 5 or more gallons of water poured on it.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> The damage reduction increases by <strong>1</strong> for each slot spell level above 2.</p>",
+			"chat": ""
+		},
+		"identifier": "breadskin",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "hour",
+			"expiry": null,
+			"value": "1"
+		},
+		"level": 2,
+		"materials": {
+			"value": "some uncooked dough",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material",
+			"concentration"
+		],
+		"range": {
+			"units": "touch",
+			"special": ""
+		},
+		"school": "trs",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "creature",
+				"count": "1",
+				"special": ""
+			}
+		}
+	},
+	"effects": [
+		{
+			"name": "Breadskin",
+			"img": "icons/consumables/grains/bread-loaf-boule-rustic-brown.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.lpCyOUt8XT1uQAoR",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "DHXzC6V4WWk4Gtyp",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 1,
+				"units": "hours",
+				"expiry": "turnEnd",
+				"expired": false
+			},
+			"description": "<p>Until the spell ends, whenever the target is hit by an attack, any Bludgeoning, Piercing, or Slashing damage dealt to it by that attack is reduced by <strong>2</strong>. The spell ends early if the target is ever submerged in water or has 5 or more gallons of water poured on it.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1796657239016,
+				"modifiedTime": 1796657512445,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!lpCyOUt8XT1uQAoR.DHXzC6V4WWk4Gtyp"
+		}
+	],
+	"sort": 4200000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654032164,
+		"modifiedTime": 1797136039038,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!lpCyOUt8XT1uQAoR"
+}

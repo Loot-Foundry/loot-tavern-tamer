@@ -1,0 +1,182 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Mass Leech",
+	"type": "spell",
+	"_id": "kA1NfXscy9JcfDW1",
+	"img": "icons/magic/unholy/strike-beam-blood-large-red-gray.webp",
+	"system": {
+		"activities": {
+			"36grHzPDPwnbVS8E": {
+				"type": "save",
+				"name": "",
+				"_id": "36grHzPDPwnbVS8E",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"damage": {
+					"onSave": "half",
+					"parts": [
+						{
+							"custom": {
+								"enabled": false,
+								"formula": ""
+							},
+							"number": 2,
+							"denomination": 8,
+							"bonus": "",
+							"modifiers": [],
+							"types": [
+								"necrotic"
+							],
+							"scaling": {
+								"mode": "whole",
+								"number": 1,
+								"formula": ""
+							}
+						}
+					]
+				},
+				"save": {
+					"ability": [
+						"con"
+					],
+					"dc": {
+						"calculation": "spellcasting",
+						"formula": ""
+					},
+					"visible": true,
+					"bonus": ""
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Cleric, Tamer, Warlock, Wizard</p><p>You drain the life force of those in a <strong>20-foot Emanation</strong>, turning their limbs heavy and their bones cold. Each creature you choose in the Emanation makes a <strong>Constitution saving throw</strong>, taking <strong>2d8</strong> Necrotic damage on a failed save or half as much damage on a successful one. You regain Hit Points equal to half the total amount of Necrotic damage dealt to Small or larger creatures.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> The damage increases by 1d8 for each spell slot level above 3.</p>",
+			"chat": ""
+		},
+		"identifier": "mass-leech",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "inst",
+			"expiry": null
+		},
+		"level": 3,
+		"materials": {
+			"value": "a live leech that has fed on Humanoid blood in the past 24 hours",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material"
+		],
+		"range": {
+			"units": "self",
+			"special": ""
+		},
+		"school": "nec",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": "radius",
+				"size": "20",
+				"count": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "creature",
+				"count": "",
+				"special": ""
+			}
+		}
+	},
+	"effects": [],
+	"sort": 4100000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654197897,
+		"modifiedTime": 1797136039038,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!kA1NfXscy9JcfDW1"
+}

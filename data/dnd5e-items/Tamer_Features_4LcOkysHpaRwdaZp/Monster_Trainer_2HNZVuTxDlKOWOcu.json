@@ -1,0 +1,57 @@
+{
+	"folder": "4LcOkysHpaRwdaZp",
+	"name": "Monster Trainer",
+	"type": "feat",
+	"_id": "2HNZVuTxDlKOWOcu",
+	"img": "icons/magic/control/buff-strength-muscle-damage-orange.webp",
+	"system": {
+		"activities": {},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"advancement": {},
+		"description": {
+			"value": "<p><em>Level 2 Tamer Feature</em></p><p>As you gain levels in this class, your companions become more powerful.</p><p><em><strong>Proficiency Bonus.</strong></em> Your companions use your Proficiency Bonus instead of their own, potentially increasing their attack, saving throw, and skill modifiers, as well as their saving throw DCs.</p><p><em><strong>Improvements.</strong></em> Each of your companions gains an improvement. For each companion you have, choose an improvement option from the Companion Improvement Options table. The companion gains the chosen improvement. Whenever you gain a Tamer level hereafter, each of your companions gains another improvement.</p><p><em><strong>Hit Point Dice.</strong></em> Whenever you reach a level in this class that grants the Ability Score Improvement or Epic Boon feature, you pass on your hardened resolve to their companions. Each time this happens, each of your companions gains an additional Hit Point Die, as per the Toughen Up improvement.</p><p><em><strong>New Companions.</strong></em> Whenever a creature becomes your companion, it gains any improvements and additional Hit Point Dice as if you had the companion since the first level that you could have a companion of its Challenge Rating, as shown on the Tamer Companion Summary table.</p><h4>Companion Improvement Options</h4><table><thead><tr><td><p>Improvement</p></td><td><p>Effect</p></td></tr></thead><tbody><tr><td><p>Speed Training</p></td><td><p>One of the companion’s Speeds increases by <strong>15 feet</strong>, up to a maximum of 1.5x the companion’s base Speed, rounded up to the nearest 5-foot increment.*</p></td></tr><tr><td><p>Toughen Up</p></td><td><p>The companion gains an additional Hit Point Die, and its Hit Point maximum increases. To determine the amount of the increase, roll the Hit Point Die and add the companion’s Constitution modifier.</p><p>Alternatively, at the GM’s discretion, you can use the average roll of the Hit Point Die and add the companion’s Constitution modifier.</p></td></tr><tr><td><p>Ability Boost</p></td><td><p>One of the companion's ability scores increases by 1, to a maximum of 20.</p></td></tr><tr><td><p>Go For the Throat</p></td><td><p>The companion gains a <strong>+1 bonus</strong> to attack rolls and damage rolls it makes.**</p></td></tr><tr><td><p>Survival Instincts</p></td><td><p>The companion gains proficiency with one kind of saving throw.</p></td></tr><tr><td><p>War Training</p></td><td><p>The companion gains training with one category of armour or proficiency with two kinds of Simple or Martial weapons.***</p></td></tr></tbody></table><p><sup>*For example, a base Speed of 30 feet can be increased to a maximum of 45 feet, a base Speed of 25 feet can be increased to 40 feet, and a base Speed of 20 feet to 30 feet.</sup></p><p><sup>**A companion can benefit from this improvement once. The number of times a companion can benefit from this improvement increases by 1 when you reach Tamer levels 5 (two times) and 9 (three times). If the companion gains a bonus to its attack rolls and damage rolls from a different source (such as a +1 Weapon), only use the higher bonus.</sup></p><p><sup>***A companion can’t gain training with Medium and Heavy armour until it has training with the previous, lighter armour category. For example, to gain training with Heavy armour, it would need to gain this improvement three times: first for Light armour training, then Medium, then Heavy. A companion with this improvement that has training with Medium armour also has training with Shields. Work with your GM to determine if and how a companion can wield Shields and weapons.</sup></p><p>@UUID[Compendium.loot-tavern-tamer.dnd5e-journals.JournalEntry.XKikCj228cGo9o98.JournalEntryPage.vfum8D9XzxFwTWWE]{Tamer Companion Summary Table}</p>",
+			"chat": "<p><em>Level 2 Tamer Feature</em></p><p>As you gain levels in this class, your companions become more powerful.</p><p><em><strong>Proficiency Bonus.</strong></em> Your companions use your Proficiency Bonus instead of their own, potentially increasing their attack, saving throw, and skill modifiers, as well as their saving throw DCs.</p><p><em><strong>Improvements.</strong></em> Each of your companions gains an improvement. For each companion you have, choose an improvement option from the Companion Improvement Options table. The companion gains the chosen improvement. Whenever you gain a Tamer level hereafter, each of your companions gains another improvement.</p><p><em><strong>Hit Point Dice.</strong></em> Whenever you reach a level in this class that grants the Ability Score Improvement or Epic Boon feature, you pass on your hardened resolve to their companions. Each time this happens, each of your companions gains an additional Hit Point Die, as per the Toughen Up improvement.</p><p><em><strong>New Companions.</strong></em> Whenever a creature becomes your companion, it gains any improvements and additional Hit Point Dice as if you had the companion since the first level that you could have a companion of its Challenge Rating, as shown on the Tamer Companion Summary table.</p>"
+		},
+		"identifier": "monster-trainer",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"crewed": false,
+		"enchant": {},
+		"prerequisites": {
+			"items": [],
+			"repeatable": false,
+			"level": 2
+		},
+		"properties": [],
+		"requirements": "Tamer 2",
+		"type": {
+			"value": "class",
+			"subtype": ""
+		}
+	},
+	"effects": [],
+	"sort": 0,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1794795915644,
+		"modifiedTime": 1795437219334,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!2HNZVuTxDlKOWOcu"
+}

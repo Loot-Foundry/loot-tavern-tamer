@@ -1,0 +1,57 @@
+{
+	"folder": "4LcOkysHpaRwdaZp",
+	"name": "Multiattack",
+	"type": "feat",
+	"_id": "jJt95hCIje7F7q3c",
+	"img": "icons/skills/melee/blade-tips-triple-steel.webp",
+	"system": {
+		"activities": {},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"advancement": {},
+		"description": {
+			"value": "<p><em>Level 5 Tamer Feature</em></p><p>Through rigorous training, you can access the innate fury of your companions. When you take an action or a Bonus Action to command your companion, you can command it to use its Multiattack action if it has one.</p>",
+			"chat": ""
+		},
+		"identifier": "multiattack",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"crewed": false,
+		"enchant": {},
+		"prerequisites": {
+			"items": [],
+			"repeatable": false,
+			"level": 5
+		},
+		"properties": [],
+		"requirements": "Tamer 5",
+		"type": {
+			"value": "class",
+			"subtype": ""
+		}
+	},
+	"effects": [],
+	"sort": 0,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1794795961191,
+		"modifiedTime": 1795409573770,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!jJt95hCIje7F7q3c"
+}

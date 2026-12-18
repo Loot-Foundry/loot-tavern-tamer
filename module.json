@@ -14,18 +14,17 @@
 			"reddit": "u/Agginmad"
 		},
 		{
-			"name": "MrVauxs",
-			"discord": "MrVauxs#8622",
+			"name": "Vauxs",
+			"discord": "vauxs",
 			"twitter": "@ThatVauxs",
 			"email": "mrvauxs@gmail.com",
 			"ko-fi": "MrVauxs",
-			"patreon": "MrVauxs",
-			"flags": {}
+			"patreon": "MrVauxs"
 		}
 	],
 	"compatibility": {
-		"minimum": "10",
-		"verified": "11"
+		"minimum": "13",
+		"verified": "14"
 	},
 	"relationships": {
 		"systems": [
@@ -41,51 +40,66 @@
 	},
 	"packs": [
 		{
-            "label": "Tamer",
-            "type": "Item",
-            "name": "tamer",
-            "path": "packs/tamer.db",
-            "system": "dnd5e"
-        },
-        {
-            "label": "Tamer - Player Features",
-            "type": "Item",
-            "name": "player-features",
-            "path": "packs/player-features.db",
-            "system": "dnd5e"
-        },
-        {
-            "label": "Tamer - Subclasses",
-            "type": "Item",
-            "name": "subclasses",
-            "path": "packs/subclasses.db",
-            "system": "dnd5e"
-        },
-        {
-            "label": "Tamer - Familiar Features",
-            "type": "Item",
-            "name": "familiar-features",
-            "path": "packs/familiar-features.db",
-            "system": "dnd5e"
-        },
-        {
-            "label": "Tamer - Familiars",
-            "type": "Actor",
-            "name": "familiars",
-            "path": "packs/familiars.db",
-            "system": "dnd5e"
-        },
-        {
-            "label": "Tamer - Spells",
-            "type": "Item",
-            "name": "spells",
-            "path": "packs/spells.db",
-            "system": "dnd5e"
-        }
+			"label": "Class & Familiar Features",
+			"name": "dnd5e-items",
+			"path": "packs/dnd5e-items",
+			"system": "dnd5e",
+			"type": "Item",
+			"ownership": {
+				"PLAYER": "OBSERVER",
+				"ASSISTANT": "OBSERVER"
+			}
+		},
+		{
+			"label": "Familiar",
+			"name": "dnd5e-actors",
+			"path": "packs/dnd5e-actors",
+			"system": "dnd5e",
+			"type": "Actor",
+			"ownership": {
+				"PLAYER": "OBSERVER",
+				"ASSISTANT": "OWNER"
+			}
+		},
+		{
+			"label": "Journal",
+			"name": "dnd5e-journals",
+			"path": "packs/dnd5e-journals",
+			"system": "dnd5e",
+			"type": "JournalEntry",
+			"ownership": {
+				"PLAYER": "OBSERVER",
+				"ASSISTANT": "OWNER"
+			}
+		}
+	],
+	"packFolders": [
+		{
+			"name": "Loot Tavern",
+			"sorting": "m",
+			"color": "#00000f",
+			"folders": [
+				{
+					"name": "Loot Tavern Tamer",
+					"sorting": "m",
+					"color": "#00000f",
+					"packs": [
+						"items",
+						"actors",
+						"journals"
+					]
+				}
+			]
+		}
 	],
 	"flags": {
 		"host": "https://loottavern.com/Foundry%20packs",
-		"path": "LLTT/loot-tavern-tamer"
+		"path": "LLTT/loot-tavern-tamer",
+		"dnd5e": {
+			"spellLists": [ 
+				"Compendium.loot-tavern-tamer.dnd5e-journals.JournalEntry.XKikCj228cGo9o98.JournalEntryPage.GHRN4oPZW6H4VvhG" 
+			]
+		}
 	},
 	"url": "https://loottavern.com/shop/",
 	"bugs": "https://github.com/Loot-Foundry/loot-tavern-tamer",

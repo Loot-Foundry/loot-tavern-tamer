@@ -1,0 +1,142 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Howl",
+	"type": "spell",
+	"_id": "FrfgrpG1lxL1wJ9Y",
+	"img": "icons/creatures/mammals/wolf-howl-moon-forest-blue.webp",
+	"system": {
+		"activities": {
+			"v2XxaYomON6Vjd8z": {
+				"type": "utility",
+				"name": "",
+				"_id": "v2XxaYomON6Vjd8z",
+				"img": null,
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": []
+				},
+				"visibility": {
+					"level": {},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Druid, Tamer</p><p>You utter a bestial, magically augmented howl that can be heard for <strong>1,000 feet</strong>. The howl can manifest as any animal call you’ve heard, such as the screech of a hawk or the trumpet of an elephant. Choose one creature with whom you are familiar as the recipient: if it can hear your howl, it understands your meaning and can respond in a like manner.</p><p>Creatures other than your recipient that hear the howl and that are under the effects of the Comprehend Languages spell or similar magic, or that can understand Beasts, can understand the howl’s meaning. Otherwise, the howl is unintelligible to creatures that can hear it.</p>",
+			"chat": ""
+		},
+		"identifier": "howl",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "round",
+			"expiry": null,
+			"value": "1"
+		},
+		"level": 0,
+		"materials": {
+			"value": "",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal"
+		],
+		"range": {
+			"units": "self",
+			"special": ""
+		},
+		"school": "trs",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": ""
+			}
+		}
+	},
+	"effects": [],
+	"sort": 2200000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796653806020,
+		"modifiedTime": 1797136039036,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!FrfgrpG1lxL1wJ9Y"
+}

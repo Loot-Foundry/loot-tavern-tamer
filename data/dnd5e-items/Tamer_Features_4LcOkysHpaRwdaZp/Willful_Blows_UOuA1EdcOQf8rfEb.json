@@ -1,0 +1,57 @@
+{
+	"folder": "4LcOkysHpaRwdaZp",
+	"name": "Willful Blows",
+	"type": "feat",
+	"_id": "UOuA1EdcOQf8rfEb",
+	"img": "icons/creatures/claws/claw-talons-yellow-red.webp",
+	"system": {
+		"activities": {},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"advancement": {},
+		"description": {
+			"value": "<p><em>Level 6 Tamer Feature</em></p><p>Your magical potency is channeled through your companions’ strikes. Whenever your companion deals Bludgeoning, Piercing, or Slashing damage with an attack, it can deal your choice of Force damage or its normal damage type.</p><blockquote><h4><strong>2014 Tamer</strong></h4><p>If you are using the 2014 version of the 5e rules, you can play the Tamer using the following change.</p><p><strong>Modification: Wilful Blows.</strong> When you reach Tamer level 6, rather than the option of dealing Force damage, your companion’s attacks are considered magical for the purpose of overcoming Resistance and Immunity to nonmagical attacks and damage.</p></blockquote>",
+			"chat": ""
+		},
+		"identifier": "willful-blows",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"crewed": false,
+		"enchant": {},
+		"prerequisites": {
+			"items": [],
+			"repeatable": false,
+			"level": 6
+		},
+		"properties": [],
+		"requirements": "Tamer 6",
+		"type": {
+			"value": "class",
+			"subtype": ""
+		}
+	},
+	"effects": [],
+	"sort": 0,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1794796043657,
+		"modifiedTime": 1795409818010,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!UOuA1EdcOQf8rfEb"
+}

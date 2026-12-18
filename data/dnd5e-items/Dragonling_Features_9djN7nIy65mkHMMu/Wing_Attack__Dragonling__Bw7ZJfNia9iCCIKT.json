@@ -1,0 +1,156 @@
+{
+	"folder": "9djN7nIy65mkHMMu",
+	"name": "Wing Attack (Dragonling)",
+	"type": "feat",
+	"_id": "Bw7ZJfNia9iCCIKT",
+	"img": "icons/creatures/abilities/wing-batlike-purple-blue.webp",
+	"system": {
+		"activities": {
+			"hxzae4Nc7WO2cG7Y": {
+				"type": "save",
+				"name": "",
+				"_id": "hxzae4Nc7WO2cG7Y",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false,
+					"special": ""
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"type": ""
+					},
+					"affects": {
+						"choice": false,
+						"type": ""
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false,
+					"identifier": ""
+				},
+				"damage": {
+					"onSave": "half",
+					"parts": [
+						{
+							"custom": {
+								"enabled": false,
+								"formula": ""
+							},
+							"number": 4,
+							"denomination": 8,
+							"bonus": "",
+							"modifiers": [],
+							"types": [
+								"bludgeoning"
+							],
+							"scaling": {
+								"number": 1
+							}
+						}
+					]
+				},
+				"save": {
+					"ability": [
+						"str"
+					],
+					"dc": {
+						"calculation": "str",
+						"formula": ""
+					},
+					"visible": true,
+					"bonus": ""
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"advancement": {},
+		"description": {
+			"value": "<p><em>Prerequisite: Level 17+ Tamer</em></p><p><em>Type: Active (Action)</em></p><p>The dragonling gains a new action option: Wing Attack.</p><p><strong>Wing Attack.</strong> <em>Saving Throw:</em> <strong>Strength</strong> (DC 8 + Str + PB), each creature of the dragonling’s size or smaller within <strong>10 feet</strong> of the dragonling. <em>Failure:</em> <strong>[[/damage average]]</strong> damage, and the target is knocked <strong>&amp;reference[prone]</strong>. Failure or Success: The dragonling can fly up to half its Fly Speed. </p>",
+			"chat": ""
+		},
+		"identifier": "wing-attack-dragonling",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"crewed": false,
+		"enchant": {},
+		"prerequisites": {
+			"items": [],
+			"repeatable": false,
+			"level": 17
+		},
+		"properties": [],
+		"requirements": "Tamer 17",
+		"type": {
+			"value": "monster",
+			"subtype": ""
+		}
+	},
+	"effects": [],
+	"sort": 450000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1795439447960,
+		"modifiedTime": 1795440196268,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!Bw7ZJfNia9iCCIKT"
+}

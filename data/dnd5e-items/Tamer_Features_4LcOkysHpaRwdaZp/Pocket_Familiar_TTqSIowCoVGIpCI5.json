@@ -1,0 +1,147 @@
+{
+	"folder": "4LcOkysHpaRwdaZp",
+	"name": "Pocket Familiar",
+	"type": "feat",
+	"_id": "TTqSIowCoVGIpCI5",
+	"img": "icons/creatures/abilities/wolf-heads-swirl-purple.webp",
+	"system": {
+		"activities": {
+			"Rd0CIkbsfICddTFC": {
+				"type": "summon",
+				"name": "",
+				"_id": "Rd0CIkbsfICddTFC",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false,
+					"special": ""
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"type": ""
+					},
+					"affects": {
+						"choice": false,
+						"type": ""
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false,
+					"identifier": ""
+				},
+				"bonuses": {
+					"ac": "",
+					"hd": "",
+					"hp": "",
+					"attackDamage": "",
+					"saveDamage": "",
+					"healing": ""
+				},
+				"creatureSizes": [],
+				"creatureTypes": [],
+				"match": {
+					"attacks": false,
+					"disposition": true,
+					"proficiency": true,
+					"saves": false,
+					"ability": ""
+				},
+				"profiles": [],
+				"summon": {
+					"prompt": true,
+					"mode": ""
+				},
+				"tempHP": ""
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"advancement": {},
+		"description": {
+			"value": "<p><em>Level 1 Tamer Feature</em></p><p>You become bonded to a companion that accompanies you on your adventures and is trained to fight alongside you. Choose a Small or smaller creature with a Challenge Rating of 1/2 or lower that isn’t a Giant, Humanoid, or swarm. This creature becomes your companion as per your Tame Creature feature. The Dragonling is recommended, but work with your GM to find a companion that suits your campaign world. This companion obeys your commands and is Friendly to you and your allies.</p><p><em><strong>Vessel.</strong></em> When not summoned, your companion exists inside a magical vessel of your own design, such as a painted animal skull, bejewelled egg, or crystal sphere. The interior of the vessel is a harmless demiplane large enough to accommodate the companion. While inside the vessel, the companion exists in stasis: it has <strong>Immunity</strong> to all damage; it is <strong>&amp;reference[incapacitated]</strong>; it doesn’t need air, food, drink or sleep; and any poison or magical contagion affecting it (and that effect’s duration) is suspended. A companion that has 0 Hit Points is Stable while inside its vessel.</p><blockquote><p><strong>Home Planes</strong></p><p>Some magical effects, such as the <em>Banishment</em> spell, can permanently banish a creature back to its home plane. When a creature becomes a Tamer’s companion, its home plane becomes the demiplane within its vessel. If the companion becomes banished by such a spell, it simply reappears inside its vessel and can’t be summoned for the duration of the spell.</p></blockquote><p><em><strong>Summoning.</strong></em> While holding one of your vessels, you can take a Magic action to summon the companion within it, which appears in an unoccupied space that you can see within <strong>30 feet</strong> of yourself, or any unoccupied space within <strong>5 feet</strong> of yourself. While you hold its vessel, you can use an action or Bonus Action to recall the companion while it is within <strong>30 feet</strong> of yourself, drawing it back into its vessel. You can have only one companion summoned at a time; attempting to summon a second companion fails.</p><p>Over the course of a Short Rest, you can perform a ritual to recall one of your companions that is on the same plane of existence as you back into its vessel, or into an empty vessel you are holding, regardless of distance. If the creature’s CR is higher than what the vessel can hold, the ritual fails.</p><blockquote><p><strong>Dominated Companions</strong></p><p>A companion that is controlled by another creature, such as by the <em>Dominate Monster</em> spell, will resist being recalled into its vessel. When a Tamer tries to recall a companion being controlled by another creature into its vessel, the companion makes a <strong>Charisma saving throw</strong> against the Tamer’s <strong>spell save DC</strong>. On a failed save, it is recalled back into its vessel.</p></blockquote><p><em><strong>Combat.</strong></em> In combat, your companion shares your Initiative count, but takes its turn immediately after yours. It can move and use its Reaction on its own, but the only action it takes on its turn is the Dodge action, unless you take an action or a Bonus Action on your turn to command it to take different actions. Those actions can be in its stat block or some other action, Bonus Action, or object interaction. If you are Incapacitated, the companion can take any action of its choice, not just Dodge. Your companions can’t take the Multiattack action until you reach Tamer level 5, even if they would otherwise be able to.</p><p><em><strong>Dropping to 0 Hit Points.</strong></em> Falling in battle is especially tiring for companions. Whenever your companion is reduced to 0 Hit Points, it gains <strong>1 &amp;reference[exhaustion]</strong> level. If a companion drops to 0 Hit Points and isn't killed outright, it falls <strong>&amp;reference[unconscious]</strong> and subsequently makes Death Saving Throws, just like a player character.</p><p><em><strong>Resting.</strong></em> Unlike other creatures, a companion can’t spend its Hit Point Dice to recover Hit Points at the end of a Short Rest. Your companions gain the benefits of a Long Rest when you finish a Long Rest.</p><p><em><strong>Releasing.</strong></em> Over the course of a Short Rest, you can perform a ritual to release one of your companions, causing it to no longer be a Tamer’s companion and to act according to its own wishes. If the companion is in its vessel, it exits into the nearest unoccupied space. It loses any improvements or Hit Point Dice it has gained as a Tamer’s companion, and it automatically succeeds on any future saving throws against being tamed (a deep emotional bond or powerful magic may overcome this effect at the GM’s discretion; see the Optional Rule: Non-Combat Taming sidebar for more information).</p><p>Alternatively, while holding a vessel, you can take an action to destroy it, releasing the companion bound to it as above. In this case, the creature must succeed on a <strong>[[/save 18 wis format=long]]</strong> or become Hostile to all creatures it can see for <strong>1 minute</strong>.</p><p><em><strong>Items &amp; Bonding.</strong></em> A companion can wear or carry any equipment that its size and body shape permits. Over the course of <strong>1 hour</strong>, you can bond your companion to one object that it is wearing or carrying that is not any sort of container or storage, or end a companion’s bond to an item. When a companion is recalled, any items it is bonded to are recalled into its vessel alongside it, and any other equipment it is wearing or carrying falls to the ground in its space.</p><p>An item can be bonded to only one companion at a time, and a companion can be bonded to no more than three items at a time. Any attempt to bond to a fourth item fails; the companion must end its bond to an item first. Companions can’t attune to magic items.</p><p></p>",
+			"chat": "<p><em>Level 1 Tamer Feature</em></p><p>You become bonded to a companion that accompanies you on your adventures and is trained to fight alongside you. Choose a Small or smaller creature with a Challenge Rating of 1/2 or lower that isn’t a Giant, Humanoid, or swarm. This creature becomes your companion as per your Tame Creature feature. The Dragonling is recommended, but work with your GM to find a companion that suits your campaign world. This companion obeys your commands and is Friendly to you and your allies.</p>"
+		},
+		"identifier": "pocket-familiar",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"crewed": false,
+		"enchant": {},
+		"prerequisites": {
+			"items": [],
+			"repeatable": false,
+			"level": 1
+		},
+		"properties": [],
+		"requirements": "Tamer 1",
+		"type": {
+			"value": "class",
+			"subtype": ""
+		}
+	},
+	"effects": [],
+	"sort": 0,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1794793712175,
+		"modifiedTime": 1795406970242,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!TTqSIowCoVGIpCI5"
+}

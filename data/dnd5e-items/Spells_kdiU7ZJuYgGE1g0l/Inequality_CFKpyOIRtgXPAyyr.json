@@ -1,0 +1,334 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Inequality",
+	"type": "spell",
+	"_id": "CFKpyOIRtgXPAyyr",
+	"img": "icons/magic/control/energy-stream-link-teal.webp",
+	"system": {
+		"activities": {
+			"9PxbVbYgwMq96Xkb": {
+				"type": "save",
+				"name": "",
+				"_id": "9PxbVbYgwMq96Xkb",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "Z83I4mrdAT3oE9mY",
+						"uuid": null,
+						"level": {},
+						"onSave": false
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"damage": {
+					"onSave": "half",
+					"parts": []
+				},
+				"save": {
+					"ability": [
+						"cha"
+					],
+					"dc": {
+						"calculation": "spellcasting",
+						"formula": ""
+					},
+					"visible": true,
+					"bonus": ""
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Bard, Cleric, Paladin, Tamer</p><p>You twist the fates of two creatures you can see, both of whom must be within range. Choose one target to favour and one to disfavour. The disfavoured target must succeed on a <strong>Charisma saving throw</strong> or the following effects occur:</p><ul><li><p>Whenever the favoured target makes an attack roll or saving throw before the spell ends, the favoured target can roll <strong>1d4</strong> and add the number rolled to the attack or saving throw.</p></li><li><p>Whenever the disfavoured target makes an attack roll or saving throw before the spell ends, the disfavoured target must roll <strong>1d4</strong> and subtract the number rolled from the attack or saving throw.</p></li><li><p>The disfavoured target’s Speed is halved, whilst the favoured target’s Speed increases by half.</p></li></ul><p>These effects end early for the pair if either of the target pair is knocked Unconscious or killed. While under the influence of this spell, a favoured target can’t benefit from the Bless spell, and a disfavoured target can’t be afflicted by the Bane spell.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> You can link two other creatures, favouring one, and disfavouring the other, for every two spell slot levels above 2.</p>",
+			"chat": ""
+		},
+		"identifier": "inequality",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "minute",
+			"expiry": null,
+			"value": "1"
+		},
+		"level": 1,
+		"materials": {
+			"value": "a drop of blood and water, mixed",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material",
+			"concentration"
+		],
+		"range": {
+			"units": "ft",
+			"special": "",
+			"value": "30"
+		},
+		"school": "",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "creature",
+				"count": "2",
+				"special": ""
+			}
+		}
+	},
+	"effects": [
+		{
+			"name": "Favoured",
+			"img": "icons/magic/control/energy-stream-link-teal.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.CFKpyOIRtgXPAyyr",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.rolls.ability.save.bonus",
+						"type": "add",
+						"value": "1d4",
+						"phase": "initial",
+						"_id": "dFiSZok5bjgsMHpY",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.rolls.attack.bonus",
+						"type": "add",
+						"value": "1d4",
+						"phase": "initial",
+						"_id": "JMS4owaOfnuN1SmD",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.attributes.movement.multiplier",
+						"type": "multiply",
+						"value": 1.5,
+						"phase": "initial",
+						"_id": "9B0WpMhpLxexlpRo",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "Z83I4mrdAT3oE9mY",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 60,
+				"units": "seconds",
+				"expiry": "turnStart",
+				"expired": false
+			},
+			"description": "<ul><li><p>Whenever the favoured target makes an attack roll or saving throw before the spell ends, the favoured target can roll <strong>1d4</strong> and add the number rolled to the attack or saving throw.</p></li><li><p>The favoured target’s Speed increases by half.</p></li></ul>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797111095059,
+				"modifiedTime": 1797111285494,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!CFKpyOIRtgXPAyyr.Z83I4mrdAT3oE9mY"
+		},
+		{
+			"name": "Disfavoured",
+			"img": "icons/magic/control/energy-stream-link-teal.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.CFKpyOIRtgXPAyyr",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.rolls.ability.save.bonus",
+						"type": "add",
+						"value": "-1d4",
+						"phase": "initial",
+						"_id": "dFiSZok5bjgsMHpY",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.rolls.attack.bonus",
+						"type": "add",
+						"value": "-1d4",
+						"phase": "initial",
+						"_id": "JMS4owaOfnuN1SmD",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.attributes.movement.multiplier",
+						"type": "multiply",
+						"value": 0.5,
+						"phase": "initial",
+						"_id": "mDCVjan4N3Ss7M7N",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 60,
+				"units": "seconds",
+				"expiry": "turnStart",
+				"expired": false
+			},
+			"description": "<p>Whenever the favoured target makes an attack roll or saving throw before the spell ends, the favoured target can roll <strong>1d4</strong> and add the number rolled to the attack or saving throw.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797111194315,
+				"modifiedTime": 1797111286668,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_id": "zZA776J2xlsGQ9ro",
+			"_key": "!items.effects!CFKpyOIRtgXPAyyr.zZA776J2xlsGQ9ro"
+		}
+	],
+	"sort": 1500000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654103052,
+		"modifiedTime": 1797136039036,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!CFKpyOIRtgXPAyyr"
+}

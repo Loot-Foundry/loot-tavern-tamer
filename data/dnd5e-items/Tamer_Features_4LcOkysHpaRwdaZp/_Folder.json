@@ -1,0 +1,23 @@
+{
+	"type": "Item",
+	"folder": null,
+	"name": "Tamer Features",
+	"color": null,
+	"sorting": "a",
+	"_id": "4LcOkysHpaRwdaZp",
+	"description": "",
+	"sort": 100000,
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.360",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1794779703405,
+		"modifiedTime": 1797559924522,
+		"lastModifiedBy": "c1zpKo6Bp6VQ6YzU",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!folders!4LcOkysHpaRwdaZp"
+}

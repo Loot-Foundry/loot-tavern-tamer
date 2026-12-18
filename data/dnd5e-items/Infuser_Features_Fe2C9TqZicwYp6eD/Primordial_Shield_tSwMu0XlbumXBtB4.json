@@ -1,0 +1,763 @@
+{
+	"folder": "Fe2C9TqZicwYp6eD",
+	"name": "Primordial Shield",
+	"type": "feat",
+	"_id": "tSwMu0XlbumXBtB4",
+	"img": "icons/magic/defensive/barrier-shield-dome-pink.webp",
+	"system": {
+		"activities": {
+			"m9QPV247VrS67zOD": {
+				"type": "utility",
+				"name": "Damage Resistance effect",
+				"_id": "m9QPV247VrS67zOD",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "P0uvCrsQIp93w9g2",
+						"uuid": null,
+						"level": {
+							"min": null,
+							"max": null
+						}
+					},
+					{
+						"_id": "yAuiQ6NKJpGFbCml",
+						"uuid": null,
+						"level": {
+							"min": null,
+							"max": null
+						}
+					},
+					{
+						"_id": "wDbagjLykkiBxLl2",
+						"uuid": null,
+						"level": {
+							"min": null,
+							"max": null
+						}
+					},
+					{
+						"_id": "5ZxBX4gJeKHVx4un",
+						"uuid": null,
+						"level": {}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false,
+					"special": ""
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"type": ""
+					},
+					"affects": {
+						"choice": false,
+						"type": ""
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false,
+					"identifier": ""
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false,
+					"name": "",
+					"formula": ""
+				}
+			},
+			"jrPo5UnUY1Yi73sY": {
+				"type": "utility",
+				"name": "Damage Immunity effect",
+				"_id": "jrPo5UnUY1Yi73sY",
+				"img": "",
+				"sort": 100000,
+				"activation": {
+					"type": "reaction",
+					"override": false,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": [
+						{
+							"type": "itemUses",
+							"value": "1",
+							"target": "",
+							"scaling": {}
+						}
+					]
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "WweuXf5CK2mJZjWp",
+						"uuid": null,
+						"level": {
+							"min": null,
+							"max": null
+						}
+					},
+					{
+						"_id": "3wfd9tWKXPmDx3I5",
+						"uuid": null,
+						"level": {
+							"min": null,
+							"max": null
+						}
+					},
+					{
+						"_id": "4rmdB8PLRvspQFt1",
+						"uuid": null,
+						"level": {
+							"min": null,
+							"max": null
+						}
+					},
+					{
+						"_id": "N9oVAGBhwIhqyghY",
+						"uuid": null,
+						"level": {}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "spec",
+					"override": false,
+					"special": ""
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"type": ""
+					},
+					"affects": {
+						"choice": false,
+						"type": ""
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false,
+					"identifier": ""
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false,
+					"name": "",
+					"formula": ""
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [
+				{
+					"period": "sr",
+					"type": "recoverAll"
+				}
+			],
+			"max": "1"
+		},
+		"advancement": {},
+		"description": {
+			"value": "<p><em>Level 10 Infuser Feature</em></p><p>Your infused companions gain <strong>Resistance</strong> to damage corresponding to the element with which it is infused. When an infused companion takes damage of their infused type, you can take a Reaction to bolster its defences, giving the companion <strong>Immunity</strong> to that damage type until the start of your next turn, including against the triggering damage.</p><p>Once you use this Reaction, you can’t use it again until you finish a Short or Long Rest.</p>",
+			"chat": ""
+		},
+		"identifier": "primordial-shield",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"crewed": false,
+		"enchant": {},
+		"prerequisites": {
+			"items": [],
+			"repeatable": false,
+			"level": 10
+		},
+		"properties": [],
+		"requirements": "Infuser 10",
+		"type": {
+			"value": "class",
+			"subtype": ""
+		}
+	},
+	"effects": [
+		{
+			"name": "Cold Resistance",
+			"img": "icons/magic/defensive/barrier-shield-dome-pink.webp",
+			"system": {
+				"magical": false,
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.tSwMu0XlbumXBtB4",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "cold",
+						"phase": "initial",
+						"_id": "eMBKjiUTyIvPfWEI",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"rider": {
+					"statuses": []
+				}
+			},
+			"type": "base",
+			"_id": "yAuiQ6NKJpGFbCml",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": null,
+				"units": "seconds",
+				"expiry": null,
+				"expired": false
+			},
+			"description": "",
+			"origin": null,
+			"tint": "#ffffff",
+			"transfer": true,
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1795438126078,
+				"modifiedTime": 1795438201060,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!tSwMu0XlbumXBtB4.yAuiQ6NKJpGFbCml"
+		},
+		{
+			"name": "Acid Resistance",
+			"img": "icons/magic/defensive/barrier-shield-dome-pink.webp",
+			"system": {
+				"magical": false,
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.tSwMu0XlbumXBtB4",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "acid",
+						"phase": "initial",
+						"_id": "eMBKjiUTyIvPfWEI",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"rider": {
+					"statuses": []
+				}
+			},
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": null,
+				"units": "seconds",
+				"expiry": null,
+				"expired": false
+			},
+			"description": "",
+			"origin": null,
+			"tint": "#ffffff",
+			"transfer": true,
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1795438205794,
+				"modifiedTime": 1795438232137,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_id": "P0uvCrsQIp93w9g2",
+			"_key": "!items.effects!tSwMu0XlbumXBtB4.P0uvCrsQIp93w9g2"
+		},
+		{
+			"name": "Fire Resistance",
+			"img": "icons/magic/defensive/barrier-shield-dome-pink.webp",
+			"system": {
+				"magical": false,
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.tSwMu0XlbumXBtB4",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "fire",
+						"phase": "initial",
+						"_id": "eMBKjiUTyIvPfWEI",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"rider": {
+					"statuses": []
+				}
+			},
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": null,
+				"units": "seconds",
+				"expiry": null,
+				"expired": false
+			},
+			"description": "",
+			"origin": null,
+			"tint": "#ffffff",
+			"transfer": true,
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1795438207194,
+				"modifiedTime": 1795438253879,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_id": "wDbagjLykkiBxLl2",
+			"_key": "!items.effects!tSwMu0XlbumXBtB4.wDbagjLykkiBxLl2"
+		},
+		{
+			"name": "Lightning Resistance",
+			"img": "icons/magic/defensive/barrier-shield-dome-pink.webp",
+			"system": {
+				"magical": false,
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.tSwMu0XlbumXBtB4",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.traits.dr.value",
+						"type": "add",
+						"value": "lightning",
+						"phase": "initial",
+						"_id": "eMBKjiUTyIvPfWEI",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"rider": {
+					"statuses": []
+				}
+			},
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": null,
+				"units": "seconds",
+				"expiry": null,
+				"expired": false
+			},
+			"description": "",
+			"origin": null,
+			"tint": "#ffffff",
+			"transfer": true,
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1795438208662,
+				"modifiedTime": 1795438268654,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_id": "5ZxBX4gJeKHVx4un",
+			"_key": "!items.effects!tSwMu0XlbumXBtB4.5ZxBX4gJeKHVx4un"
+		},
+		{
+			"name": "Lightning Immunity",
+			"img": "icons/magic/defensive/barrier-shield-dome-pink.webp",
+			"system": {
+				"magical": false,
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.tSwMu0XlbumXBtB4",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.traits.di.value",
+						"type": "add",
+						"value": "lightning",
+						"phase": "initial",
+						"_id": "eMBKjiUTyIvPfWEI",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"rider": {
+					"statuses": []
+				}
+			},
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": null,
+				"units": "seconds",
+				"expiry": "sourceStart",
+				"expired": false
+			},
+			"description": "",
+			"origin": null,
+			"tint": "#ffffff",
+			"transfer": true,
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1795438273391,
+				"modifiedTime": 1795438302456,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_id": "N9oVAGBhwIhqyghY",
+			"_key": "!items.effects!tSwMu0XlbumXBtB4.N9oVAGBhwIhqyghY"
+		},
+		{
+			"name": "Acid Immunity",
+			"img": "icons/magic/defensive/barrier-shield-dome-pink.webp",
+			"system": {
+				"magical": false,
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.tSwMu0XlbumXBtB4",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.traits.di.value",
+						"type": "add",
+						"value": "acid",
+						"phase": "initial",
+						"_id": "eMBKjiUTyIvPfWEI",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"rider": {
+					"statuses": []
+				}
+			},
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": null,
+				"units": "seconds",
+				"expiry": "sourceStart",
+				"expired": false
+			},
+			"description": "",
+			"origin": null,
+			"tint": "#ffffff",
+			"transfer": true,
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1795438308748,
+				"modifiedTime": 1795438321135,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_id": "WweuXf5CK2mJZjWp",
+			"_key": "!items.effects!tSwMu0XlbumXBtB4.WweuXf5CK2mJZjWp"
+		},
+		{
+			"name": "Cold Immunity",
+			"img": "icons/magic/defensive/barrier-shield-dome-pink.webp",
+			"system": {
+				"magical": false,
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.tSwMu0XlbumXBtB4",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.traits.di.value",
+						"type": "add",
+						"value": "cold",
+						"phase": "initial",
+						"_id": "eMBKjiUTyIvPfWEI",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"rider": {
+					"statuses": []
+				}
+			},
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": null,
+				"units": "seconds",
+				"expiry": "sourceStart",
+				"expired": false
+			},
+			"description": "",
+			"origin": null,
+			"tint": "#ffffff",
+			"transfer": true,
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1795438309780,
+				"modifiedTime": 1795438336686,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_id": "3wfd9tWKXPmDx3I5",
+			"_key": "!items.effects!tSwMu0XlbumXBtB4.3wfd9tWKXPmDx3I5"
+		},
+		{
+			"name": "Fire Immunity",
+			"img": "icons/magic/defensive/barrier-shield-dome-pink.webp",
+			"system": {
+				"magical": false,
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.tSwMu0XlbumXBtB4",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.traits.di.value",
+						"type": "add",
+						"value": "fire",
+						"phase": "initial",
+						"_id": "eMBKjiUTyIvPfWEI",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"rider": {
+					"statuses": []
+				}
+			},
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": null,
+				"units": "seconds",
+				"expiry": "sourceStart",
+				"expired": false
+			},
+			"description": "",
+			"origin": null,
+			"tint": "#ffffff",
+			"transfer": true,
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1795438310890,
+				"modifiedTime": 1795438348028,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_id": "4rmdB8PLRvspQFt1",
+			"_key": "!items.effects!tSwMu0XlbumXBtB4.4rmdB8PLRvspQFt1"
+		}
+	],
+	"sort": 0,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1794796393075,
+		"modifiedTime": 1795438427434,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!tSwMu0XlbumXBtB4"
+}

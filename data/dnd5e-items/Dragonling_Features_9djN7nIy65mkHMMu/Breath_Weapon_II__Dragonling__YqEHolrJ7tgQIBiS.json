@@ -1,0 +1,512 @@
+{
+	"folder": "9djN7nIy65mkHMMu",
+	"name": "Breath Weapon II (Dragonling)",
+	"type": "feat",
+	"_id": "YqEHolrJ7tgQIBiS",
+	"img": "icons/creatures/abilities/dragon-fire-breath-orange.webp",
+	"system": {
+		"activities": {
+			"yoxROcTGjHdQ2w4m": {
+				"type": "save",
+				"name": "Cone (9d6)",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": [
+						{
+							"type": "itemUses",
+							"value": "1",
+							"target": "Compendium.loot-tavern-tamer.dnd5e-items.Item.axNKclT2DDhOhKVM",
+							"scaling": {}
+						}
+					]
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false,
+					"special": ""
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"count": "",
+						"type": "cone",
+						"size": "30"
+					},
+					"affects": {
+						"choice": false,
+						"count": "",
+						"type": "creature",
+						"special": ""
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false,
+					"identifier": ""
+				},
+				"damage": {
+					"onSave": "half",
+					"parts": [
+						{
+							"custom": {
+								"enabled": false,
+								"formula": ""
+							},
+							"number": 9,
+							"denomination": 6,
+							"bonus": "",
+							"modifiers": [],
+							"types": [
+								"piercing",
+								"acid",
+								"cold",
+								"fire",
+								"lightning"
+							],
+							"scaling": {
+								"number": 1
+							}
+						}
+					]
+				},
+				"save": {
+					"ability": [
+						"dex"
+					],
+					"dc": {
+						"calculation": "",
+						"formula": "9 + @abilities.con.mod + @prof"
+					},
+					"visible": true,
+					"bonus": ""
+				},
+				"_id": "yoxROcTGjHdQ2w4m"
+			},
+			"1N3MONRONmZ9qbUH": {
+				"type": "save",
+				"name": "Cone (12d6)",
+				"img": "",
+				"sort": 100000,
+				"activation": {
+					"type": "action",
+					"override": false,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": [
+						{
+							"type": "itemUses",
+							"value": "1",
+							"target": "Compendium.loot-tavern-tamer.dnd5e-items.Item.axNKclT2DDhOhKVM",
+							"scaling": {}
+						}
+					]
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false,
+					"special": ""
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"count": "",
+						"type": "cone",
+						"size": "30"
+					},
+					"affects": {
+						"choice": false,
+						"count": "",
+						"type": "creature",
+						"special": ""
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false,
+					"identifier": ""
+				},
+				"damage": {
+					"onSave": "half",
+					"parts": [
+						{
+							"custom": {
+								"enabled": false,
+								"formula": ""
+							},
+							"number": 12,
+							"denomination": 6,
+							"bonus": "",
+							"modifiers": [],
+							"types": [
+								"piercing",
+								"acid",
+								"cold",
+								"fire",
+								"lightning"
+							],
+							"scaling": {
+								"number": 1
+							}
+						}
+					]
+				},
+				"save": {
+					"ability": [
+						"dex"
+					],
+					"dc": {
+						"calculation": "",
+						"formula": "9 + @abilities.con.mod + @prof"
+					},
+					"visible": true,
+					"bonus": ""
+				},
+				"_id": "1N3MONRONmZ9qbUH"
+			},
+			"h0OELmeUCIV4PLGC": {
+				"type": "save",
+				"name": "Line (9d6)",
+				"img": "",
+				"sort": 200000,
+				"activation": {
+					"type": "action",
+					"override": false,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": [
+						{
+							"type": "itemUses",
+							"value": "1",
+							"target": "Compendium.loot-tavern-tamer.dnd5e-items.Item.axNKclT2DDhOhKVM",
+							"scaling": {}
+						}
+					]
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false,
+					"special": ""
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"count": "",
+						"type": "line",
+						"size": "90",
+						"width": "5"
+					},
+					"affects": {
+						"choice": false,
+						"count": "",
+						"type": "creature",
+						"special": ""
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false,
+					"identifier": ""
+				},
+				"damage": {
+					"onSave": "half",
+					"parts": [
+						{
+							"custom": {
+								"enabled": false,
+								"formula": ""
+							},
+							"number": 9,
+							"denomination": 6,
+							"bonus": "",
+							"modifiers": [],
+							"types": [
+								"piercing",
+								"acid",
+								"cold",
+								"fire",
+								"lightning"
+							],
+							"scaling": {
+								"number": 1
+							}
+						}
+					]
+				},
+				"save": {
+					"ability": [
+						"dex"
+					],
+					"dc": {
+						"calculation": "",
+						"formula": "9 + @abilities.con.mod + @prof"
+					},
+					"visible": true,
+					"bonus": ""
+				},
+				"_id": "h0OELmeUCIV4PLGC"
+			},
+			"MT2aeRgKSolMSURt": {
+				"type": "save",
+				"name": "Line (12d6)",
+				"img": "",
+				"sort": 300000,
+				"activation": {
+					"type": "action",
+					"override": false,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": [
+						{
+							"type": "itemUses",
+							"value": "1",
+							"target": "Compendium.loot-tavern-tamer.dnd5e-items.Item.axNKclT2DDhOhKVM",
+							"scaling": {}
+						}
+					]
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false,
+					"special": ""
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"count": "",
+						"type": "line",
+						"size": "90",
+						"width": "5"
+					},
+					"affects": {
+						"choice": false,
+						"count": "",
+						"type": "creature",
+						"special": ""
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false,
+					"identifier": ""
+				},
+				"damage": {
+					"onSave": "half",
+					"parts": [
+						{
+							"custom": {
+								"enabled": false,
+								"formula": ""
+							},
+							"number": 12,
+							"denomination": 6,
+							"bonus": "",
+							"modifiers": [],
+							"types": [
+								"piercing",
+								"acid",
+								"cold",
+								"fire",
+								"lightning"
+							],
+							"scaling": {
+								"number": 1
+							}
+						}
+					]
+				},
+				"save": {
+					"ability": [
+						"dex"
+					],
+					"dc": {
+						"calculation": "",
+						"formula": "9 + @abilities.con.mod + @prof"
+					},
+					"visible": true,
+					"bonus": ""
+				},
+				"_id": "MT2aeRgKSolMSURt"
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"advancement": {},
+		"description": {
+			"value": "<p><em>Prerequisite: Level 13+ Tamer, Breath Weapon I</em></p><p><em>Type: Active (Action)</em></p><p>The damage of the dragonling’s Breath Weapon I action increases to 31 (<strong>9d6</strong>), and the size of the area increases to a <strong>30-foot Cone</strong> or a <strong>90-foot-long</strong>, <strong>5-foot-wide Line</strong>. In addition, the dragonling gains a <strong>+1 bonus</strong> to the <strong>save DC</strong> of this action.</p><p>Starting at Tamer level 17, the damage of this action increases to 42 (<strong>12d6</strong>).</p>",
+			"chat": ""
+		},
+		"identifier": "breath-weapon-ii-dragonling",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"crewed": false,
+		"enchant": {},
+		"prerequisites": {
+			"items": [],
+			"repeatable": false,
+			"level": null
+		},
+		"properties": [],
+		"requirements": "Tamer 13, Breath Weapon I",
+		"type": {
+			"value": "class",
+			"subtype": ""
+		}
+	},
+	"effects": [],
+	"sort": 1000000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1795439433513,
+		"modifiedTime": 1795440195362,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!YqEHolrJ7tgQIBiS"
+}

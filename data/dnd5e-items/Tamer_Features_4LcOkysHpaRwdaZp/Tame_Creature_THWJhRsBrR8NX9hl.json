@@ -1,0 +1,57 @@
+{
+	"folder": "4LcOkysHpaRwdaZp",
+	"name": "Tame Creature",
+	"type": "feat",
+	"_id": "THWJhRsBrR8NX9hl",
+	"img": "icons/magic/control/debuff-chains-shackles-movement-blue.webp",
+	"system": {
+		"activities": {},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"advancement": {},
+		"description": {
+			"value": "<p><em>Level 1 Tamer Feature</em></p><p>One way to defeat deadly foes: have deadlier friends. You can use an empty vessel to tame a Small or smaller creature with a Challenge Rating of <strong>1/2 or lower</strong>. The size and Challenge Rating of creatures you can tame, as well as the maximum number of creatures you can have tamed at once increases as you gain Tamer levels, as shown in the Tamer Companion Summary table.</p><p><em><strong>Vessel.</strong></em> To tame a companion, you must first prepare a vessel using special inks, gems, or other materials whose value in Gold Pieces is at least equal to one hundred times the maximum CR of creature the vessel can hold. Preparing the vessel takes 8 hours, which need not be uninterrupted.</p><blockquote><h4><strong>Vessels and Cost</strong></h4><p>To capture a CR 1/2 creature, you need a vessel worth 50 GP or more. However, if you try to use a vessel worth 50 GP to capture a CR 1 creature, the creature automatically succeeds on its saving throw, and the vessel can be recovered. You can break down an empty vessel into the components to craft a new one as part of the vessel preparation process. Doing so recoups the entire value of the previous vessel.</p></blockquote><p>If a companion is released and its vessel isn’t destroyed, the vessel can be used to tame a new creature.</p><p><em><strong>Taming a Creature.</strong></em> As an action, you can throw an empty vessel at a creature you can see within <strong>30 feet</strong> of yourself. The target must succeed on a <strong>Charisma saving throw</strong> against your <strong>spell save DC</strong> or be trapped inside the vessel. A creature automatically succeeds on this save if:</p><ul><li><p>Taming it would put you above your maximum number of bonded companions (see the Tamer Companion Summary table).</p></li><li><p>It is a Giant, Humanoid, or swarm.</p></li><li><p>It is another Tamer’s companion.</p></li><li><p>It is larger than your maximum companion size (use a creature’s unaltered size if it is under the influence of a size-changing effect, such as the Enlarge/Reduce spell).</p></li><li><p>It has a higher CR than your maximum companion CR (use a creature’s unaltered CR if it has a trait that would alter its CR, such as a Mythic Form).</p></li><li><p>It has a higher CR than what the vessel can hold.</p></li><li><p>It isn’t Bloodied.</p></li></ul><p>If a creature doesn’t automatically succeed on its saving throw, and it has fewer than 10 Hit Points or one-quarter of its Hit Points remaining, it automatically fails its save against being tamed. A creature that fails the save enters the vessel and becomes your companion when you next finish a Long Rest, whereupon it gains the benefits of a Long Rest.</p><p><em><strong>Becoming a Companion.</strong></em> When a creature becomes a Tamer’s companion, its Hit Point maximum becomes equal to the average of its Hit Dice, as indicated in its stat block; it loses the ability to cast spells; and it loses the following traits from its stat block:</p><ul><li><p>Any trait or effect that restores Hit Points and doesn’t have a limited number of uses (such as a Troll’s Regeneration trait)</p></li><li><p>Any effect that revives the creature after death (such as a Pit Fiend’s Diabolical Restoration trait)</p></li><li><p>Any trait or effect that resets the creature’s Hit Points after being reduced to 0 Hit Points (such as the Koboldzilla’s Apotheosis* trait)</p></li><li><p>The Legendary Resistance trait and any Legendary Action options</p></li><li><p>Any Lair Actions and Regional Effects</p></li><li><p>Any effect that summons a creature with a stat block (such as a Wraith’s Create Specter action or an Ochre Jelly’s Split Reaction) or takes control of another creature's body (such as a Ghost's Possession action)</p></li></ul><p><sup>*Found in Heliana’s Guide to Monster Hunting</sup></p><blockquote><h4><strong>Optional Rule: Non-Combat Taming</strong></h4><p>If a player’s Tamer character impresses a celestial with an especially noble act or rears a creature from an egg, that creature might be willing to become that Tamer’s companion. If so, feel free to ignore the usual rules regarding saving throws on taming and let the beautiful story of companionship unfold!</p></blockquote><blockquote><h4><strong>Powerful Companion Abilities</strong></h4><p>Some monster features are very powerful and aren’t designed for use by players. The two most common are recharge actions and perpetually active abilities. You can help make a companion more balanced by changing these features slightly. It’s advised to approach this on a case-by-case basis, as each action is different, and some might not require changing.</p><p><strong>Recharge Abilities.</strong> Some parts of a stat block have limited usage indicated by the notation “(Recharge X–Y)”. This means that after a creature uses that stat block part, it can’t use it again until it has recharged. At the start of the creature’s turn, you roll <strong>1d6</strong>, and if the result is within the number range given in the notation, the part recharges. Class features don’t recharge in this way, in part because they add a lot of randomness to the game. Instead of using this recharge mechanic, you can simply change any stat block part with a recharge to one of the following:</p><table><thead><tr><td><p>Recharge Condition</p></td><td><p>Companion Recharge</p></td></tr></thead><tbody><tr><td><p>Recharge 4-6</p></td><td><p>Recharges after <strong>1 minute</strong></p></td></tr><tr><td><p>Recharge 5-6</p></td><td><p>Recharges after <strong>10 minutes</strong></p></td></tr><tr><td><p>Recharge 6</p></td><td><p>Recharge after the Tamer finishes a Short or Long Rest</p></td></tr></tbody></table><p><strong>Perpetually Active Abilities.</strong> Some abilities, like a Cockatrice’s Petrifying Bite, which requires no resources and has the power of a level 6 spell, have the potential to become overpowered and repetitive. To balance this, you can add the following sentence at the end of the ability’s description:</p><p>Success: The target is <strong>Immune</strong> to this creature's ability for <strong>24 hours</strong>.</p><p>Work with your GM to find a balanced solution for your game.</p></blockquote><blockquote><h4><strong>Taming Humanoid-Adjacent Creatures</strong></h4><p>Some creatures, such as Azers and Hags, may not be categorized as Humanoids or Giants, but are still sapient creatures capable of developing culture and community. In addition, the introduction of the 2024 version of the rules led to several other creatures previously classified as Humanoids, such as Goblins and Kobolds, to be reclassified under different creature types as well.</p><p>As a Tamer, it may be possible to tame these creatures by the rules, but doing so opens up a series of ethical questions many tables would rather avoid. We recommend restricting Tamers from taming any creature that fits that description, at the GM's discretion.</p><p></p></blockquote>",
+			"chat": "<p><em>Level 1 Tamer Feature</em></p><p>One way to defeat deadly foes: have deadlier friends. You can use an empty vessel to tame a Small or smaller creature with a Challenge Rating of <strong>1/2 or lower</strong>. The size and Challenge Rating of creatures you can tame, as well as the maximum number of creatures you can have tamed at once increases as you gain Tamer levels, as shown in the Tamer Companion Summary table.</p>"
+		},
+		"identifier": "tame-creature",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"crewed": false,
+		"enchant": {},
+		"prerequisites": {
+			"items": [],
+			"repeatable": false,
+			"level": 1
+		},
+		"properties": [],
+		"requirements": "Tamer 1",
+		"type": {
+			"value": "class",
+			"subtype": ""
+		}
+	},
+	"effects": [],
+	"sort": 0,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1794793736215,
+		"modifiedTime": 1795408878980,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!THWJhRsBrR8NX9hl"
+}

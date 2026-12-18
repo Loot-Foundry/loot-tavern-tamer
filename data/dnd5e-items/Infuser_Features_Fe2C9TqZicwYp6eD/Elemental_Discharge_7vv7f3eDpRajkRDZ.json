@@ -1,0 +1,593 @@
+{
+	"folder": "Fe2C9TqZicwYp6eD",
+	"name": "Elemental Discharge",
+	"type": "feat",
+	"_id": "7vv7f3eDpRajkRDZ",
+	"img": "icons/magic/fire/projectile-embers-orange.webp",
+	"system": {
+		"activities": {
+			"CMnyZndLc5DFFKUK": {
+				"type": "save",
+				"name": "Caustic Mist",
+				"_id": "CMnyZndLc5DFFKUK",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": [
+						{
+							"type": "itemUses",
+							"value": "1",
+							"scaling": {}
+						}
+					]
+				},
+				"description": {
+					"value": "<p>Your companion disperses an acidic vapour in a <strong>20-foot Cube</strong> originating from it. The vapour lasts for <strong>1 minute</strong> or until strong wind (such as the one created by <em>Gust of Wind</em>) disperses it. Each creature other than the companion that starts its turn in the area makes a <strong>Constitution saving throw</strong>, taking <strong>4d4</strong> Acid damage on a failed save or half as much damage on a successful one.</p>",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "minute",
+					"expiry": null,
+					"concentration": false,
+					"override": false,
+					"value": "1"
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "spec",
+					"override": false,
+					"special": ""
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"type": "cube",
+						"size": "20",
+						"count": ""
+					},
+					"affects": {
+						"choice": false,
+						"type": "creature",
+						"count": "",
+						"special": ""
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false,
+					"identifier": ""
+				},
+				"damage": {
+					"onSave": "half",
+					"parts": [
+						{
+							"custom": {
+								"enabled": false,
+								"formula": ""
+							},
+							"number": 4,
+							"denomination": 4,
+							"bonus": "",
+							"modifiers": [],
+							"types": [
+								"acid"
+							],
+							"scaling": {
+								"number": 1
+							}
+						}
+					]
+				},
+				"save": {
+					"ability": [
+						"con"
+					],
+					"dc": {
+						"calculation": "spellcasting",
+						"formula": ""
+					},
+					"visible": true,
+					"bonus": ""
+				}
+			},
+			"zJ3FChfwM34nx26o": {
+				"type": "save",
+				"name": "Snap Freeze",
+				"img": "",
+				"sort": 100000,
+				"activation": {
+					"type": "action",
+					"override": false,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": [
+						{
+							"type": "itemUses",
+							"value": "1",
+							"scaling": {}
+						}
+					]
+				},
+				"description": {
+					"value": "<p>Your companion absorbs the heat in a <strong>10-foot Emanation</strong> originating from it. Each creature in the area makes a <strong>Constitution saving throw</strong>. On a failed save, a creature takes <strong>4d8</strong> Cold damage and its Speed is halved until the end of its next turn. On a successful save, it takes half as much damage only.</p>",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "O6JtjLCLmbNaX4uj",
+						"uuid": null,
+						"level": {},
+						"onSave": false
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "spec",
+					"override": false,
+					"special": ""
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"type": "radius",
+						"size": "10",
+						"count": ""
+					},
+					"affects": {
+						"choice": false,
+						"type": "creature",
+						"count": "",
+						"special": ""
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false,
+					"identifier": ""
+				},
+				"damage": {
+					"onSave": "half",
+					"parts": [
+						{
+							"custom": {
+								"enabled": false,
+								"formula": ""
+							},
+							"number": 4,
+							"denomination": 8,
+							"bonus": "",
+							"modifiers": [],
+							"types": [
+								"cold"
+							],
+							"scaling": {
+								"number": 1
+							}
+						}
+					]
+				},
+				"save": {
+					"ability": [
+						"con"
+					],
+					"dc": {
+						"calculation": "spellcasting",
+						"formula": ""
+					},
+					"visible": true,
+					"bonus": ""
+				},
+				"_id": "zJ3FChfwM34nx26o"
+			},
+			"uLhyMhf7J8dtlRfl": {
+				"type": "save",
+				"name": "Flametongue",
+				"img": "",
+				"sort": 200000,
+				"activation": {
+					"type": "action",
+					"override": false,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": [
+						{
+							"type": "itemUses",
+							"value": "1",
+							"scaling": {}
+						}
+					]
+				},
+				"description": {
+					"value": "<p>Your companion unleashes a raging inferno in a <strong>30-foot Cone</strong>. Each creature in the area makes a <strong>Dexterity saving throw</strong>, taking <strong>6d6</strong> Fire damage on a failed save or half as much damage on a successful one. Flammable objects in the area that aren’t being worn or carried start Burning.</p>",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "spec",
+					"override": false,
+					"special": ""
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"type": "cone",
+						"size": "30",
+						"count": ""
+					},
+					"affects": {
+						"choice": false,
+						"type": "creature",
+						"count": "",
+						"special": ""
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false,
+					"identifier": ""
+				},
+				"damage": {
+					"onSave": "half",
+					"parts": [
+						{
+							"custom": {
+								"enabled": false,
+								"formula": ""
+							},
+							"number": 6,
+							"denomination": 6,
+							"bonus": "",
+							"modifiers": [],
+							"types": [
+								"fire"
+							],
+							"scaling": {
+								"number": 1
+							}
+						}
+					]
+				},
+				"save": {
+					"ability": [
+						"dex"
+					],
+					"dc": {
+						"calculation": "spellcasting",
+						"formula": ""
+					},
+					"visible": true,
+					"bonus": ""
+				},
+				"_id": "uLhyMhf7J8dtlRfl"
+			},
+			"OG9m9oa5ODbbUxEz": {
+				"type": "save",
+				"name": "Sparkstep",
+				"img": "",
+				"sort": 300000,
+				"activation": {
+					"type": "action",
+					"override": false,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": [
+						{
+							"type": "itemUses",
+							"value": "1",
+							"scaling": {}
+						}
+					]
+				},
+				"description": {
+					"value": "<p>Your companion discharges lightning in a <strong>10-foot Emanation</strong> originating from it. Each creature in the area makes a <strong>Dexterity saving throw</strong>. On a failed save, a creature takes <strong>4d6</strong> Lightning damage and can't take Reactions until the start of its next turn. On a successful save, it takes half as much damage only. The companion can then fly up to <strong>30 feet</strong> as part of this action.</p>",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "spec",
+					"override": false,
+					"special": ""
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"type": "radius",
+						"size": "10",
+						"count": ""
+					},
+					"affects": {
+						"choice": false,
+						"type": "creature",
+						"count": "",
+						"special": ""
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false,
+					"identifier": ""
+				},
+				"damage": {
+					"onSave": "half",
+					"parts": [
+						{
+							"custom": {
+								"enabled": false,
+								"formula": ""
+							},
+							"number": 4,
+							"denomination": 6,
+							"bonus": "",
+							"modifiers": [],
+							"types": [
+								"lightning"
+							],
+							"scaling": {
+								"number": 1
+							}
+						}
+					]
+				},
+				"save": {
+					"ability": [
+						"dex"
+					],
+					"dc": {
+						"calculation": "spellcasting",
+						"formula": ""
+					},
+					"visible": true,
+					"bonus": ""
+				},
+				"_id": "OG9m9oa5ODbbUxEz"
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [
+				{
+					"period": "sr",
+					"type": "recoverAll"
+				},
+				{
+					"period": "lr",
+					"type": "recoverAll"
+				}
+			],
+			"max": "@scale.elemental-discharge.elemental-discharge-uses"
+		},
+		"advancement": {
+			"EVF2HCbPY47KZn5D": {
+				"type": "ScaleValue",
+				"title": "Elemental Discharge Uses",
+				"_id": "EVF2HCbPY47KZn5D",
+				"configuration": {
+					"identifier": "",
+					"type": "number",
+					"distance": {
+						"units": ""
+					},
+					"scale": {
+						"0": {
+							"value": 1
+						},
+						"18": {
+							"value": 2
+						}
+					}
+				},
+				"flags": {},
+				"value": {},
+				"hint": ""
+			}
+		},
+		"description": {
+			"value": "<p>Your infused companions gain the ability to unleash a torrent of elemental energy in a devastating blow. When you infuse a companion with an element at the end of a Long Rest, it gains the following action option corresponding to the infused element. The DC for the saving throw equals your <strong>spell save DC</strong>. The actions are listed below:</p><p><strong>Acid: Caustic Mist.</strong> Your companion disperses an acidic vapour in a <strong>20-foot Cube</strong> originating from it. The vapour lasts for <strong>1 minute</strong> or until strong wind (such as the one created by <em>Gust of Wind</em>) disperses it. Each creature other than the companion that starts its turn in the area makes a <strong>Constitution saving throw</strong>, taking <strong>4d4</strong> Acid damage on a failed save or half as much damage on a successful one.</p><p><strong>Cold: Snap Freeze.</strong> Your companion absorbs the heat in a <strong>10-foot Emanation</strong> originating from it. Each creature in the area makes a <strong>Constitution saving throw</strong>. On a failed save, a creature takes <strong>4d8</strong> Cold damage and its Speed is halved until the end of its next turn. On a successful save, it takes half as much damage only.</p><p><strong>Fire: Flametongue.</strong> Your companion unleashes a raging inferno in a <strong>30-foot Cone</strong>. Each creature in the area makes a <strong>Dexterity saving throw</strong>, taking <strong>6d6</strong> Fire damage on a failed save or half as much damage on a successful one. Flammable objects in the area that aren’t being worn or carried start Burning.</p><p><strong>Lightning: Sparkstep.</strong> Your companion discharges lightning in a <strong>10-foot Emanation</strong> originating from it. Each creature in the area makes a <strong>Dexterity saving throw</strong>. On a failed save, a creature takes <strong>4d6</strong> Lightning damage and can't take Reactions until the start of its next turn. On a successful save, it takes half as much damage only. The companion can then fly up to <strong>30 feet</strong> as part of this action.</p><p>Once a companion uses any of these actions, it can’t do so again until you finish a Short or Long Rest. Starting at Tamer level 18, a companion can use one of these actions twice before a rest.</p>",
+			"chat": ""
+		},
+		"identifier": "elemental-discharge",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"crewed": false,
+		"enchant": {},
+		"prerequisites": {
+			"items": [],
+			"repeatable": false,
+			"level": 7
+		},
+		"properties": [],
+		"requirements": "Infuser 7",
+		"type": {
+			"value": "class",
+			"subtype": ""
+		}
+	},
+	"effects": [
+		{
+			"name": "Snap Freeze",
+			"img": "icons/magic/fire/projectile-embers-orange.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.7vv7f3eDpRajkRDZ",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.attributes.movement.multiplier",
+						"type": "multiply",
+						"value": 0.5,
+						"phase": "initial",
+						"_id": "SqxHgAepsc6Dwje8",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "O6JtjLCLmbNaX4uj",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": null,
+				"units": "seconds",
+				"expiry": "targetEnd",
+				"expired": false
+			},
+			"description": "",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1795437888733,
+				"modifiedTime": 1795437937239,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!7vv7f3eDpRajkRDZ.O6JtjLCLmbNaX4uj"
+		}
+	],
+	"sort": 0,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.360",
+		"systemId": "dnd5e",
+		"systemVersion": "5.3.3",
+		"createdTime": 1794796377510,
+		"modifiedTime": 1797560759902,
+		"lastModifiedBy": "c1zpKo6Bp6VQ6YzU",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!7vv7f3eDpRajkRDZ"
+}

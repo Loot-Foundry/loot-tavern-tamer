@@ -1,0 +1,224 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Freezing Fog",
+	"type": "spell",
+	"_id": "YiwbT6e8rlQNXnud",
+	"img": "icons/magic/water/bubbles-air-water-light.webp",
+	"system": {
+		"activities": {
+			"n9uZzxgnxQ1DBo0N": {
+				"type": "utility",
+				"name": "",
+				"_id": "n9uZzxgnxQ1DBo0N",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [
+					{
+						"name": "Apply Wet Effect",
+						"_id": "uGdKqQLw0qsx0afl",
+						"type": "applyActiveEffect",
+						"config": {
+							"effects": [
+								"Compendium.loot-tavern-tamer.dnd5e-items.Item.YiwbT6e8rlQNXnud.ActiveEffect.eqEBeKB7PuSt17hM"
+							],
+							"sizes": [],
+							"types": []
+						},
+						"level": {
+							"min": null,
+							"max": null
+						}
+					}
+				],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false,
+					"name": "",
+					"formula": ""
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Druid, Ranger, Sorcerer, Tamer, Wizard</p><p>You create a <strong>15-foot-radius Sphere</strong> of icy fog centred on a point within range. The Sphere is Heavily Obscured. It lasts for the duration or until a strong wind (such as the one created by Gust of Wind) disperses it. Whenever a creature enters the Sphere or starts its turn there, it becomes <strong>Wet</strong>. A Wet creature that takes Cold damage while in the area is <strong>&amp;reference[restrained]</strong> until the end of its next turn or until it takes Fire damage.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> The fog’s radius increases by <strong>5 feet</strong> for each spell slot level above 2.</p>",
+			"chat": ""
+		},
+		"identifier": "freezing-fog",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "bonus",
+			"condition": ""
+		},
+		"duration": {
+			"units": "minute",
+			"expiry": null,
+			"value": "1"
+		},
+		"level": 2,
+		"materials": {
+			"value": "",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"concentration"
+		],
+		"range": {
+			"units": "ft",
+			"special": "",
+			"value": "60"
+		},
+		"school": "con",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": "sphere",
+				"size": "15",
+				"count": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "creature",
+				"count": "",
+				"special": ""
+			}
+		}
+	},
+	"effects": [
+		{
+			"name": "Wet",
+			"img": "icons/magic/water/bubbles-air-water-light.webp",
+			"system": {
+				"magical": true,
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.YiwbT6e8rlQNXnud",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [],
+				"conditions": "{}",
+				"rider": {
+					"statuses": []
+				}
+			},
+			"type": "base",
+			"_id": "eqEBeKB7PuSt17hM",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": null,
+				"units": "seconds",
+				"expiry": null,
+				"expired": false
+			},
+			"description": "<p>A Wet creature that takes Cold damage while in the area is <strong>&amp;reference[restrained]</strong> until the end of its next turn or until it takes Fire damage.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"transfer": true,
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797108936923,
+				"modifiedTime": 1797109010113,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!YiwbT6e8rlQNXnud.eqEBeKB7PuSt17hM"
+		}
+	],
+	"sort": 3400000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654081146,
+		"modifiedTime": 1797223796939,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!YiwbT6e8rlQNXnud"
+}

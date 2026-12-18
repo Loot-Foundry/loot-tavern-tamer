@@ -1,0 +1,160 @@
+{
+	"folder": "4LcOkysHpaRwdaZp",
+	"name": "Soul Bond",
+	"type": "feat",
+	"_id": "A2Wr3BurQnSfYaXM",
+	"img": "icons/magic/control/energy-stream-link-blue.webp",
+	"system": {
+		"activities": {
+			"He9d95TjuNSFsAZG": {
+				"type": "heal",
+				"name": "",
+				"_id": "He9d95TjuNSFsAZG",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "shortRest",
+					"override": false,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": true,
+						"max": ""
+					},
+					"spellSlot": true,
+					"targets": [
+						{
+							"type": "itemUses",
+							"value": "1",
+							"target": "",
+							"scaling": {
+								"mode": "amount",
+								"formula": "1"
+							}
+						}
+					]
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "spec",
+					"override": false,
+					"special": ""
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"type": ""
+					},
+					"affects": {
+						"choice": false,
+						"type": "creature",
+						"count": "",
+						"special": ""
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false,
+					"identifier": ""
+				},
+				"healing": {
+					"types": [
+						"healing"
+					],
+					"custom": {
+						"enabled": true,
+						"formula": "1"
+					},
+					"modifiers": [],
+					"scaling": {
+						"number": null,
+						"mode": "whole",
+						"formula": "+1"
+					},
+					"number": null,
+					"denomination": null,
+					"bonus": ""
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [
+				{
+					"period": "lr",
+					"type": "recoverAll"
+				}
+			],
+			"max": "@classes.tamer.levels*5"
+		},
+		"advancement": {},
+		"description": {
+			"value": "<p><em>Level 1 Tamer Feature</em></p><p>You have a pool of healing power that replenishes when you finish a Long Rest. With that pool, you can restore a total number of Hit Points equal to five times your Tamer level. Whenever you finish a Short Rest, you can draw power from the pool of healing to restore Hit Points to your companions, up to the maximum amount remaining in the pool.</p>",
+			"chat": ""
+		},
+		"identifier": "soul-bond",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"crewed": false,
+		"enchant": {},
+		"prerequisites": {
+			"items": [],
+			"repeatable": false,
+			"level": 1
+		},
+		"properties": [],
+		"requirements": "Tamer 1",
+		"type": {
+			"value": "class",
+			"subtype": ""
+		}
+	},
+	"effects": [],
+	"sort": 0,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1794793719615,
+		"modifiedTime": 1794797319334,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!A2Wr3BurQnSfYaXM"
+}

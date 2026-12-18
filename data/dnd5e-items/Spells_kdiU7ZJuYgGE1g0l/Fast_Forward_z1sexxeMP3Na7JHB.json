@@ -1,0 +1,83 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Fast Forward",
+	"type": "spell",
+	"_id": "z1sexxeMP3Na7JHB",
+	"img": "icons/commodities/tech/clock-watch-stopwatch.webp",
+	"system": {
+		"activities": {},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Bard, Ranger, Sorcerer, Tamer, Wizard</p><p>You briefly speed up time surrounding a creature you can see within range. The creature can immediately move up to its Speed without provoking Opportunity Attacks and regains its Reaction if it was expended.</p>",
+			"chat": ""
+		},
+		"identifier": "fast-forward",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "bonus",
+			"condition": ""
+		},
+		"duration": {
+			"units": "inst",
+			"expiry": null
+		},
+		"level": 2,
+		"materials": {
+			"value": "",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"somatic"
+		],
+		"range": {
+			"units": "ft",
+			"special": "",
+			"value": "60"
+		},
+		"school": "trs",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "creature",
+				"count": "1",
+				"special": ""
+			}
+		}
+	},
+	"effects": [],
+	"sort": 6000000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654072271,
+		"modifiedTime": 1797136039040,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!z1sexxeMP3Na7JHB"
+}

@@ -1,0 +1,161 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Switcheroo",
+	"type": "spell",
+	"_id": "tFGVdauk8VjgRD73",
+	"img": "icons/magic/movement/abstract-ribbons-red-orange.webp",
+	"system": {
+		"activities": {
+			"4Qro9RDddc4Y0AdE": {
+				"type": "save",
+				"name": "",
+				"_id": "4Qro9RDddc4Y0AdE",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"damage": {
+					"onSave": "half",
+					"parts": []
+				},
+				"save": {
+					"ability": [
+						"cha"
+					],
+					"dc": {
+						"calculation": "spellcasting",
+						"formula": ""
+					},
+					"visible": true,
+					"bonus": ""
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Bard, Cleric, Sorcerer, Tamer, Warlock, Wizard</p><p>You attempt to switch places with a Large or smaller creature you can see within range. The target must make a <strong>Charisma saving throw</strong>. On a failed save, it is teleported to your space, and you are teleported to the space the target previously occupied. The spell fails if there is not enough space to accommodate either of the teleporting creatures.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> The range increases by <strong>30 feet</strong> for each spell slot level above 3. The size of the creature to which you can switch places increases with a spell slot of level 6–8 (Huge or smaller) or 9 (any size).</p><blockquote><p><strong>2014 Switcheroo</strong></p><p>If you are using the 2014 version of the 5e rules, a creature can choose to fail its saving throw against the Switcheroo spell.</p></blockquote>",
+			"chat": ""
+		},
+		"identifier": "switcheroo",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "inst",
+			"expiry": null
+		},
+		"level": 3,
+		"materials": {
+			"value": "",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic"
+		],
+		"range": {
+			"units": "ft",
+			"special": "",
+			"value": "90"
+		},
+		"school": "trs",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "creature",
+				"count": "1",
+				"special": ""
+			}
+		}
+	},
+	"effects": [],
+	"sort": 5100000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654218000,
+		"modifiedTime": 1797222920316,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!tFGVdauk8VjgRD73"
+}

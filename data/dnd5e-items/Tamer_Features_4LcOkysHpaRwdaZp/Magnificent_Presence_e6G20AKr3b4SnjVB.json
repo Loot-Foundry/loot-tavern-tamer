@@ -1,0 +1,261 @@
+{
+	"folder": "4LcOkysHpaRwdaZp",
+	"name": "Magnificent Presence",
+	"type": "feat",
+	"_id": "e6G20AKr3b4SnjVB",
+	"img": "icons/magic/fire/projectile-fireball-red-yellow.webp",
+	"system": {
+		"activities": {
+			"r7TiUBQJ7j65WPUS": {
+				"type": "utility",
+				"name": "",
+				"_id": "r7TiUBQJ7j65WPUS",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": [
+						{
+							"type": "itemUses",
+							"value": "1",
+							"target": "",
+							"scaling": {}
+						}
+					]
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "minute",
+					"expiry": null,
+					"concentration": false,
+					"override": false,
+					"value": "1"
+				},
+				"effects": [
+					{
+						"_id": "8o3p7Lb7Mgw7FMAD",
+						"uuid": null,
+						"level": {
+							"min": null,
+							"max": null
+						}
+					},
+					{
+						"_id": "ShPwUy5kDRuvgkF8",
+						"uuid": null,
+						"level": {}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "ft",
+					"override": false,
+					"special": "",
+					"value": "100"
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"type": ""
+					},
+					"affects": {
+						"choice": false,
+						"type": "creature",
+						"count": "1",
+						"special": ""
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false,
+					"identifier": ""
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false,
+					"name": "",
+					"formula": ""
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [
+				{
+					"period": "lr",
+					"type": "recoverAll"
+				}
+			],
+			"max": "1"
+		},
+		"advancement": {},
+		"description": {
+			"value": "<p><em>Level 17 Tamer Feature</em></p><p>While your companion is within <strong>100 feet</strong> of you, you can order it to change its behaviour as part of the action or Bonus Action you use to command it. Choose either the Provoking Poise or Shrinking Violet behaviour. The companion gains the effects of the associated behaviour for <strong>1 minute</strong>.</p><p><strong>Provoking Poise.</strong> Your companion draws the attention of nearby creatures. The companion’s enemies within <strong>15 feet</strong> of the companion that can see it have Disadvantage on attack rolls against creatures other than your companion.</p><p><strong>Shrinking Violet.</strong> Your companion appears small and unassuming, making little noise. The companion’s enemies have <strong>Disadvantage</strong> on attack rolls against it if at least one of the companion’s allies is within <strong>15 feet</strong> of the enemy and the ally isn't Incapacitated.</p><p>Once you order a companion to change its behaviour in this way, you can’t order any companion to do so again until you finish a Long Rest.</p>",
+			"chat": ""
+		},
+		"identifier": "magnificent-presence",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"crewed": false,
+		"enchant": {},
+		"prerequisites": {
+			"items": [],
+			"repeatable": false,
+			"level": 17
+		},
+		"properties": [],
+		"requirements": "Tamer 17",
+		"type": {
+			"value": "class",
+			"subtype": ""
+		}
+	},
+	"effects": [
+		{
+			"name": "Provoking Poise",
+			"img": "icons/magic/fire/projectile-fireball-red-yellow.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.e6G20AKr3b4SnjVB",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "8o3p7Lb7Mgw7FMAD",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 60,
+				"units": "seconds",
+				"expiry": "turnEnd",
+				"expired": false
+			},
+			"description": "<p>Your companion draws the attention of nearby creatures. The companion’s enemies within <strong>15 feet</strong> of the companion that can see it have <strong>Disadvantage</strong> on attack rolls against creatures other than your companion.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1795410048730,
+				"modifiedTime": 1795410153199,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!e6G20AKr3b4SnjVB.8o3p7Lb7Mgw7FMAD"
+		},
+		{
+			"name": "Shrinking Violet",
+			"img": "icons/magic/fire/projectile-fireball-red-yellow.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.e6G20AKr3b4SnjVB",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 60,
+				"units": "seconds",
+				"expiry": "turnEnd",
+				"expired": false
+			},
+			"description": "<p>Your companion appears small and unassuming, making little noise. The companion’s enemies have <strong>Disadvantage</strong> on attack rolls against it if at least one of the companion’s allies is within <strong>15 feet</strong> of the enemy and the ally isn't Incapacitated.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1795410076636,
+				"modifiedTime": 1795410155651,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_id": "ShPwUy5kDRuvgkF8",
+			"_key": "!items.effects!e6G20AKr3b4SnjVB.ShPwUy5kDRuvgkF8"
+		}
+	],
+	"sort": 0,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1794796084265,
+		"modifiedTime": 1795410160581,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!e6G20AKr3b4SnjVB"
+}

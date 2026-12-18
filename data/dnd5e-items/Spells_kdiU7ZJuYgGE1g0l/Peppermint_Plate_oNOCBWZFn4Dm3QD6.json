@@ -1,0 +1,220 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Peppermint Plate",
+	"type": "spell",
+	"_id": "oNOCBWZFn4Dm3QD6",
+	"img": "icons/magic/defensive/barrier-shield-dome-deflect-teal.webp",
+	"system": {
+		"activities": {
+			"b9g5ak2xkVbjFokg": {
+				"type": "utility",
+				"name": "Cast",
+				"_id": "b9g5ak2xkVbjFokg",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "xHKyBOKs3wBrMg0V",
+						"uuid": null,
+						"level": {}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false,
+					"name": "",
+					"formula": ""
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Cleric, Paladin, Sorcerer, Tamer, Warlock, Wizard</p><p>A protective layer of hot, hard peppermint icing coats you. For the duration, you gain a <strong>+1 bonus</strong> to AC, and if a creature hits you with a melee attack, the creature takes <strong>1d4</strong> Fire damage. This damage can be dealt no more than once per turn.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> The damage increases by <strong>1d4</strong> for each spell slot level above 1.</p>",
+			"chat": ""
+		},
+		"identifier": "peppermint-plate",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "hour",
+			"expiry": null,
+			"value": "1"
+		},
+		"level": 1,
+		"materials": {
+			"value": "well-chewed peppermint chewing gum",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material",
+			"concentration"
+		],
+		"range": {
+			"units": "self",
+			"special": ""
+		},
+		"school": "abj",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "self"
+			}
+		}
+	},
+	"effects": [
+		{
+			"name": "Peppermint Plate",
+			"img": "icons/magic/defensive/barrier-shield-dome-deflect-teal.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.oNOCBWZFn4Dm3QD6",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.traits.ac.bonus",
+						"type": "add",
+						"value": 1,
+						"phase": "initial",
+						"_id": "dryjSvO8m1tkLvPl",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "xHKyBOKs3wBrMg0V",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 1,
+				"units": "seconds",
+				"expiry": "turnEnd",
+				"expired": false
+			},
+			"description": "<p>For the duration, you gain a <strong>+1 bonus</strong> to AC, and if a creature hits you with a melee attack, the creature takes <strong>1d4</strong> Fire damage. This damage can be dealt no more than once per turn.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797134833668,
+				"modifiedTime": 1797134883394,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!oNOCBWZFn4Dm3QD6.xHKyBOKs3wBrMg0V"
+		}
+	],
+	"sort": 4500000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654007155,
+		"modifiedTime": 1797136039039,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!oNOCBWZFn4Dm3QD6"
+}

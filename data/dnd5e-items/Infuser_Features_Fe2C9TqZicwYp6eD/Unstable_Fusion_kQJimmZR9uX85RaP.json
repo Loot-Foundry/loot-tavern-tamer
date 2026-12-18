@@ -1,0 +1,182 @@
+{
+	"folder": "Fe2C9TqZicwYp6eD",
+	"name": "Unstable Fusion",
+	"type": "feat",
+	"_id": "kQJimmZR9uX85RaP",
+	"img": "icons/magic/fire/beam-jet-stream-spiral-yellow.webp",
+	"system": {
+		"activities": {
+			"9N8WFtZKtob5GXHf": {
+				"type": "utility",
+				"name": "",
+				"_id": "9N8WFtZKtob5GXHf",
+				"img": null,
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "NVVTVWEiHjT466sV",
+						"uuid": null,
+						"level": {}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": []
+				},
+				"visibility": {
+					"level": {},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [
+				{
+					"period": "lr",
+					"type": "recoverAll"
+				}
+			],
+			"max": "1"
+		},
+		"advancement": {},
+		"description": {
+			"value": "<p><em>Level 14 Infuser Feature</em></p><p>Sometimes, more is better. As a Magic action, you can infuse one companion with a second element for <strong>1 minute</strong> or until the companion is recalled, choosing from the options in the Infuse feature. For the duration, the companion is considered to be infused with both elements for the Infuse, Elemental Discharge, and Primordial Shield features.</p><p>Once you use this feature, you can’t use it again until you finish a Long Rest.</p>",
+			"chat": ""
+		},
+		"identifier": "unstable-fusion",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"crewed": false,
+		"enchant": {},
+		"prerequisites": {
+			"items": [],
+			"repeatable": false,
+			"level": 14
+		},
+		"properties": [
+			"mgc"
+		],
+		"requirements": "Infuser 14",
+		"type": {
+			"value": "class",
+			"subtype": ""
+		}
+	},
+	"effects": [
+		{
+			"name": "Unstable Fusion",
+			"img": "icons/magic/fire/beam-jet-stream-spiral-yellow.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.kQJimmZR9uX85RaP",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "NVVTVWEiHjT466sV",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 60,
+				"units": "seconds",
+				"expiry": "turnStart",
+				"expired": false
+			},
+			"description": "<p>This companion is infused with a second element for <strong>1 minute</strong> or until recalled. It is considered infused with both elements for the Infuse, Elemental Discharge, and Primordial Shield features.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1795438529207,
+				"modifiedTime": 1795438588211,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!kQJimmZR9uX85RaP.NVVTVWEiHjT466sV"
+		}
+	],
+	"sort": 0,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1794796404354,
+		"modifiedTime": 1795438529221,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!kQJimmZR9uX85RaP"
+}

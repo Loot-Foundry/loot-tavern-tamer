@@ -1,0 +1,145 @@
+{
+	"folder": "9djN7nIy65mkHMMu",
+	"name": "Growth III (Dragonling)",
+	"type": "feat",
+	"_id": "RHvHVfrK670HEYSg",
+	"img": "icons/magic/symbols/star-solid-gold.webp",
+	"system": {
+		"activities": {},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"advancement": {},
+		"description": {
+			"value": "<p><em>Prerequisite: Level 13+ Tamer, Growth II</em></p><p><em>Type: Passive (Companion)</em></p><p>The dragonling’s size increases to Large, and its Hit Point Die size increases to a <strong>d10</strong> (its Hit Point maximum consequently increases by <strong>1</strong> for each of its Hit Point Dice). The damage die of its Bite attack increases to a <strong>d12</strong>.</p>",
+			"chat": ""
+		},
+		"identifier": "growth-iii",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"crewed": false,
+		"enchant": {},
+		"prerequisites": {
+			"items": [],
+			"repeatable": false,
+			"level": 13
+		},
+		"properties": [],
+		"requirements": "Tamer 13, Growth II",
+		"type": {
+			"value": "monster",
+			"subtype": ""
+		}
+	},
+	"effects": [
+		{
+			"name": "Growth III",
+			"img": "icons/magic/symbols/star-solid-gold.webp",
+			"system": {
+				"magical": false,
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.RHvHVfrK670HEYSg",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.traits.size",
+						"type": "override",
+						"value": "lg",
+						"phase": "initial",
+						"priority": null,
+						"_id": "UG12ISQNGN6J7zDz",
+						"conditions": "{}",
+						"replacement": ""
+					},
+					{
+						"key": "system.scale.bite.damage.faces",
+						"type": "upgrade",
+						"value": 12,
+						"phase": "initial",
+						"priority": null,
+						"_id": "rIwpl1WMMwcayeAd",
+						"conditions": "{}",
+						"replacement": ""
+					},
+					{
+						"key": "system.traits.hd.denomination",
+						"type": "upgrade",
+						"value": 10,
+						"phase": "initial",
+						"priority": null,
+						"_id": "8AfvIOBOy9JtCceD",
+						"conditions": "{}",
+						"replacement": ""
+					}
+				],
+				"conditions": "{}",
+				"rider": {
+					"statuses": []
+				}
+			},
+			"type": "base",
+			"_id": "Ifq7Yd0LFl9F72bo",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": null,
+				"units": "seconds",
+				"expiry": null,
+				"expired": false
+			},
+			"description": "",
+			"origin": null,
+			"tint": "#ffffff",
+			"transfer": true,
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {
+				"dnd5e": {
+					"riders": {
+						"statuses": []
+					}
+				}
+			},
+			"_stats": {
+				"coreVersion": "14.371",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.2",
+				"createdTime": 1795440085769,
+				"modifiedTime": 1797561564489,
+				"lastModifiedBy": "c1zpKo6Bp6VQ6YzU",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!RHvHVfrK670HEYSg.Ifq7Yd0LFl9F72bo"
+		}
+	],
+	"sort": 500000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1795439991058,
+		"modifiedTime": 1795440270990,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!RHvHVfrK670HEYSg"
+}

@@ -1,0 +1,119 @@
+{
+	"folder": "9djN7nIy65mkHMMu",
+	"name": "Harden II (Dragonling)",
+	"type": "feat",
+	"_id": "D0SNcKLlT4FUFLBf",
+	"img": "icons/magic/defensive/shield-barrier-flaming-diamond-blue.webp",
+	"system": {
+		"activities": {},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"advancement": {},
+		"description": {
+			"value": "<p><em>Prerequisite: Level 9+ Tamer, Harden I</em></p><p><em>Type: Passive (Companion)</em></p><p>The dragonling gains a <strong>+2 bonus</strong> to Armour Class while it isn’t wearing armour or wielding a Shield. This improvement is in addition to the bonus from Harden I.</p>",
+			"chat": ""
+		},
+		"identifier": "harden-dragonling",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"crewed": false,
+		"enchant": {},
+		"prerequisites": {
+			"items": [],
+			"repeatable": false,
+			"level": 9
+		},
+		"properties": [],
+		"requirements": "Tamer 9, Harden I",
+		"type": {
+			"value": "monster",
+			"subtype": ""
+		}
+	},
+	"effects": [
+		{
+			"name": "Harden II",
+			"img": "icons/magic/defensive/shield-barrier-flaming-diamond-blue.webp",
+			"system": {
+				"magical": false,
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.D0SNcKLlT4FUFLBf",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.attributes.ac.bonus",
+						"type": "add",
+						"value": 2,
+						"phase": "initial",
+						"_id": "otenikcgyWgZbX3z",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"rider": {
+					"statuses": []
+				}
+			},
+			"type": "base",
+			"_id": "MWoag8caGHutsKY2",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": null,
+				"units": "seconds",
+				"expiry": null,
+				"expired": false
+			},
+			"description": "",
+			"origin": null,
+			"tint": "#ffffff",
+			"transfer": true,
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1795440494898,
+				"modifiedTime": 1795440738554,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!D0SNcKLlT4FUFLBf.MWoag8caGHutsKY2"
+		}
+	],
+	"sort": 900000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1795439417663,
+		"modifiedTime": 1795440483086,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!D0SNcKLlT4FUFLBf"
+}

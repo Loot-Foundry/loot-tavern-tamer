@@ -1,0 +1,207 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Food Coma",
+	"type": "spell",
+	"_id": "5monkTqrtCekfYmb",
+	"img": "icons/consumables/food/cooked-drumstick-turkey-brown.webp",
+	"system": {
+		"activities": {
+			"y8jFAxwuWdoJ63kj": {
+				"type": "utility",
+				"name": "",
+				"_id": "y8jFAxwuWdoJ63kj",
+				"img": null,
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "l0n9X7uaKsJxg1YE",
+						"uuid": null,
+						"level": {}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": []
+				},
+				"visibility": {
+					"level": {},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Bard, Cleric, Druid, Paladin, Tamer</p><p>You crush a ruby into dust, sprinkling it over a turkey drumstick, which wafts with an alluring aroma. A willing creature that entirely consumes the meat of this drumstick falls asleep and is <strong>&amp;reference[unconscious]</strong> for <strong>1 hour</strong>, drowning out the sound of relatives asking whether they have a boyfriend yet or when they expect to have babies.</p><p>You can only be woken early by taking damage or by a Greater Restoration or Wish spell. At the end of the hour, you wake feeling refreshed and have all of your Hit Points restored. If you are woken prematurely, the spell ends with no effect and you are grumpy.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> You can enchant one additional turkey drumstick, and hence affect one additional creature, for each spell slot level above 3.</p>",
+			"chat": ""
+		},
+		"identifier": "food-coma",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "minute",
+			"condition": "",
+			"value": 1
+		},
+		"duration": {
+			"units": "hour",
+			"expiry": null,
+			"value": "1"
+		},
+		"level": 3,
+		"materials": {
+			"value": "a turkey drumstick and a cranberry-coloured ruby worth 50+ GP, both of which the spell consumes",
+			"consumed": true,
+			"cost": 50,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material",
+			"ritual"
+		],
+		"range": {
+			"units": "touch",
+			"special": ""
+		},
+		"school": "enc",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "willing",
+				"count": "1",
+				"special": ""
+			}
+		}
+	},
+	"effects": [
+		{
+			"name": "Food Coma",
+			"img": "icons/consumables/food/cooked-drumstick-turkey-brown.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.5monkTqrtCekfYmb",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "l0n9X7uaKsJxg1YE",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 1,
+				"units": "hours",
+				"expiry": "turnStart",
+				"expired": false
+			},
+			"description": "<p>A willing creature that entirely consumes the meat of this drumstick falls asleep and is <strong>&amp;reference[unconscious]</strong> for <strong>1 hour</strong>, drowning out the sound of relatives asking whether they have a boyfriend yet or when they expect to have babies.</p><p>You can only be woken early by taking damage or by a Greater Restoration or Wish spell. At the end of the hour, you wake feeling refreshed and have all of your Hit Points restored. If you are woken prematurely, the spell ends with no effect and you are grumpy.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [
+				"unconscious"
+			],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797108552637,
+				"modifiedTime": 1797108593861,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!5monkTqrtCekfYmb.l0n9X7uaKsJxg1YE"
+		}
+	],
+	"sort": 800000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654192842,
+		"modifiedTime": 1797136039035,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!5monkTqrtCekfYmb"
+}

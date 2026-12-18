@@ -1,0 +1,395 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Feverskin",
+	"type": "spell",
+	"_id": "K9J6fzGJLw6G67Ty",
+	"img": "icons/magic/fire/flame-burning-hand-purple.webp",
+	"system": {
+		"activities": {
+			"NpHVPfefOKEAvOh4": {
+				"type": "utility",
+				"name": "",
+				"_id": "NpHVPfefOKEAvOh4",
+				"img": null,
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "Xl9f6IV4QCrgsrLY",
+						"uuid": null,
+						"level": {}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": []
+				},
+				"visibility": {
+					"level": {},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false
+				}
+			},
+			"4DVV82G9BYSS7doe": {
+				"type": "heal",
+				"name": "",
+				"_id": "4DVV82G9BYSS7doe",
+				"img": "",
+				"sort": 100000,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": false,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"healing": {
+					"types": [
+						"temphp"
+					],
+					"custom": {
+						"enabled": false
+					},
+					"modifiers": [],
+					"scaling": {
+						"number": 1,
+						"mode": ""
+					},
+					"number": 2,
+					"denomination": 6,
+					"bonus": ""
+				}
+			},
+			"YcHCpjZMKmGhOYZo": {
+				"type": "attack",
+				"name": "",
+				"_id": "YcHCpjZMKmGhOYZo",
+				"img": "",
+				"sort": 200000,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": false,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": true
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "touch",
+					"override": true,
+					"special": ""
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"type": ""
+					},
+					"affects": {
+						"choice": false,
+						"type": "creature",
+						"count": "1",
+						"special": ""
+					},
+					"override": true,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"attack": {
+					"critical": {
+						"threshold": null
+					},
+					"flat": false,
+					"type": {
+						"value": "melee",
+						"classification": "spell"
+					},
+					"ability": "",
+					"bonus": ""
+				},
+				"damage": {
+					"critical": {
+						"bonus": ""
+					},
+					"includeBase": true,
+					"parts": [
+						{
+							"custom": {
+								"enabled": false,
+								"formula": ""
+							},
+							"number": 6,
+							"denomination": 6,
+							"bonus": "",
+							"modifiers": [],
+							"types": [
+								"fire"
+							],
+							"scaling": {
+								"mode": "whole",
+								"number": 1,
+								"formula": ""
+							}
+						}
+					]
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Cleric, Druid, Sorcerer, Tamer, Warlock, Wizard</p><p>You eat a chilli pepper, your metabolism increases, and your skin begins to burn to the touch. For the duration, your Speed increases by <strong>15 feet</strong>, and you gain <strong>2d6</strong> Temporary Hit Points at the start of each of your turns.</p><p>Additionally, when you cast the spell and as a Magic action on your later turns before the spell ends, you can make a <strong>melee spell attack</strong> against one creature within reach. On a hit, the target takes <strong>6d6</strong> Fire damage.</p><p><em><strong>Using a Higher-Level Spell Slot.</strong></em> The damage increases by <strong>1d6</strong> for each spell slot level above 5.</p>",
+			"chat": ""
+		},
+		"identifier": "feverskin",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "minute",
+			"expiry": "turnStart",
+			"value": "1"
+		},
+		"level": 1,
+		"materials": {
+			"value": "a red hot chili pepper, which the spell consumes",
+			"consumed": true,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material",
+			"concentration"
+		],
+		"range": {
+			"units": "self",
+			"special": ""
+		},
+		"school": "",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "self",
+				"special": ""
+			}
+		}
+	},
+	"effects": [
+		{
+			"name": "Feverskin",
+			"img": "icons/magic/fire/flame-burning-hand-purple.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.K9J6fzGJLw6G67Ty",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.attributes.movement.bonus",
+						"type": "add",
+						"value": 15,
+						"phase": "initial",
+						"_id": "WX15SGlJvTpZW56U",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					}
+				],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "Xl9f6IV4QCrgsrLY",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": 60,
+				"units": "seconds",
+				"expiry": "turnStart",
+				"expired": false
+			},
+			"description": "",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797107647166,
+				"modifiedTime": 1797107692209,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!K9J6fzGJLw6G67Ty.Xl9f6IV4QCrgsrLY"
+		}
+	],
+	"sort": 2600000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796654291791,
+		"modifiedTime": 1797223814713,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!K9J6fzGJLw6G67Ty"
+}

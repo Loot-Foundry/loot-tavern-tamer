@@ -1,0 +1,347 @@
+{
+	"folder": "4LcOkysHpaRwdaZp",
+	"name": "Malleable Presence",
+	"type": "feat",
+	"_id": "qSWR0ILNwOOmx4dk",
+	"img": "icons/magic/symbols/runes-star-orange-purple.webp",
+	"system": {
+		"activities": {
+			"SKrwyA0pNP0c9pwN": {
+				"type": "save",
+				"name": "",
+				"_id": "SKrwyA0pNP0c9pwN",
+				"img": "",
+				"sort": 200000,
+				"activation": {
+					"type": "action",
+					"override": false,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "XNmnsMIRi0CF40Q7",
+						"uuid": null,
+						"onSave": false,
+						"level": {
+							"min": null,
+							"max": null
+						}
+					},
+					{
+						"_id": "njsiz3O2JutB8XA9",
+						"uuid": null,
+						"onSave": false,
+						"level": {
+							"min": null,
+							"max": null
+						}
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "ft",
+					"override": false,
+					"special": "",
+					"value": "100"
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"type": ""
+					},
+					"affects": {
+						"choice": false,
+						"type": "creature",
+						"count": "",
+						"special": ""
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false,
+					"identifier": ""
+				},
+				"damage": {
+					"onSave": "half",
+					"parts": []
+				},
+				"save": {
+					"ability": [
+						"wis"
+					],
+					"dc": {
+						"calculation": "spellcasting",
+						"formula": ""
+					},
+					"visible": true,
+					"bonus": ""
+				}
+			},
+			"ZrQMAqckoQ9X6zhw": {
+				"type": "utility",
+				"name": "Activate",
+				"_id": "ZrQMAqckoQ9X6zhw",
+				"img": "",
+				"sort": 100000,
+				"activation": {
+					"type": "action",
+					"override": false,
+					"condition": ""
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": [
+						{
+							"type": "itemUses",
+							"value": "1",
+							"target": "",
+							"scaling": {}
+						}
+					]
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "minute",
+					"expiry": "turnEnd",
+					"concentration": false,
+					"override": false,
+					"value": "1"
+				},
+				"effects": [],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false,
+					"special": ""
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft",
+						"type": ""
+					},
+					"affects": {
+						"choice": false,
+						"type": "self"
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false,
+					"identifier": ""
+				},
+				"roll": {
+					"prompt": false,
+					"visible": false,
+					"name": "",
+					"formula": ""
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [
+				{
+					"period": "sr",
+					"type": "recoverAll"
+				}
+			],
+			"max": "1"
+		},
+		"advancement": {},
+		"description": {
+			"value": "<p><em>Level 5 Tamer Feature</em></p><p>While your companion is within <strong>100 feet</strong> of you, you can order it to change its behaviour towards one creature you can see as part of the action or Bonus Action you take to command it. Choose either the Aggressive or Cautious behaviour. At the start of each of the chosen creature’s turns for <strong>1 minute</strong>, it makes a <strong>Wisdom saving throw</strong> against your <strong>spell save DC</strong> if it is within <strong>30 feet</strong> of your companion and can see it. On a failed save, the creature suffers the effects of the chosen behaviour until the start of its next turn:</p><p><strong>Aggressive.</strong> The creature has <strong>Disadvantage</strong> on attack rolls against creatures other than your companion.</p><p><strong>Cautious.</strong> The creature has <strong>Disadvantage</strong> on attack rolls against your companion if at least one of the companion’s allies is within <strong>5 feet</strong> of the attacker and the ally isn't Incapacitated.</p><p>Once you order a companion to change its behaviour in this way, you can’t order any companion to do so again until you finish a Short or Long Rest.</p>",
+			"chat": ""
+		},
+		"identifier": "malleable-presence",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"crewed": false,
+		"enchant": {},
+		"prerequisites": {
+			"items": [],
+			"repeatable": false,
+			"level": 5
+		},
+		"properties": [],
+		"requirements": "Tamer 5",
+		"type": {
+			"value": "class",
+			"subtype": ""
+		}
+	},
+	"effects": [
+		{
+			"name": "Aggressive",
+			"img": "icons/magic/symbols/runes-star-orange-purple.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.qSWR0ILNwOOmx4dk",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "XNmnsMIRi0CF40Q7",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": null,
+				"units": "seconds",
+				"expiry": "targetStart",
+				"expired": false
+			},
+			"description": "<p>The creature has <strong>Disadvantage</strong> on attack rolls against creatures other than your companion until the start of its next turn.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1795409242362,
+				"modifiedTime": 1795409333780,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!qSWR0ILNwOOmx4dk.XNmnsMIRi0CF40Q7"
+		},
+		{
+			"name": "Cautious",
+			"img": "icons/magic/symbols/runes-star-orange-purple.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.qSWR0ILNwOOmx4dk",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "njsiz3O2JutB8XA9",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": null,
+				"units": "seconds",
+				"expiry": "targetStart",
+				"expired": false
+			},
+			"description": "<p>The creature has <strong>Disadvantage</strong> on attack rolls against your companion if at least one of the companion’s allies is within <strong>5 feet</strong> of the attacker and the ally isn't Incapacitated.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1795409246279,
+				"modifiedTime": 1795409413587,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!qSWR0ILNwOOmx4dk.njsiz3O2JutB8XA9"
+		}
+	],
+	"sort": 0,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1794795952799,
+		"modifiedTime": 1795409510193,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!qSWR0ILNwOOmx4dk"
+}

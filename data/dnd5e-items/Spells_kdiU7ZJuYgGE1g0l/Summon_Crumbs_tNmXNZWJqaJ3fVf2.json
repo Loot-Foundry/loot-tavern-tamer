@@ -1,0 +1,242 @@
+{
+	"folder": "kdiU7ZJuYgGE1g0l",
+	"name": "Summon Crumbs",
+	"type": "spell",
+	"_id": "tNmXNZWJqaJ3fVf2",
+	"img": "icons/consumables/food/bread-toast-tan.webp",
+	"system": {
+		"activities": {
+			"Ne9U3Cnx9uFbt6UK": {
+				"type": "save",
+				"name": "",
+				"_id": "Ne9U3Cnx9uFbt6UK",
+				"img": "",
+				"sort": 0,
+				"activation": {
+					"type": "action",
+					"override": false
+				},
+				"behaviors": [],
+				"consumption": {
+					"scaling": {
+						"allowed": false
+					},
+					"spellSlot": true,
+					"targets": []
+				},
+				"description": {
+					"value": "",
+					"chatFlavor": ""
+				},
+				"duration": {
+					"units": "inst",
+					"expiry": null,
+					"concentration": false,
+					"override": false
+				},
+				"effects": [
+					{
+						"_id": "4NAWPdMyA5koMGJI",
+						"uuid": null,
+						"level": {},
+						"onSave": false
+					}
+				],
+				"flags": {},
+				"range": {
+					"units": "self",
+					"override": false
+				},
+				"target": {
+					"template": {
+						"contiguous": false,
+						"stationary": false,
+						"units": "ft"
+					},
+					"affects": {
+						"choice": false
+					},
+					"override": false,
+					"prompt": true
+				},
+				"uses": {
+					"spent": 0,
+					"recovery": [],
+					"max": ""
+				},
+				"visibility": {
+					"level": {
+						"min": null,
+						"max": null
+					},
+					"requireAttunement": false,
+					"requireIdentification": false,
+					"requireMagic": false
+				},
+				"damage": {
+					"onSave": "none",
+					"parts": []
+				},
+				"save": {
+					"ability": [
+						"wis"
+					],
+					"dc": {
+						"calculation": "spellcasting",
+						"formula": ""
+					},
+					"visible": true,
+					"bonus": ""
+				}
+			}
+		},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"description": {
+			"value": "<p>Class: Bard, Sorcerer, Tamer, Wizard</p><p>You conjure some irritating crumbs in an inconvenient location within the garb of a creature you can see within range, such as inside its sock, down the front of its shirt, or in its hair. The creature must succeed on a <strong>Wisdom saving throw</strong> or be distracted until the start of your next turn. While distracted, the creature has <strong>Disadvantage</strong> on Wisdom (Insight and Perception) checks.</p><p><em><strong>Cantrip Upgrade.</strong></em> The number of creatures that you can simultaneously target with this spell increases by one when you reach levels 5 (two creatures), 11 (three creatures), and 17 (four creatures).</p>",
+			"chat": ""
+		},
+		"identifier": "summon-crumbs",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"activation": {
+			"type": "action",
+			"condition": ""
+		},
+		"duration": {
+			"units": "round",
+			"expiry": "sourceStart",
+			"value": "1"
+		},
+		"level": 0,
+		"materials": {
+			"value": "some stale bread",
+			"consumed": false,
+			"cost": 0,
+			"supply": 0
+		},
+		"method": "",
+		"prepared": 0,
+		"properties": [
+			"vocal",
+			"somatic",
+			"material"
+		],
+		"range": {
+			"units": "ft",
+			"special": "",
+			"value": "30"
+		},
+		"school": "con",
+		"target": {
+			"template": {
+				"contiguous": false,
+				"stationary": false,
+				"units": "ft",
+				"type": ""
+			},
+			"affects": {
+				"choice": false,
+				"type": "creature",
+				"count": "1",
+				"special": ""
+			}
+		}
+	},
+	"effects": [
+		{
+			"name": "Distracted",
+			"img": "icons/consumables/food/bread-toast-tan.webp",
+			"system": {
+				"origin": {
+					"item": "Compendium.loot-tavern-tamer.dnd5e-items.Item.tNmXNZWJqaJ3fVf2",
+					"actor": null,
+					"behavior": null,
+					"effect": null,
+					"message": null
+				},
+				"changes": [
+					{
+						"key": "system.skills.ins.roll.mode",
+						"type": "add",
+						"value": 1,
+						"phase": "initial",
+						"_id": "SOwzlObkx8TU6wMT",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null
+					},
+					{
+						"key": "system.skills.prc.roll.mode",
+						"type": "add",
+						"value": 1,
+						"phase": "initial",
+						"conditions": "{}",
+						"replacement": "",
+						"priority": null,
+						"_id": "QvDzs3IiJbYvh8ra"
+					}
+				],
+				"conditions": "{}",
+				"magical": false,
+				"rider": {
+					"statuses": []
+				}
+			},
+			"transfer": false,
+			"_id": "4NAWPdMyA5koMGJI",
+			"type": "base",
+			"disabled": false,
+			"start": null,
+			"duration": {
+				"value": null,
+				"units": "seconds",
+				"expiry": null,
+				"expired": false
+			},
+			"description": "<p>While distracted, the creature has <strong>Disadvantage</strong> on Wisdom (Insight and Perception) checks.</p>",
+			"origin": null,
+			"tint": "#ffffff",
+			"statuses": [],
+			"showIcon": 1,
+			"folder": null,
+			"sort": 0,
+			"flags": {},
+			"_stats": {
+				"coreVersion": "14.370",
+				"systemId": "dnd5e",
+				"systemVersion": "6.1.0",
+				"createdTime": 1797222644414,
+				"modifiedTime": 1797222734221,
+				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"compendiumSource": null,
+				"duplicateSource": null,
+				"exportSource": null
+			},
+			"_key": "!items.effects!tNmXNZWJqaJ3fVf2.4NAWPdMyA5koMGJI"
+		}
+	],
+	"sort": 5200000,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1796653881646,
+		"modifiedTime": 1797222644432,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!tNmXNZWJqaJ3fVf2"
+}

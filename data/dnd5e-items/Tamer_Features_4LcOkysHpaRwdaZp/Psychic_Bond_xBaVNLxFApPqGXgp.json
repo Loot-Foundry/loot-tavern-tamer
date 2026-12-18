@@ -1,0 +1,57 @@
+{
+	"folder": "4LcOkysHpaRwdaZp",
+	"name": "Psychic Bond",
+	"type": "feat",
+	"_id": "xBaVNLxFApPqGXgp",
+	"img": "icons/magic/unholy/beams-impact-pink.webp",
+	"system": {
+		"activities": {},
+		"uses": {
+			"spent": 0,
+			"recovery": [],
+			"max": ""
+		},
+		"advancement": {},
+		"description": {
+			"value": "<p><em>Level 2 Tamer Feature</em></p><p>While your companion is within <strong>100 feet</strong> of you, you and your companion can communicate with each other telepathically. Additionally, you can take a Magic action to see through your companion’s eyes and hear what it hears until the start of your next turn, gaining the benefits of any special senses it has.</p><p><em><strong>Spell Swap.</strong></em> While your companion is within <strong>100 feet</strong> of you and you are holding its vessel, you can cast any spells the companion could cast before becoming a companion, as well as any spells it becomes capable of casting using any spell slots you have of the appropriate level. In addition, when you cast a spell with a range of Self or Touch while within <strong>100 feet</strong> of your companion, you can choose for your companion to be the target of that spell.</p>",
+			"chat": ""
+		},
+		"identifier": "psychic-bond",
+		"source": {
+			"revision": 1,
+			"rules": "2024"
+		},
+		"crewed": false,
+		"enchant": {},
+		"prerequisites": {
+			"items": [],
+			"repeatable": false,
+			"level": 2
+		},
+		"properties": [],
+		"requirements": "Tamer 2",
+		"type": {
+			"value": "class",
+			"subtype": ""
+		}
+	},
+	"effects": [],
+	"sort": 0,
+	"ownership": {
+		"default": 0,
+		"SW0PYMy19TYRB2j2": 3
+	},
+	"flags": {},
+	"_stats": {
+		"coreVersion": "14.370",
+		"systemId": "dnd5e",
+		"systemVersion": "6.1.0",
+		"createdTime": 1794795924203,
+		"modifiedTime": 1795408866886,
+		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"compendiumSource": null,
+		"duplicateSource": null,
+		"exportSource": null
+	},
+	"_key": "!items!xBaVNLxFApPqGXgp"
+}
