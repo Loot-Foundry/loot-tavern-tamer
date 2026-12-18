@@ -1361,12 +1361,12 @@
 			},
 			"flags": {},
 			"_stats": {
-				"coreVersion": "14.370",
+				"coreVersion": "14.371",
 				"systemId": "dnd5e",
-				"systemVersion": "6.1.0",
+				"systemVersion": "6.1.2",
 				"createdTime": 1795439172502,
-				"modifiedTime": 1795439306168,
-				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"modifiedTime": 1797561426980,
+				"lastModifiedBy": "c1zpKo6Bp6VQ6YzU",
 				"compendiumSource": null,
 				"duplicateSource": null,
 				"exportSource": null

@@ -54,30 +54,30 @@
 						"type": "override",
 						"value": "lg",
 						"phase": "initial",
-						"_id": "lOOyCabO8dICLWha",
+						"priority": null,
+						"_id": "UG12ISQNGN6J7zDz",
 						"conditions": "{}",
-						"replacement": "",
-						"priority": null
+						"replacement": ""
 					},
 					{
 						"key": "system.scale.bite.damage.faces",
 						"type": "upgrade",
 						"value": 12,
 						"phase": "initial",
-						"_id": "0v09FmoAUWwmUxsR",
+						"priority": null,
+						"_id": "rIwpl1WMMwcayeAd",
 						"conditions": "{}",
-						"replacement": "",
-						"priority": null
+						"replacement": ""
 					},
 					{
 						"key": "system.traits.hd.denomination",
 						"type": "upgrade",
 						"value": 10,
 						"phase": "initial",
-						"_id": "lTRy9mQqY72Mz8mm",
+						"priority": null,
+						"_id": "8AfvIOBOy9JtCceD",
 						"conditions": "{}",
-						"replacement": "",
-						"priority": null
+						"replacement": ""
 					}
 				],
 				"conditions": "{}",
@@ -103,14 +103,20 @@
 			"showIcon": 1,
 			"folder": null,
 			"sort": 0,
-			"flags": {},
+			"flags": {
+				"dnd5e": {
+					"riders": {
+						"statuses": []
+					}
+				}
+			},
 			"_stats": {
-				"coreVersion": "14.370",
+				"coreVersion": "14.371",
 				"systemId": "dnd5e",
-				"systemVersion": "6.1.0",
+				"systemVersion": "6.1.2",
 				"createdTime": 1795440085769,
-				"modifiedTime": 1795440163589,
-				"lastModifiedBy": "SW0PYMy19TYRB2j2",
+				"modifiedTime": 1797561564489,
+				"lastModifiedBy": "c1zpKo6Bp6VQ6YzU",
 				"compendiumSource": null,
 				"duplicateSource": null,
 				"exportSource": null

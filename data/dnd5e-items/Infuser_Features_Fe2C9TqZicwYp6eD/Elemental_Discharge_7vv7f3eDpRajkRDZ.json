@@ -23,7 +23,13 @@
 						"allowed": false
 					},
 					"spellSlot": true,
-					"targets": []
+					"targets": [
+						{
+							"type": "itemUses",
+							"value": "1",
+							"scaling": {}
+						}
+					]
 				},
 				"description": {
 					"value": "<p>Your companion disperses an acidic vapour in a <strong>20-foot Cube</strong> originating from it. The vapour lasts for <strong>1 minute</strong> or until strong wind (such as the one created by <em>Gust of Wind</em>) disperses it. Each creature other than the companion that starts its turn in the area makes a <strong>Constitution saving throw</strong>, taking <strong>4d4</strong> Acid damage on a failed save or half as much damage on a successful one.</p>",
@@ -125,7 +131,13 @@
 						"allowed": false
 					},
 					"spellSlot": true,
-					"targets": []
+					"targets": [
+						{
+							"type": "itemUses",
+							"value": "1",
+							"scaling": {}
+						}
+					]
 				},
 				"description": {
 					"value": "<p>Your companion absorbs the heat in a <strong>10-foot Emanation</strong> originating from it. Each creature in the area makes a <strong>Constitution saving throw</strong>. On a failed save, a creature takes <strong>4d8</strong> Cold damage and its Speed is halved until the end of its next turn. On a successful save, it takes half as much damage only.</p>",
@@ -234,7 +246,13 @@
 						"allowed": false
 					},
 					"spellSlot": true,
-					"targets": []
+					"targets": [
+						{
+							"type": "itemUses",
+							"value": "1",
+							"scaling": {}
+						}
+					]
 				},
 				"description": {
 					"value": "<p>Your companion unleashes a raging inferno in a <strong>30-foot Cone</strong>. Each creature in the area makes a <strong>Dexterity saving throw</strong>, taking <strong>6d6</strong> Fire damage on a failed save or half as much damage on a successful one. Flammable objects in the area that aren’t being worn or carried start Burning.</p>",
@@ -336,7 +354,13 @@
 						"allowed": false
 					},
 					"spellSlot": true,
-					"targets": []
+					"targets": [
+						{
+							"type": "itemUses",
+							"value": "1",
+							"scaling": {}
+						}
+					]
 				},
 				"description": {
 					"value": "<p>Your companion discharges lightning in a <strong>10-foot Emanation</strong> originating from it. Each creature in the area makes a <strong>Dexterity saving throw</strong>. On a failed save, a creature takes <strong>4d6</strong> Lightning damage and can't take Reactions until the start of its next turn. On a successful save, it takes half as much damage only. The companion can then fly up to <strong>30 feet</strong> as part of this action.</p>",
@@ -425,10 +449,43 @@
 		},
 		"uses": {
 			"spent": 0,
-			"recovery": [],
-			"max": ""
+			"recovery": [
+				{
+					"period": "sr",
+					"type": "recoverAll"
+				},
+				{
+					"period": "lr",
+					"type": "recoverAll"
+				}
+			],
+			"max": "@scale.elemental-discharge.elemental-discharge-uses"
 		},
-		"advancement": {},
+		"advancement": {
+			"EVF2HCbPY47KZn5D": {
+				"type": "ScaleValue",
+				"title": "Elemental Discharge Uses",
+				"_id": "EVF2HCbPY47KZn5D",
+				"configuration": {
+					"identifier": "",
+					"type": "number",
+					"distance": {
+						"units": ""
+					},
+					"scale": {
+						"0": {
+							"value": 1
+						},
+						"18": {
+							"value": 2
+						}
+					}
+				},
+				"flags": {},
+				"value": {},
+				"hint": ""
+			}
+		},
 		"description": {
 			"value": "<p>Your infused companions gain the ability to unleash a torrent of elemental energy in a devastating blow. When you infuse a companion with an element at the end of a Long Rest, it gains the following action option corresponding to the infused element. The DC for the saving throw equals your <strong>spell save DC</strong>. The actions are listed below:</p><p><strong>Acid: Caustic Mist.</strong> Your companion disperses an acidic vapour in a <strong>20-foot Cube</strong> originating from it. The vapour lasts for <strong>1 minute</strong> or until strong wind (such as the one created by <em>Gust of Wind</em>) disperses it. Each creature other than the companion that starts its turn in the area makes a <strong>Constitution saving throw</strong>, taking <strong>4d4</strong> Acid damage on a failed save or half as much damage on a successful one.</p><p><strong>Cold: Snap Freeze.</strong> Your companion absorbs the heat in a <strong>10-foot Emanation</strong> originating from it. Each creature in the area makes a <strong>Constitution saving throw</strong>. On a failed save, a creature takes <strong>4d8</strong> Cold damage and its Speed is halved until the end of its next turn. On a successful save, it takes half as much damage only.</p><p><strong>Fire: Flametongue.</strong> Your companion unleashes a raging inferno in a <strong>30-foot Cone</strong>. Each creature in the area makes a <strong>Dexterity saving throw</strong>, taking <strong>6d6</strong> Fire damage on a failed save or half as much damage on a successful one. Flammable objects in the area that aren’t being worn or carried start Burning.</p><p><strong>Lightning: Sparkstep.</strong> Your companion discharges lightning in a <strong>10-foot Emanation</strong> originating from it. Each creature in the area makes a <strong>Dexterity saving throw</strong>. On a failed save, a creature takes <strong>4d6</strong> Lightning damage and can't take Reactions until the start of its next turn. On a successful save, it takes half as much damage only. The companion can then fly up to <strong>30 feet</strong> as part of this action.</p><p>Once a companion uses any of these actions, it can’t do so again until you finish a Short or Long Rest. Starting at Tamer level 18, a companion can use one of these actions twice before a rest.</p>",
 			"chat": ""
@@ -522,12 +579,12 @@
 	},
 	"flags": {},
 	"_stats": {
-		"coreVersion": "14.370",
+		"coreVersion": "14.360",
 		"systemId": "dnd5e",
-		"systemVersion": "6.1.0",
+		"systemVersion": "5.3.3",
 		"createdTime": 1794796377510,
-		"modifiedTime": 1795438040362,
-		"lastModifiedBy": "SW0PYMy19TYRB2j2",
+		"modifiedTime": 1797560759902,
+		"lastModifiedBy": "c1zpKo6Bp6VQ6YzU",
 		"compendiumSource": null,
 		"duplicateSource": null,
 		"exportSource": null
